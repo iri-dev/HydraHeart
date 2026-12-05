@@ -1764,7 +1764,7 @@ class HydraViewModel : ViewModel() {
                 ).pick()
                 else -> listOf(
                     "LOGGED: " + drinkName + ". Tracking impact on daily targets. Adjust remaining intake accordingly. 📊",
-                    drinkName + " recorded. Noted in the log. Keep monitoring towards your daily goal. 🎯",
+                    drinkName + " recorded. Noted in the log. Keep monitoring toward your daily goal. 🎯",
                     "LOGGED: " + drinkName + ". Every drink logged is data. Use it. Adjust. Improve. 💪",
                     drinkName + " noted. Data point added. Stay on track with remaining targets. ✅",
                     "LOGGED: " + drinkName + ". Performance is built on consistency. This is one more data point in the right direction. 📊",
