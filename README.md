@@ -295,7 +295,7 @@ far more important things to worry about. That's life.
 **Missing one day doesn't erase a month of progress.** Your level, your HP, your trophies and your
 history stay exactly where they were, and only your streak starts counting again. You haven't
 failed, and you certainly don't need an app making you feel worse about it. Whether you're back
-after a day, a week or longer, Hydra won't tell you off. She's just glad you're here.
+after a day, a week or longer, Hydra won't scold you. She's just glad you're here.
 
 No guilt. No pressure. Just keep going.
 
