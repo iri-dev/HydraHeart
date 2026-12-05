@@ -225,7 +225,7 @@
     <string name="reminders_advanced_summary">End-of-day summary</string>
     <string name="reminders_advanced_summary_sub">A soft recap notification each evening</string>
     <string name="reminders_flow_balanced">Balanced flow</string>
-    <string name="reminders_flow_desc_balanced">Evenly spaced — lovely rhythm</string>
+    <string name="reminders_flow_desc_balanced">Evenly spaced — nice rhythm</string>
     <string name="reminders_flow_desc_good">Nice and steady</string>
     <string name="reminders_flow_desc_sparse">A few more reminders would help</string>
     <string name="reminders_flow_desc_stretched">One gap is quite long</string>
@@ -301,7 +301,7 @@
     <string name="trophy_desc_in_sync">Log a drink shortly after opening the app</string>
     <string name="trophy_desc_level10">Reach Level 10 with Hydra</string>
     <string name="trophy_desc_level5">Reach Level 5 with Hydra</string>
-    <string name="trophy_desc_litre">Log over 1 litre of water in a day</string>
+    <string name="trophy_desc_liter">Log over 1 liter of water in a day</string>
     <string name="trophy_desc_midday_check">Log a drink between noon and 2pm</string>
     <string name="trophy_desc_milk_lover">Hit your daily calcium goal</string>
     <string name="trophy_desc_mood_logger">Log your mood for the first time</string>
@@ -329,7 +329,7 @@
     <string name="trophy_desc_triple_log">Log 3 or more drinks in a single day</string>
     <string name="trophy_desc_twenty_five_drinks">Log 25 total drinks</string>
     <string name="trophy_desc_two_fifty">Log 250 total drinks</string>
-    <string name="trophy_desc_two_litres">Log over 2 litres of water in a day</string>
+    <string name="trophy_desc_two_liters">Log over 2 liters of water in a day</string>
     <string name="trophy_desc_two_week">Hit your goal for 14 days straight</string>
     <string name="trophy_desc_variety">Log 5 different drink types in one day</string>
     <string name="trophy_desc_water_first">Log water as your very first drink of the day</string>
@@ -361,7 +361,7 @@
     <string name="trophy_name_in_sync">In Sync</string>
     <string name="trophy_name_level10">Hydra Master</string>
     <string name="trophy_name_level5">Rising Star</string>
-    <string name="trophy_name_litre">Litre Club</string>
+    <string name="trophy_name_liter">Liter Club</string>
     <string name="trophy_name_midday_check">Midday Check-In</string>
     <string name="trophy_name_milk_lover">Calcium {royal}</string>
     <string name="trophy_name_mood_logger">Self Aware</string>
@@ -389,7 +389,7 @@
     <string name="trophy_name_triple_log">Triple Pour</string>
     <string name="trophy_name_twenty_five_drinks">25 Drinks</string>
     <string name="trophy_name_two_fifty">250 Club</string>
-    <string name="trophy_name_two_litres">2L Legend</string>
+    <string name="trophy_name_two_liters">2L Legend</string>
     <string name="trophy_name_two_week">14 Day Warrior</string>
     <string name="trophy_name_variety">Variety {royal}</string>
     <string name="trophy_name_water_first">Water First</string>

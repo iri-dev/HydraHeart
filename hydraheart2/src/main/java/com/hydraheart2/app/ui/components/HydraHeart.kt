@@ -59,7 +59,7 @@ fun HydraHeartCanvas(
     theme: HydraTheme,
     showFace: Boolean,
     hydraShape: String,
-    drinkColours: List<HydraViewModel.DrinkColourPortion>,
+    drinkColors: List<HydraViewModel.DrinkColorPortion>,
     level: Int,
     showNecklace: Boolean = true,
     showRainbowShimmer: Boolean = true,
@@ -283,11 +283,11 @@ fun HydraHeartCanvas(
                 val liquidH = h - levelY
                 val liquidSize = Size(w, liquidH)
 
-                // Liquid colours, one band per drink logged today
-                val portions = if (drinkColours.isNotEmpty()) {
-                    drinkColours
+                // Liquid colors, one band per drink logged today
+                val portions = if (drinkColors.isNotEmpty()) {
+                    drinkColors
                 } else {
-                    listOf(HydraViewModel.DrinkColourPortion(theme.hydraLiquid, 1f))
+                    listOf(HydraViewModel.DrinkColorPortion(theme.hydraLiquid, 1f))
                 }
                 val count = portions.size
                 val stops = mutableListOf<Pair<Float, Color>>()
@@ -299,30 +299,30 @@ fun HydraHeartCanvas(
                     val phase = i * 1.618f
                     val shimmer = sin(drift + phase) * 0.075f
                     if (i == 0) {
-                        stops += 0f to portion.colour.copy(alpha = (0.88f + shimmer).coerceIn(0.68f, 0.98f))
+                        stops += 0f to portion.color.copy(alpha = (0.88f + shimmer).coerceIn(0.68f, 0.98f))
                         stops += (cumulative + span * 0.16f) to
-                            portion.colour.copy(alpha = (0.8f + shimmer * 0.9f).coerceIn(0.62f, 0.92f))
+                            portion.color.copy(alpha = (0.8f + shimmer * 0.9f).coerceIn(0.62f, 0.92f))
                     }
                     stops += (cumulative + span * 0.42f) to
-                        portion.colour.copy(alpha = (0.68f + shimmer * 0.8f).coerceIn(0.5f, 0.82f))
+                        portion.color.copy(alpha = (0.68f + shimmer * 0.8f).coerceIn(0.5f, 0.82f))
                     stops += (cumulative + span * 0.66f) to
-                        portion.colour.copy(alpha = (0.54f + shimmer * 0.6f).coerceIn(0.38f, 0.68f))
+                        portion.color.copy(alpha = (0.54f + shimmer * 0.6f).coerceIn(0.38f, 0.68f))
                     if (i < count - 1) {
-                        val nextColour = portions[i + 1].colour
+                        val nextColor = portions[i + 1].color
                         val nextShimmer = sin(drift + (i + 1) * 1.618f) * 0.065f
                         val wobble = look * span * 0.016f
                         val blendStart = (end - blend + wobble).coerceIn(cumulative + span * 0.68f, end)
                         val blendEnd = (end + blend + wobble).coerceIn(end, 1f)
                         stops += blendStart to
-                            portion.colour.copy(alpha = (0.44f + shimmer * 0.5f).coerceIn(0.3f, 0.58f))
-                        stops += end to lerp(portion.colour, nextColour, 0.5f).copy(alpha = 0.44f)
+                            portion.color.copy(alpha = (0.44f + shimmer * 0.5f).coerceIn(0.3f, 0.58f))
+                        stops += end to lerp(portion.color, nextColor, 0.5f).copy(alpha = 0.44f)
                         stops += blendEnd to
-                            nextColour.copy(alpha = (0.54f + nextShimmer * 0.6f).coerceIn(0.38f, 0.68f))
+                            nextColor.copy(alpha = (0.54f + nextShimmer * 0.6f).coerceIn(0.38f, 0.68f))
                     } else {
                         val tail = sin(drift + phase + 0.8f) * 0.038f
                         stops += (end - span * 0.22f) to
-                            portion.colour.copy(alpha = (0.42f + tail).coerceIn(0.28f, 0.56f))
-                        stops += 1f to portion.colour.copy(alpha = (0.26f + tail).coerceIn(0.14f, 0.4f))
+                            portion.color.copy(alpha = (0.42f + tail).coerceIn(0.28f, 0.56f))
+                        stops += 1f to portion.color.copy(alpha = (0.26f + tail).coerceIn(0.14f, 0.4f))
                     }
                     cumulative = end
                 }
@@ -365,7 +365,7 @@ fun HydraHeartCanvas(
                         0f to Color.Transparent,
                         0.3f to Color.White.copy(alpha = sheenAlpha),
                         0.55f to Color.Transparent,
-                        0.78f to portions.last().colour.copy(alpha = shadeAlpha),
+                        0.78f to portions.last().color.copy(alpha = shadeAlpha),
                         1f to Color.Transparent,
                         start = Offset(cx * (1f + lean), levelY),
                         end = Offset(cx * (1f - lean), h)
@@ -557,13 +557,13 @@ fun HydraHeartCanvas(
                 drawCircle(Color(0xFFFF1493).copy(alpha = 0.9f), radius = s * 3f, center = Offset(cx, bowY))
             }
             if (equippedAccessories.contains("sparkles")) {
-                val colours = listOf(theme.accent, theme.accent2, Color(0xFFFFD700), Color.White, Color(0xFFFF69B4))
+                val colors = listOf(theme.accent, theme.accent2, Color(0xFFFFD700), Color.White, Color(0xFFFF69B4))
                 for (i in 0 until 8) {
                     val angle = (i * 45f + wave1 * 22f) * 3.1415927f / 180f
                     val dist = w * 0.52f + sin(wave1 + i * 0.8f) * w * 0.035f
                     val sparkleAlpha = (0.28f + sparkle * 0.38f) * (if (i % 2 == 0) 1f else 0.58f)
                     drawCircle(
-                        colours[i % colours.size].copy(alpha = sparkleAlpha),
+                        colors[i % colors.size].copy(alpha = sparkleAlpha),
                         radius = 1.8f + sin(wave2 + i) * 0.5f,
                         center = Offset(cx + cos(angle) * dist, cy + sin(angle) * dist)
                     )
@@ -600,9 +600,9 @@ fun HydraHeartCanvas(
             for (i in 0 until 8) {
                 val angle = (i * 45f + wave1 * 36f) * 3.1415927f / 180f
                 val dist = 20f + sin(wave1 * 1.4f + i) * 10f
-                val colours = listOf(theme.accent, theme.accent2, theme.accent3, Color(0xFFFFD700), Color.White)
+                val colors = listOf(theme.accent, theme.accent2, theme.accent3, Color(0xFFFFD700), Color.White)
                 drawCircle(
-                    colours[i % colours.size].copy(alpha = sparkle * 0.36f),
+                    colors[i % colors.size].copy(alpha = sparkle * 0.36f),
                     radius = 1.6f + sin(wave1 + i) * 0.8f,
                     center = Offset(cx + cos(angle) * dist * 3f, cy + sin(angle) * dist * 2f)
                 )

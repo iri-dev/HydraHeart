@@ -751,7 +751,7 @@ private fun DataResetCard(onReset: () -> Unit) {
     ) {
         Column {
             BasicText(
-                text = "Permanently erase all of Hydra's progress and memories — HP, streaks, history, unlocked personalities, and all customisations. The app will return to a fresh install as if opened for the very first time.",
+                text = "Permanently erase all of Hydra's progress and memories — HP, streaks, history, unlocked personalities, and all customizations. The app will return to a fresh install as if opened for the very first time.",
                 style = TextStyle(
                     color = ProfileLavender.copy(alpha = 0.88f),
                     fontSize = 15.sp,

@@ -110,12 +110,12 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
     var showCalPopover by remember { mutableStateOf(false) }
     var showFloating by remember { mutableStateOf(false) }
     var floatText by remember { mutableStateOf("") }
-    var floatColour by remember { mutableStateOf(Color.White) }
+    var floatColor by remember { mutableStateOf(Color.White) }
 
     LaunchedEffect(viewModel.showDrinkAnimation) {
         if (viewModel.showDrinkAnimation) {
             val amt = viewModel.convertMl(viewModel.lastLoggedAmount); val u = viewModel.unitLabel()
-            if (viewModel.lastLoggedIsDehydrating) { floatText = "+$amt$u ⚠️"; floatColour = Color(0xFFEF4444) } else { floatText = "+$amt$u"; floatColour = theme.accent }
+            if (viewModel.lastLoggedIsDehydrating) { floatText = "+$amt$u ⚠️"; floatColor = Color(0xFFEF4444) } else { floatText = "+$amt$u"; floatColor = theme.accent }
             showFloating = true; HapticEngine.heavyClick(context); delay(150); HapticEngine.liquidPour(context); delay(1200); showFloating = false; viewModel.dismissDrinkAnimation()
         }
     }
@@ -336,7 +336,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                         theme = theme,
                         showFace = viewModel.showFace,
                         hydraShape = viewModel.hydraShape,
-                        drinkColours = viewModel.drinkColourPortions,
+                        drinkColors = viewModel.drinkColorPortions,
                         level = viewModel.levelInfo.level,
                         showRainbowShimmer = viewModel.showRainbowShimmer,
                         showButterfly = viewModel.showButterfly,
@@ -350,7 +350,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                         enter = fadeIn(tween(100)) + slideInVertically(initialOffsetY = { it / 2 }),
                         exit = fadeOut(tween(600)) + slideOutVertically(targetOffsetY = { -it })
                     ) {
-                        Text(floatText, color = floatColour, style = MaterialTheme.typography.displaySmall)
+                        Text(floatText, color = floatColor, style = MaterialTheme.typography.displaySmall)
                     }
                 }
                 Row(
@@ -468,7 +468,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                             value = viewModel.totalCaffeine.toFloat(),
                             max = viewModel.goals.caffeineMg.toFloat(),
                             unit = "mg",
-                            colour = Color(0xFFA0724A),
+                            color = Color(0xFFA0724A),
                             theme = theme,
                             modifier = Modifier.weight(1f)
                         )
@@ -477,7 +477,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                             value = viewModel.totalSugar,
                             max = viewModel.goals.sugarG.toFloat(),
                             unit = "g",
-                            colour = Color(0xFFF472B6),
+                            color = Color(0xFFF472B6),
                             theme = theme,
                             modifier = Modifier.weight(1f)
                         )
@@ -491,7 +491,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                             value = viewModel.totalCalcium.toFloat(),
                             max = viewModel.goals.calciumMg.toFloat(),
                             unit = "mg",
-                            colour = Color(0xFFFBBF24),
+                            color = Color(0xFFFBBF24),
                             theme = theme,
                             modifier = Modifier.weight(1f)
                         )
@@ -500,7 +500,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                             value = viewModel.totalAlcohol,
                             max = viewModel.goals.alcoholG.toFloat(),
                             unit = "g",
-                            colour = Color(0xFFA855F7),
+                            color = Color(0xFFA855F7),
                             theme = theme,
                             modifier = Modifier.weight(1f)
                         )
@@ -531,7 +531,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                                 value = viewModel.totalSodium.toFloat(),
                                 max = viewModel.goals.sodiumMg.toFloat(),
                                 unit = "mg",
-                                colour = Color(0xFFFB923C),
+                                color = Color(0xFFFB923C),
                                 theme = theme,
                                 modifier = Modifier.weight(1f)
                             )
@@ -540,7 +540,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                                 value = viewModel.totalPotassium.toFloat(),
                                 max = viewModel.goals.potassiumMg.toFloat(),
                                 unit = "mg",
-                                colour = Color(0xFF4ADE80),
+                                color = Color(0xFF4ADE80),
                                 theme = theme,
                                 modifier = Modifier.weight(1f)
                             )
@@ -550,7 +550,7 @@ fun HomeScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit) {
                             value = viewModel.totalMagnesium.toFloat(),
                             max = viewModel.goals.magnesiumMg.toFloat(),
                             unit = "mg",
-                            colour = Color(0xFF60A5FA),
+                            color = Color(0xFF60A5FA),
                             theme = theme,
                             modifier = Modifier.fillMaxWidth(0.48f)
                         )

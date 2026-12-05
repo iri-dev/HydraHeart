@@ -41,7 +41,7 @@ fun AddictiveButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     theme: HydraTheme,
-    colour: Color = theme.accent,
+    color: Color = theme.accent,
     isPrimary: Boolean = true,
     cornerRadius: Dp = 16.dp,
     enabled: Boolean = true
@@ -74,9 +74,9 @@ fun AddictiveButton(
             .clip(shape)
             .background(
                 brush = if (isPrimary) {
-                    Brush.verticalGradient(listOf(colour, colour.copy(alpha = 0.85f)))
+                    Brush.verticalGradient(listOf(color, color.copy(alpha = 0.85f)))
                 } else {
-                    Brush.verticalGradient(listOf(colour.copy(alpha = 0.15f), colour.copy(alpha = 0.08f)))
+                    Brush.verticalGradient(listOf(color.copy(alpha = 0.15f), color.copy(alpha = 0.08f)))
                 }
             )
             .drawBehind {
@@ -89,7 +89,7 @@ fun AddictiveButton(
             }
             .border(
                 width = if (isPrimary) 0.dp else 1.dp,
-                color = if (isPrimary) Color.Transparent else colour.copy(alpha = 0.3f),
+                color = if (isPrimary) Color.Transparent else color.copy(alpha = 0.3f),
                 shape = shape
             )
             .clickable(interactionSource = interactionSource, indication = null, enabled = enabled) {
@@ -102,7 +102,7 @@ fun AddictiveButton(
         Text(
             text,
             style = MaterialTheme.typography.labelLarge,
-            color = if (isPrimary) theme.bg1 else colour,
+            color = if (isPrimary) theme.bg1 else color,
             fontWeight = FontWeight.Bold,
             fontSize = 15.sp
         )

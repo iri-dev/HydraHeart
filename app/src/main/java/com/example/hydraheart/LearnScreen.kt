@@ -102,7 +102,7 @@ private val learnSections = listOf(
         note = "Liquid sugar is absorbed faster than your body can regulate it",
         articles = listOf(
             LearnArticle("🍬", "Understanding Sugar", "One can of cola is almost your entire daily sugar limit"),
-            LearnArticle("👀", "Hidden Sugar in Drinks", "The drinks labelled healthy often have the most sugar"),
+            LearnArticle("👀", "Hidden Sugar in Drinks", "The drinks labeled healthy often have the most sugar"),
             LearnArticle("📊", "Why Sugar Crashes Happen", "Your afternoon energy crash is entirely predictable"),
             LearnArticle("🔬", "Artificial Sweeteners Explained", "Sweeteners aren't the villain they're made out to be")
         )
@@ -376,7 +376,7 @@ private fun TodayLessonCard() {
             )
             Spacer(modifier = Modifier.height(10.dp))
             LearnCopy(
-                text = "Your perfect water intake isn't actually 2\nlitres",
+                text = "Your perfect water intake isn't actually 2\nliters",
                 color = LearnMuted.copy(alpha = 0.66f),
                 fontSize = 12,
                 lineHeight = 17,

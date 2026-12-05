@@ -751,8 +751,8 @@ fun HistoryScreen(viewModel: HydraViewModel, onNavigate: (String) -> Unit = {}) 
                             Box(
                                 modifier = Modifier
                                     .size(44.dp)
-                                    .background(l.drink.fillColour.copy(alpha = 0.18f), RoundedCornerShape(12.dp))
-                                    .border(0.75.dp, l.drink.fillColour.copy(alpha = 0.35f), RoundedCornerShape(12.dp)),
+                                    .background(l.drink.fillColor.copy(alpha = 0.18f), RoundedCornerShape(12.dp))
+                                    .border(0.75.dp, l.drink.fillColor.copy(alpha = 0.35f), RoundedCornerShape(12.dp)),
                                 contentAlignment = Alignment.Center
                             ) {
                                 Text(l.categoryIcon, fontSize = 20.sp)

@@ -128,7 +128,7 @@ fun CalendarScreen(onBack: () -> Unit = {}) {
             )
             Spacer(modifier = Modifier.height(4.dp))
             BasicText(
-                text = "Customise how time appears throughout the app",
+                text = "Customize how time appears throughout the app",
                 style = TextStyle(
                     color = CalLavender.copy(alpha = 0.88f),
                     fontSize = 15.sp,

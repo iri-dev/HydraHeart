@@ -140,7 +140,7 @@ private val trophySections = listOf(
     ),
     TrophyRarity.Uncommon to listOf(
         TrophyEntry("🌊", "Fully Hydrated", "Reach your daily water goal", TrophyRarity.Uncommon, unlocked = true),
-        TrophyEntry("🏆", "2L Legend", "Log over 2 litres of water in a day", TrophyRarity.Uncommon, unlocked = true),
+        TrophyEntry("🏆", "2L Legend", "Log over 2 liters of water in a day", TrophyRarity.Uncommon, unlocked = true),
         TrophyEntry("🍷", "Responsible Sip", "Log alcohol but stay under your daily limit", TrophyRarity.Uncommon, unlocked = true),
         TrophyEntry("😌", "Caffeine Free", "Go a whole day without any caffeine", TrophyRarity.Uncommon),
         TrophyEntry("🦷", "Sugar Free Day", "Log no sugary drinks for an entire day", TrophyRarity.Uncommon),
@@ -161,7 +161,7 @@ private val trophySections = listOf(
         TrophyEntry("🌅", "Early Bird", "Log a drink before 7am", TrophyRarity.Common, unlocked = true),
         TrophyEntry("🦉", "Night Owl", "Log a drink after 10pm", TrophyRarity.Common),
         TrophyEntry("☕", "Coffee Lover", "Log your first coffee or tea", TrophyRarity.Common, unlocked = true),
-        TrophyEntry("💦", "Litre Club", "Log over 1 litre of water in a day", TrophyRarity.Common, unlocked = true),
+        TrophyEntry("💦", "Liter Club", "Log over 1 liter of water in a day", TrophyRarity.Common, unlocked = true),
         TrophyEntry("🧠", "Self Aware", "Log your mood for the first time", TrophyRarity.Common, unlocked = true),
         TrophyEntry("📊", "10 Drinks", "Log 10 total drinks", TrophyRarity.Common, progress = 1f, progressText = "42 / 10"),
         TrophyEntry("📊", "25 Drinks", "Log 25 total drinks", TrophyRarity.Common, progress = 1f, progressText = "42 / 25"),

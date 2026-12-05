@@ -5,7 +5,7 @@ import androidx.compose.ui.graphics.Color
 data class EducationTopic(
     val titleRes: Int,
     val icon: String,
-    val colour: Color,
+    val color: Color,
     val category: TopicCategory,
     val content: String,
     val previewText: String,

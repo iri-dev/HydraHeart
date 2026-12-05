@@ -7,6 +7,6 @@ data class DrinkCategory(
     val name: String,
     val nameRes: Int,
     val icon: String,
-    val colour: Color,
+    val color: Color,
     val drinks: List<Drink>
 )

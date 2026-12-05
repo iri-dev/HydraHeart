@@ -8,22 +8,22 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_water_title,
             icon = "💧",
-            colour = Color(0xFF60A5FA),
+            color = Color(0xFF60A5FA),
             category = TopicCategory.HYDRATION,
-            content = "Water is at the centre of almost every biological process. It regulates core body temperature, acts as a lubricant for joints, transports oxygen and nutrients to cells, and flushes metabolic waste through your kidneys. Your brain is roughly 75% water — which is why mental clarity, mood, and reaction time are among the first things to suffer when you fall behind. Even mild dehydration of just 1–2% of body weight can measurably impair cognitive function, physical endurance, and emotional regulation. Unlike hunger, thirst is a lagging signal — by the time you feel it, dehydration has often already begun. Staying consistently hydrated throughout the day is far more effective than trying to catch up in the evening.",
+            content = "Water is at the center of almost every biological process. It regulates core body temperature, acts as a lubricant for joints, transports oxygen and nutrients to cells, and flushes metabolic waste through your kidneys. Your brain is roughly 75% water — which is why mental clarity, mood, and reaction time are among the first things to suffer when you fall behind. Even mild dehydration of just 1–2% of body weight can measurably impair cognitive function, physical endurance, and emotional regulation. Unlike hunger, thirst is a lagging signal — by the time you feel it, dehydration has often already begun. Staying consistently hydrated throughout the day is far more effective than trying to catch up in the evening.",
             previewText = "You're probably slightly dehydrated right now and don't know it",
             summary = "Water is the foundation of everything your body does — regulating temperature, carrying nutrients, and flushing waste. Most people underestimate just how much their daily function depends on staying consistently hydrated throughout the day.",
             summaryMale = "Water is the foundation of everything your body does — regulating temperature, carrying nutrients, and flushing waste. Most men underestimate their needs because thirst arrives late; by then, you're already running on less than optimal.",
             keyFacts = listOf(
                 "~60% of your body weight is water",
                 "Just 1–2% loss can impair concentration, mood, and reaction time",
-                "Women need approximately 2.0–2.2 litres per day on average",
+                "Women need approximately 2.0–2.2 liters per day on average",
                 "Pale yellow urine is the most reliable free hydration check"
             ),
             keyFactsMale = listOf(
                 "~60% of your body weight is water",
                 "Just 1–2% loss can impair concentration, mood, and reaction time",
-                "Men need approximately 2.5–3.0 litres per day on average",
+                "Men need approximately 2.5–3.0 liters per day on average",
                 "Pale yellow urine is the most reliable free hydration check"
             ),
             whatGoesWrong = listOf(
@@ -52,11 +52,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_water_needs_title,
             icon = "🥛",
-            colour = Color(0xFF38BDF8),
+            color = Color(0xFF38BDF8),
             category = TopicCategory.HYDRATION,
-            content = "Water needs are highly individual and influenced by several overlapping factors. Body size is the biggest driver — larger bodies contain more water and lose it faster. Activity level matters enormously: even moderate exercise can require an extra 500–1000ml per session. Climate is critical — in hot or humid environments, sweat losses can reach 1–2 litres per hour during activity. Diet plays a surprising role too: people who eat plenty of fruits and vegetables get roughly 20% of their daily water from food alone, meaning their drink intake can be lower without consequence. Pregnancy and breastfeeding significantly increase fluid requirements. Age also shifts needs — older adults have a diminished sense of thirst and need to be more intentional about drinking.",
-            previewText = "Your perfect water intake isn't actually 2 litres",
-            summary = "The '2 litres a day' rule is a helpful starting point, but the truth is that your actual needs depend on who you are and how you live. Getting this personalised makes a real difference to how you feel every day.",
+            content = "Water needs are highly individual and influenced by several overlapping factors. Body size is the biggest driver — larger bodies contain more water and lose it faster. Activity level matters enormously: even moderate exercise can require an extra 500–1000ml per session. Climate is critical — in hot or humid environments, sweat losses can reach 1–2 liters per hour during activity. Diet plays a surprising role too: people who eat plenty of fruits and vegetables get roughly 20% of their daily water from food alone, meaning their drink intake can be lower without consequence. Pregnancy and breastfeeding significantly increase fluid requirements. Age also shifts needs — older adults have a diminished sense of thirst and need to be more intentional about drinking.",
+            previewText = "Your perfect water intake isn't actually 2 liters",
+            summary = "The '2 liters a day' rule is a helpful starting point, but the truth is that your actual needs depend on who you are and how you live. Getting this personalized makes a real difference to how you feel every day.",
             summaryMale = "The widely cited hydration guidelines tend to underestimate what most men actually need. Body size, activity, and heat all push your requirements above the average — knowing your real target matters.",
             keyFacts = listOf(
                 "Women: approximately 2.0–2.2 L/day from all sources",
@@ -73,10 +73,10 @@ object EducationData {
             whatGoesWrong = listOf(
                 "Consistently under-drinking leads to chronic low-grade dehydration",
                 "Over time, this impairs kidney function and increases UTI risk",
-                "Energy, mood, and focus deteriorate without you realising why",
+                "Energy, mood, and focus deteriorate without you realizing why",
                 "Skin and digestive health decline gradually over weeks"
             ),
-            whatThisMeansForYou = "HydraHeart calculates your personal water goal using your weight, activity level, and climate setting. It's worth checking this is set correctly in your profile — the difference between a generic target and a personalised one can be several hundred millilitres a day.",
+            whatThisMeansForYou = "HydraHeart calculates your personal water goal using your weight, activity level, and climate setting. It's worth checking this is set correctly in your profile — the difference between a generic target and a personalized one can be several hundred milliliters a day.",
             whatThisMeansForYouMale = "HydraHeart uses your weight, activity level, and climate to calculate a personal target. Most male users find their real needs are noticeably higher than what generic apps suggest — check your profile settings are accurate for the most useful goal.",
             practicalTips = listOf(
                 "Check your HydraHeart goal reflects your actual activity level and climate",
@@ -90,9 +90,9 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_mild_dehy_title,
             icon = "🌡️",
-            colour = Color(0xFF7DD3FC),
+            color = Color(0xFF7DD3FC),
             category = TopicCategory.HYDRATION,
-            content = "Mild dehydration — defined as roughly 1–3% of body weight in fluid loss — is far more common than most people realise, and it often goes completely unnoticed. The brain and body can function, but at a measurably reduced level. Research by the University of Connecticut found that mild dehydration in women caused notable mood changes, reduced concentration, and increased perception of task difficulty even during gentle exercise. The most accessible sign to watch for is urine colour: pale straw yellow indicates good hydration; anything darker than apple juice suggests you need to drink. Thirst is a useful signal but often arrives later than the dehydration itself, so using visual cues like urine colour is more reliable as an ongoing check.",
+            content = "Mild dehydration — defined as roughly 1–3% of body weight in fluid loss — is far more common than most people realize, and it often goes completely unnoticed. The brain and body can function, but at a measurably reduced level. Research by the University of Connecticut found that mild dehydration in women caused notable mood changes, reduced concentration, and increased perception of task difficulty even during gentle exercise. The most accessible sign to watch for is urine color: pale straw yellow indicates good hydration; anything darker than apple juice suggests you need to drink. Thirst is a useful signal but often arrives later than the dehydration itself, so using visual cues like urine color is more reliable as an ongoing check.",
             previewText = "You'll feel it in your mood before you ever feel thirsty",
             summary = "Mild dehydration starts well before you feel thirsty, and its effects are surprisingly significant. It's one of the most common and most overlooked reasons for low energy, poor focus, and a flat mood during the day.",
             keyFacts = listOf(
@@ -110,7 +110,7 @@ object EducationData {
             ),
             whatThisMeansForYou = "If you regularly hit mid-afternoon feeling foggy or flat, dehydration is one of the first things to check. It's easy to overlook because the symptoms feel so generic — but a consistent drinking habit often fixes them faster than any supplement or coffee.",
             practicalTips = listOf(
-                "Check your urine colour midday — it's your simplest hydration monitor",
+                "Check your urine color midday — it's your simplest hydration monitor",
                 "If you're getting headaches regularly, try increasing water intake first",
                 "Set a reminder to drink every 90 minutes during work or study",
                 "Keep a glass of water at your desk at all times — visible, accessible"
@@ -121,11 +121,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_severe_dehy_title,
             icon = "⚠️",
-            colour = Color(0xFFFB923C),
+            color = Color(0xFFFB923C),
             category = TopicCategory.HYDRATION,
             content = "Severe dehydration — defined as 5–8% or more of body weight in fluid loss — is a medical situation that goes well beyond everyday tiredness or thirst. At this level, the body struggles to maintain blood pressure, heart rate rises, and organ function becomes compromised. It most commonly occurs during intense heat exposure, prolonged vomiting or diarrhoea, endurance exercise without adequate fluid replacement, or a combination of factors. The signs are clear: very dark or absent urine, extreme thirst, dizziness or fainting, rapid heartbeat, confusion, and sunken eyes. Children and older adults are at higher risk because their bodies have smaller fluid reserves and, in older adults, a reduced sense of thirst. Severe dehydration requires prompt rehydration — in serious cases, intravenously in a medical setting.",
             previewText = "Know the difference before it becomes urgent",
-            summary = "Most dehydration is mild and manageable at home, but severe dehydration is a genuine medical concern that can escalate quickly if not recognised. Knowing the signs could matter more than you think.",
+            summary = "Most dehydration is mild and manageable at home, but severe dehydration is a genuine medical concern that can escalate quickly if not recognized. Knowing the signs could matter more than you think.",
             keyFacts = listOf(
                 "Severe = 5–8%+ body weight fluid loss",
                 "Can cause dangerously low blood pressure and rapid heart rate",
@@ -139,10 +139,10 @@ object EducationData {
                 "Confusion and reduced consciousness in extreme cases",
                 "Can be fatal if untreated in vulnerable individuals"
             ),
-            whatThisMeansForYou = "Day-to-day, severe dehydration is unlikely unless you're dealing with illness, extreme heat, or very intense exercise. But knowing the difference between feeling a bit dehydrated and being in an urgent situation is important — especially when travelling, during illness, or in summer heat.",
+            whatThisMeansForYou = "Day-to-day, severe dehydration is unlikely unless you're dealing with illness, extreme heat, or very intense exercise. But knowing the difference between feeling a bit dehydrated and being in an urgent situation is important — especially when traveling, during illness, or in summer heat.",
             practicalTips = listOf(
                 "In very hot weather or during intense exercise, drink before you feel thirsty",
-                "During vomiting or diarrhoea, prioritise rehydration drinks with electrolytes",
+                "During vomiting or diarrhoea, prioritize rehydration drinks with electrolytes",
                 "If someone shows confusion or faintness alongside dark urine — seek medical help",
                 "Oral rehydration salts (ORS) are the most effective rapid rehydration option"
             ),
@@ -152,13 +152,13 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_too_much_water_title,
             icon = "🌊",
-            colour = Color(0xFF93C5FD),
+            color = Color(0xFF93C5FD),
             category = TopicCategory.HYDRATION,
-            content = "Overhydration — medically called hyponatraemia when sodium is diluted — is rare but real. It occurs when someone drinks far more water than their kidneys can process (roughly more than 0.8–1 litre per hour for extended periods), diluting sodium levels in the blood. Sodium is critical for nerve and muscle function, and when it drops too low, symptoms range from nausea and headache to, in severe cases, seizures and loss of consciousness. This risk is most associated with endurance athletes who drink large quantities of plain water during prolonged events without replacing electrolytes. In everyday life, drinking too much water is virtually impossible for most people — the kidneys can comfortably handle the normal range of intake without any strain. The bigger concern for most people is drinking too little, not too much.",
+            content = "Overhydration — medically called hyponatraemia when sodium is diluted — is rare but real. It occurs when someone drinks far more water than their kidneys can process (roughly more than 0.8–1 liter per hour for extended periods), diluting sodium levels in the blood. Sodium is critical for nerve and muscle function, and when it drops too low, symptoms range from nausea and headache to, in severe cases, seizures and loss of consciousness. This risk is most associated with endurance athletes who drink large quantities of plain water during prolonged events without replacing electrolytes. In everyday life, drinking too much water is virtually impossible for most people — the kidneys can comfortably handle the normal range of intake without any strain. The bigger concern for most people is drinking too little, not too much.",
             previewText = "Can you actually drink too much water?",
             summary = "You've probably heard warnings about drinking too much water. For most people in everyday life, this is not a real concern — but for endurance athletes or those drinking very large quantities rapidly, it's worth understanding.",
             keyFacts = listOf(
-                "Kidneys can process ~0.8–1 litre per hour maximum",
+                "Kidneys can process ~0.8–1 liter per hour maximum",
                 "Overhydration dilutes blood sodium — called hyponatraemia",
                 "Most at risk: endurance athletes drinking only plain water",
                 "For average daily drinking, overhydration is virtually impossible"
@@ -174,10 +174,10 @@ object EducationData {
                 "During endurance exercise, alternate plain water with an electrolyte drink",
                 "Don't try to 'force' large quantities in a short time — sip consistently",
                 "If you're running a marathon or ultra event, follow an event-specific hydration plan",
-                "For everyday life, drink to thirst and let your urine colour guide you"
+                "For everyday life, drink to thirst and let your urine color guide you"
             ),
             mythVsFact = listOf(
-                MythFact("Drinking more water is always better", "Your kidneys have a processing limit. In everyday amounts, more water is usually fine — but drinking litres in a very short window is not beneficial."),
+                MythFact("Drinking more water is always better", "Your kidneys have a processing limit. In everyday amounts, more water is usually fine — but drinking liters in a very short window is not beneficial."),
                 MythFact("Overhydration is a common danger", "It's extremely rare outside endurance sport. Most people are at far greater risk of mild dehydration than overhydration.")
             ),
             hydraComment = "Yes it exists — but it's not something most people need to lose sleep over. Just be consistent, not excessive 🌊"
@@ -185,7 +185,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_morning_hydration_title,
             icon = "🌅",
-            colour = Color(0xFFFDA4AF),
+            color = Color(0xFFFDA4AF),
             category = TopicCategory.HYDRATION,
             content = "Your body loses approximately 500ml of water overnight through breathing and skin evaporation, even without visible sweating. You wake up in a mild state of dehydration every single morning — which is part of why grogginess, a dry mouth, and low energy are so common first thing. Drinking water in the morning jumpstarts your kidneys, helps your body flush overnight metabolic waste, and begins restoring cognitive function before caffeine even enters the picture. In contrast, evening drinking has less rehydrating impact per glass because your kidneys slow down fluid processing in preparation for sleep. Drinking large amounts close to bedtime also disrupts sleep quality through nocturia (waking to urinate). The morning window is your highest-return hydration opportunity of the day.",
             previewText = "The most important glass of water is the one you haven't had yet today",
@@ -215,11 +215,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_dehy_headaches_title,
             icon = "🤕",
-            colour = Color(0xFFFBBF24),
+            color = Color(0xFFFBBF24),
             category = TopicCategory.HYDRATION,
             content = "Dehydration is one of the most common and consistently overlooked triggers for headaches. When your body loses fluid, blood volume decreases, which can cause blood vessels in the brain to temporarily narrow. To compensate, these vessels dilate — and that dilation, along with changes in brain pressure and reduced oxygen delivery, is what triggers the characteristic dull or throbbing pain. Dehydration headaches often appear at the front of the head and worsen when you move around or bend down. They typically respond well to hydration within 30–60 minutes — much faster than they respond to painkillers alone. Caffeine withdrawal, alcohol, and heat all contribute to dehydration-related headaches, making hydration the first intervention rather than medication.",
             previewText = "Most headaches respond to water faster than painkillers",
-            summary = "If you get frequent headaches, dehydration is one of the first things worth investigating. It causes measurable changes in brain pressure and blood vessel behaviour that produce real, physical pain — and it's very treatable.",
+            summary = "If you get frequent headaches, dehydration is one of the first things worth investigating. It causes measurable changes in brain pressure and blood vessel behavior that produce real, physical pain — and it's very treatable.",
             keyFacts = listOf(
                 "Blood volume drops with dehydration, triggering vascular changes in the brain",
                 "Dehydration headaches often improve within 30–60 minutes of drinking",
@@ -245,7 +245,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_dehy_tired_title,
             icon = "😴",
-            colour = Color(0xFFA78BFA),
+            color = Color(0xFFA78BFA),
             category = TopicCategory.HYDRATION,
             content = "Fatigue is one of the most common symptoms of dehydration — and one of the most misattributed. When you're dehydrated, your blood becomes slightly more viscous, making your heart work harder to pump it around your body. This increased cardiac effort reduces the oxygen and nutrient supply to working muscles and the brain, creating the sensation of tiredness and heaviness even if you've had a full night of sleep. Studies have shown that even 1–2% dehydration reduces endurance performance by up to 10% and makes the same physical task feel significantly harder. Dehydration also impairs the synthesis of certain neurotransmitters, contributing to mental fatigue and that flat, unmotivated feeling that can appear in the afternoon without obvious cause.",
             previewText = "Fix your energy levels by fixing this one habit",
@@ -258,7 +258,7 @@ object EducationData {
             ),
             whatGoesWrong = listOf(
                 "Physical tasks feel harder and take more effort than they should",
-                "Mental energy drops — concentration becomes laboured and slow",
+                "Mental energy drops — concentration becomes labored and slow",
                 "The 3pm slump hits harder and lasts longer",
                 "Exercise feels disproportionately difficult and recovery slows"
             ),
@@ -274,11 +274,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_electrolytes_title,
             icon = "⚡",
-            colour = Color(0xFF4ADE80),
+            color = Color(0xFF4ADE80),
             category = TopicCategory.ELECTROLYTES,
             content = "Electrolytes are minerals that carry electrical charges and govern some of your body's most fundamental processes. The key ones — sodium, potassium, magnesium, calcium, chloride, and phosphorus — regulate fluid balance between your cells, transmit nerve signals, enable muscle contractions, and maintain pH levels in the blood. Every heartbeat, every muscle movement, and every conscious thought depends on precise electrolyte concentrations. You lose electrolytes continuously through sweat, urine, and breathing. On a moderate activity day, fluid and electrolyte replacement through normal food and drink is sufficient. But during intense exercise, hot weather, illness involving vomiting or diarrhoea, or prolonged fasting, electrolyte losses can exceed what food alone replaces — making targeted replenishment important.",
             previewText = "Your heartbeat depends on minerals most people quietly ignore",
-            summary = "Electrolytes do far more than most people realise. They are the electrical system of your body — governing everything from how your heart beats to how your muscles contract and recover. Most of the time your diet handles them quietly, but certain situations demand more attention.",
+            summary = "Electrolytes do far more than most people realize. They are the electrical system of your body — governing everything from how your heart beats to how your muscles contract and recover. Most of the time your diet handles them quietly, but certain situations demand more attention.",
             keyFacts = listOf(
                 "Sodium target: under 2300mg/day (about 1 tsp of salt)",
                 "Potassium target: ~2600mg/day for women (bananas, avocado, leafy greens)",
@@ -312,7 +312,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_when_electrolytes_title,
             icon = "🧂",
-            colour = Color(0xFF34D399),
+            color = Color(0xFF34D399),
             category = TopicCategory.ELECTROLYTES,
             content = "The human body is remarkably efficient at maintaining electrolyte balance under normal conditions, so for most people on most days, plain water is entirely sufficient. The situations where this changes are specific: exercise lasting over 60–90 minutes causes significant sodium and potassium losses through sweat that plain water cannot replace; hot weather dramatically increases sweat rate and mineral loss; prolonged vomiting or diarrhoea depletes both fluid and electrolytes rapidly; and very low-carbohydrate or ketogenic diets cause the kidneys to excrete more sodium and potassium than usual. In these contexts, an electrolyte drink, tablet, or electrolyte-rich food makes a meaningful difference to how quickly you recover and how you feel during the event.",
             previewText = "Plain water isn't always the right answer",
@@ -341,7 +341,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_low_electrolytes_title,
             icon = "📉",
-            colour = Color(0xFF6EE7B7),
+            color = Color(0xFF6EE7B7),
             category = TopicCategory.ELECTROLYTES,
             content = "Low electrolytes — particularly low sodium (hyponatraemia), low potassium (hypokalaemia), or low magnesium — can cause a distinctive cluster of symptoms that are often mistaken for general tiredness or stress. Sodium is the most critical for immediate function; even modest drops cause the brain and muscles to underperform. Potassium deficiency is common and linked to muscle cramps, weakness, and irregular heartbeat. Magnesium deficiency is thought to affect up to 50% of people in developed countries and is associated with poor sleep, anxiety, muscle twitching, and fatigue. Blood tests can confirm deficiencies, but symptom patterns are often a sufficient guide to when dietary attention or supplementation is warranted.",
             previewText = "Cramps, poor sleep, anxiety — they could all share one cause",
@@ -370,9 +370,9 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_natural_electrolytes_title,
             icon = "🥥",
-            colour = Color(0xFF86EFAC),
+            color = Color(0xFF86EFAC),
             category = TopicCategory.ELECTROLYTES,
-            content = "The best sources of electrolytes are whole foods and minimally processed drinks — not the heavily marketed sports drinks that often come loaded with sugar and artificial colours. Coconut water is one of the most well-balanced natural electrolyte drinks: it contains notable potassium, magnesium, and a small amount of sodium with relatively low sugar. Milk — including fortified plant milks — provides calcium, potassium, and some sodium. Whole fruits and vegetables are excellent sources: bananas and avocados are potassium-rich; dark leafy greens offer magnesium and calcium; olives and pickles contain sodium. For replenishment during intense exercise or illness, oral rehydration salts (ORS) are the most clinically effective and affordable option, often outperforming commercial sports drinks.",
+            content = "The best sources of electrolytes are whole foods and minimally processed drinks — not the heavily marketed sports drinks that often come loaded with sugar and artificial colors. Coconut water is one of the most well-balanced natural electrolyte drinks: it contains notable potassium, magnesium, and a small amount of sodium with relatively low sugar. Milk — including fortified plant milks — provides calcium, potassium, and some sodium. Whole fruits and vegetables are excellent sources: bananas and avocados are potassium-rich; dark leafy greens offer magnesium and calcium; olives and pickles contain sodium. For replenishment during intense exercise or illness, oral rehydration salts (ORS) are the most clinically effective and affordable option, often outperforming commercial sports drinks.",
             previewText = "Skip the sports drinks — your kitchen already has what you need",
             summary = "You don't need expensive sports drinks to keep your electrolytes balanced. The best sources are ordinary foods and a few simple drinks — and knowing which ones to reach for makes the whole thing easy and affordable.",
             keyFacts = listOf(
@@ -398,7 +398,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_caffeine_title,
             icon = "☕",
-            colour = Color(0xFFA0724A),
+            color = Color(0xFFA0724A),
             category = TopicCategory.CAFFEINE,
             content = "Caffeine works by blocking adenosine receptors in the brain. Adenosine is a neurotransmitter that builds up throughout the day and promotes sleepiness — caffeine prevents it from binding, which is why you feel more alert. This effect peaks 30–60 minutes after consumption and persists for several hours. Up to 400mg per day (roughly 4 cups of brewed coffee) is the widely accepted safe upper limit for healthy adults. At higher doses, caffeine overstimulates the nervous system, causing jitteriness, elevated heart rate, anxiety, and digestive discomfort. Caffeine also has a mild diuretic effect at high doses, though at moderate intake the fluid in caffeinated drinks still contributes positively to overall hydration. The half-life of caffeine is approximately 5–6 hours, meaning half the caffeine from a 3pm coffee is still active at 9pm.",
             previewText = "You're probably not using caffeine as effectively as you could",
@@ -413,7 +413,7 @@ object EducationData {
                 "Safe daily limit: ~400mg — roughly 4 cups of brewed coffee",
                 "Half-life is 5–6 hours — a 3pm coffee is still active at 9pm",
                 "Peak effect: 30–60 minutes after consumption",
-                "Athletes with high muscle mass may metabolise caffeine slightly faster"
+                "Athletes with high muscle mass may metabolize caffeine slightly faster"
             ),
             whatGoesWrong = listOf(
                 "Consuming after 2pm disrupts sleep onset and sleep quality",
@@ -422,7 +422,7 @@ object EducationData {
                 "Caffeine withdrawal causes headaches, fatigue, and irritability",
                 "Using caffeine to mask tiredness creates a cycle of poor sleep and higher dependency"
             ),
-            whatThisMeansForYou = "Most people don't realise how late caffeine stays active in their system. If you regularly struggle to fall asleep or sleep feels unrestorative, your afternoon or evening caffeine is a strong first suspect — even if it feels like it \"doesn't affect\" you.",
+            whatThisMeansForYou = "Most people don't realize how late caffeine stays active in their system. If you regularly struggle to fall asleep or sleep feels unrestorative, your afternoon or evening caffeine is a strong first suspect — even if it feels like it \"doesn't affect\" you.",
             practicalTips = listOf(
                 "Set a caffeine cutoff at 2pm — or earlier if sleep is sensitive",
                 "Switch to herbal tea or decaf after lunch without sacrificing the ritual",
@@ -440,11 +440,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_caffeine_timing_title,
             icon = "⏰",
-            colour = Color(0xFFB45309),
+            color = Color(0xFFB45309),
             category = TopicCategory.CAFFEINE,
             content = "The timing of caffeine intake has a greater effect on its usefulness than the total amount consumed. Cortisol — your body's natural alertness hormone — peaks shortly after waking (typically 30–45 minutes after rising) and creates a window of natural high alertness that caffeine actually cannot improve. Having caffeine during this cortisol peak wastes its effect and accelerates tolerance. Research suggests the optimal window for caffeine is approximately 90–120 minutes after waking, when cortisol begins its first dip. This is when caffeine genuinely adds alertness rather than simply stacking on top of already-high wakefulness. The second consideration is the cutoff time: with a 5–6 hour half-life, caffeine consumed after 2pm will still be meaningfully active during early sleep, suppressing deep sleep quality even if it doesn't prevent sleep onset entirely.",
             previewText = "The best time for your first coffee isn't first thing in the morning",
-            summary = "The time you have your first coffee matters more than most people realise. Getting the timing right means caffeine works harder, tolerance builds slower, and sleep stays protected — all without reducing how much you enjoy it.",
+            summary = "The time you have your first coffee matters more than most people realize. Getting the timing right means caffeine works harder, tolerance builds slower, and sleep stays protected — all without reducing how much you enjoy it.",
             keyFacts = listOf(
                 "Optimal first caffeine window: ~90 minutes after waking",
                 "Cortisol peaks right after waking — caffeine then is mostly wasted",
@@ -470,7 +470,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_caffeine_anxiety_title,
             icon = "😰",
-            colour = Color(0xFFD97706),
+            color = Color(0xFFD97706),
             category = TopicCategory.CAFFEINE,
             content = "Caffeine stimulates the release of adrenaline and activates the sympathetic nervous system — the same 'fight or flight' system triggered by stress and perceived danger. For most people at moderate doses this produces useful alertness. But in people with anxiety disorders, high cortisol levels, or genetic sensitivity to caffeine (linked to variations in the CYP1A2 enzyme), even moderate caffeine can trigger or significantly amplify anxiety, restlessness, and physical symptoms like a racing heart, sweating, and muscle tension. Caffeine also lowers the threshold for panic attacks in people with panic disorder. The key distinction is that caffeine doesn't create anxiety from nothing — it amplifies whatever background state already exists. If your baseline is already stressed or anxious, caffeine adds fuel to that fire.",
             previewText = "That second coffee might be feeding your anxiety, not your focus",
@@ -487,7 +487,7 @@ object EducationData {
                 "Heightened emotional reactivity and reduced stress tolerance",
                 "Poor sleep from late caffeine compounding next-day anxiety"
             ),
-            whatThisMeansForYou = "If you experience anxiety and also drink significant caffeine, reducing intake — even by one cup — is worth trialling for two weeks. Many people notice a marked reduction in baseline anxiety without realising caffeine was the driver. It's not weakness; it's biology.",
+            whatThisMeansForYou = "If you experience anxiety and also drink significant caffeine, reducing intake — even by one cup — is worth trialling for two weeks. Many people notice a marked reduction in baseline anxiety without realizing caffeine was the driver. It's not weakness; it's biology.",
             practicalTips = listOf(
                 "If anxiety is present, reduce caffeine gradually over 1–2 weeks (not cold turkey)",
                 "Switch one daily coffee to green tea — lower caffeine with L-theanine that blunts jitteriness",
@@ -500,7 +500,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_caffeine_sleep_title,
             icon = "🌙",
-            colour = Color(0xFFF59E0B),
+            color = Color(0xFFF59E0B),
             category = TopicCategory.CAFFEINE,
             content = "Caffeine disrupts sleep through its core mechanism of blocking adenosine receptors. Adenosine is what makes you feel progressively sleepier throughout the day; by blocking it, caffeine delays sleep pressure. But here's the underappreciated part: caffeine continues to block these receptors for hours after consumption — and when it finally clears, the accumulated adenosine floods the receptors at once, causing a rapid energy crash. More critically, even when caffeine doesn't prevent falling asleep, research by Matthew Walker and others has shown it measurably reduces the amount of slow-wave (deep) sleep — the most restorative stage. This means you can sleep 8 hours but still wake feeling unrefreshed if late caffeine is disrupting sleep architecture. This creates a self-perpetuating cycle: poor quality sleep → more caffeine to compensate → further sleep disruption.",
             previewText = "Caffeine is still in your system at midnight even if you feel tired",
@@ -520,7 +520,7 @@ object EducationData {
             whatThisMeansForYou = "If you've been telling yourself that caffeine 'doesn't affect your sleep' because you can fall asleep fine — check how you feel when you wake. Deep sleep quality is invisible until its absence starts showing up as persistent tiredness, poor mood, and slower thinking.",
             practicalTips = listOf(
                 "Move your caffeine cutoff to 1–2pm and track sleep quality for one week",
-                "If you're a slow caffeine metaboliser, 12pm may be the right cutoff for you",
+                "If you're a slow caffeine metabolizer, 12pm may be the right cutoff for you",
                 "Try two caffeine-free days and notice the sleep difference — the contrast is usually striking",
                 "Switch afternoon drinks to herbal tea: chamomile, peppermint, or rooibos"
             ),
@@ -530,7 +530,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_caffeine_crash_title,
             icon = "⚡",
-            colour = Color(0xFFEF4444),
+            color = Color(0xFFEF4444),
             category = TopicCategory.CAFFEINE,
             content = "The caffeine crash — the sharp drop in energy and alertness that follows a caffeine peak — is the result of adenosine floods. While caffeine is blocking adenosine receptors, adenosine continues to build up. When caffeine clears, this built-up adenosine binds rapidly to the now-available receptors, creating a sudden, often intense drop in energy. The crash is worsened by blood sugar fluctuations when caffeine is combined with sugar (as in energy drinks or sweet coffee), by inadequate sleep that causes higher underlying adenosine pressure, and by drinking caffeine on an empty stomach. High doses and rapid consumption accelerate the peak and steepen the crash. Understanding this cycle helps make deliberate choices about dose, timing, and food pairing that smooth out the energy curve significantly.",
             previewText = "The 3pm slump has a very specific biological cause",
@@ -559,9 +559,9 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_sugar_title,
             icon = "🍬",
-            colour = Color(0xFFF472B6),
+            color = Color(0xFFF472B6),
             category = TopicCategory.SUGAR,
-            content = "Added sugar — sucrose and fructose added to processed foods and drinks, as distinct from naturally occurring sugars in fruit — is metabolised differently to complex carbohydrates. It enters the bloodstream rapidly, causing a fast glucose spike, followed by an insulin response, followed by a drop that often falls below baseline — the classic energy crash. The World Health Organisation recommends limiting free sugars to under 10% of total calorie intake (roughly 50g per day for most adults), with the additional guidance that under 5% (about 25g) provides further health benefits. The difficulty is that sugar hides effectively in drinks — even ones marketed as healthy — making it easy to exceed the daily limit before eating a single meal.",
+            content = "Added sugar — sucrose and fructose added to processed foods and drinks, as distinct from naturally occurring sugars in fruit — is metabolized differently to complex carbohydrates. It enters the bloodstream rapidly, causing a fast glucose spike, followed by an insulin response, followed by a drop that often falls below baseline — the classic energy crash. The World Health Organization recommends limiting free sugars to under 10% of total calorie intake (roughly 50g per day for most adults), with the additional guidance that under 5% (about 25g) provides further health benefits. The difficulty is that sugar hides effectively in drinks — even ones marketed as healthy — making it easy to exceed the daily limit before eating a single meal.",
             previewText = "One can of cola is almost your entire daily sugar allowance",
             summary = "Added sugar hides in plain sight across most commercial drinks. The guidelines are clear, the impacts are real, and the amount hiding in everyday beverages is consistently surprising — even in products that don't taste particularly sweet.",
             keyFacts = listOf(
@@ -573,35 +573,35 @@ object EducationData {
             whatGoesWrong = listOf(
                 "Blood sugar spikes and crashes cause energy swings and increased hunger",
                 "High sugar intake is strongly associated with weight gain, particularly visceral fat",
-                "Excess sugar contributes to inflammation, skin breakouts, and accelerated ageing",
+                "Excess sugar contributes to inflammation, skin breakouts, and accelerated aging",
                 "Long-term high intake is linked to type 2 diabetes, fatty liver, and cardiovascular disease",
                 "Poor dental health — sugar feeds bacteria that erode tooth enamel"
             ),
-            whatThisMeansForYou = "You don't need to eliminate sugar — but reading labels on drinks is genuinely revelatory. Most people are surprised how quickly fruit juices, flavoured waters, and health drinks contribute to exceeding the daily limit. Swapping a few regular drinks makes a significant difference without feeling like deprivation.",
+            whatThisMeansForYou = "You don't need to eliminate sugar — but reading labels on drinks is genuinely revelatory. Most people are surprised how quickly fruit juices, flavored waters, and health drinks contribute to exceeding the daily limit. Swapping a few regular drinks makes a significant difference without feeling like deprivation.",
             practicalTips = listOf(
                 "Read the 'of which sugars' line on drink labels — not just total carbs",
                 "Sparkling water with fresh citrus or cucumber gives the fizz without the sugar",
-                "Choose whole fruit over juice — the fibre slows sugar absorption significantly",
-                "Energy drinks and flavoured coffees are among the highest hidden-sugar sources",
+                "Choose whole fruit over juice — the fiber slows sugar absorption significantly",
+                "Energy drinks and flavored coffees are among the highest hidden-sugar sources",
                 "Zero-sugar versions are a better swap than high-sugar originals — despite the debate"
             ),
             insightCallout = "Most people are surprised to find they exceed the WHO sugar guideline before their first meal of the day.",
             mythVsFact = listOf(
-                MythFact("Fruit juice is a healthy drink", "Juicing removes the fibre that slows sugar absorption. A glass of orange juice contains nearly as much sugar as cola — just with vitamins alongside it."),
-                MythFact("Natural sugar is always fine", "Fructose from fruit within whole food is buffered by fibre. Concentrated natural sugars in juice or smoothies behave more like added sugar metabolically.")
+                MythFact("Fruit juice is a healthy drink", "Juicing removes the fiber that slows sugar absorption. A glass of orange juice contains nearly as much sugar as cola — just with vitamins alongside it."),
+                MythFact("Natural sugar is always fine", "Fructose from fruit within whole food is buffered by fiber. Concentrated natural sugars in juice or smoothies behave more like added sugar metabolically.")
             ),
             hydraComment = "A lot of drinks market themselves as healthy while quietly loading you with sugar. Check the label 👀"
         ),
         EducationTopic(
             titleRes = R.string.edu_hidden_sugar_title,
             icon = "👀",
-            colour = Color(0xFFEC4899),
+            color = Color(0xFFEC4899),
             category = TopicCategory.SUGAR,
-            content = "Drinks are the single biggest vehicle for hidden sugar in most people's diets — and the category where marketing most consistently misleads. Sports drinks typically contain 14–17g of sugar per 500ml, often positioned as health products. Flavoured lattes from coffee chains can contain 30–50g of sugar per serving. 'Natural' energy drinks and vitamin waters frequently carry 15–25g. Kombucha — widely marketed as a wellness drink — contains 8–18g per bottle. Even supposedly clean products like smoothies can hit 40–60g of sugar per serving if they contain fruit concentrates or added sweeteners. The only reliable tool for navigating this is reading the actual label, specifically the 'of which sugars' figure per serving — and comparing it to the 25–50g daily guideline.",
-            previewText = "The drinks labelled healthy often have the most sugar",
-            summary = "Hidden sugar in drinks is one of the most common reasons people exceed their daily sugar limit without realising it. The worst offenders aren't always the obvious ones — often it's the health-positioned products that surprise people most.",
+            content = "Drinks are the single biggest vehicle for hidden sugar in most people's diets — and the category where marketing most consistently misleads. Sports drinks typically contain 14–17g of sugar per 500ml, often positioned as health products. Flavored lattes from coffee chains can contain 30–50g of sugar per serving. 'Natural' energy drinks and vitamin waters frequently carry 15–25g. Kombucha — widely marketed as a wellness drink — contains 8–18g per bottle. Even supposedly clean products like smoothies can hit 40–60g of sugar per serving if they contain fruit concentrates or added sweeteners. The only reliable tool for navigating this is reading the actual label, specifically the 'of which sugars' figure per serving — and comparing it to the 25–50g daily guideline.",
+            previewText = "The drinks labeled healthy often have the most sugar",
+            summary = "Hidden sugar in drinks is one of the most common reasons people exceed their daily sugar limit without realizing it. The worst offenders aren't always the obvious ones — often it's the health-positioned products that surprise people most.",
             keyFacts = listOf(
-                "Flavoured lattes: 30–50g sugar in a single serving",
+                "Flavored lattes: 30–50g sugar in a single serving",
                 "Sports drinks: 14–17g per 500ml — not just post-exercise",
                 "Vitamin waters and 'natural' energy drinks: 15–25g per bottle",
                 "Shop smoothies: 40–60g in a single cup with fruit concentrates"
@@ -609,14 +609,14 @@ object EducationData {
             whatGoesWrong = listOf(
                 "Unknowingly exceeding the daily sugar limit before lunch",
                 "Marketing language ('natural', 'vitamin-enriched', 'organic') masks high sugar content",
-                "Regular high-sugar drinks normalise sweet taste, making water feel insufficient",
+                "Regular high-sugar drinks normalize sweet taste, making water feel insufficient",
                 "Blood sugar instability from multiple sugary drinks across the day"
             ),
             whatThisMeansForYou = "The fix isn't complicated — it's just reading labels. Checking the 'of which sugars' per serving on any drink before buying it takes seconds and gives you genuine control over something that quietly adds up over years.",
             practicalTips = listOf(
                 "Always check 'of which sugars' per serving — not just calories or total carbs",
                 "Black coffee, plain tea, and sparkling water are zero-sugar drink defaults",
-                "Kombucha is a good swap for fizzy drinks, but choose low-sugar varieties (under 5g)",
+                "Kombucha is a good swap for soda, but choose low-sugar varieties (under 5g)",
                 "Make your own smoothies with whole fruit to know exactly what's in them"
             ),
             insightCallout = "The healthiest-looking drink in the café is sometimes the one with the most sugar. The label always tells the truth.",
@@ -625,7 +625,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_sugar_crash_title,
             icon = "📊",
-            colour = Color(0xFFFB7185),
+            color = Color(0xFFFB7185),
             category = TopicCategory.SUGAR,
             content = "A sugar crash — formally called reactive hypoglycaemia — occurs when a rapid rise in blood glucose triggers a sharp insulin response that overshoots, driving blood sugar below the normal range. The sequence is predictable: high-sugar food or drink causes a fast glucose spike, insulin is released in proportion to that spike (sometimes exceeding what's needed), blood sugar drops rapidly, and the resulting low triggers physical symptoms including shakiness, irritability, difficulty concentrating, intense hunger, and sometimes headache or nausea. The higher and faster the initial spike, the steeper the subsequent drop. Foods that combine high sugar with high caffeine — energy drinks, sweet coffee, sugary pre-workouts — create particularly sharp cycles because caffeine independently elevates cortisol and adds to blood glucose instability.",
             previewText = "Your afternoon energy crash is entirely predictable — and fixable",
@@ -634,7 +634,7 @@ object EducationData {
                 "Reactive hypoglycaemia: blood sugar drops sharply after a high spike",
                 "Symptoms peak 1–3 hours after consuming high-sugar food or drink",
                 "Caffeine combined with sugar accelerates and steepens the cycle",
-                "Fibre and protein dramatically slow glucose absorption and blunt crashes"
+                "Fiber and protein dramatically slow glucose absorption and blunt crashes"
             ),
             whatGoesWrong = listOf(
                 "Shakiness, irritability, and intense hunger between meals",
@@ -642,19 +642,19 @@ object EducationData {
                 "Reaching for more sugar to fix the crash, perpetuating the cycle",
                 "Energy becomes unpredictable and hard to manage across the day"
             ),
-            whatThisMeansForYou = "If your energy swings up sharply after sweet drinks and crashes a couple of hours later, the cycle is sugar-driven. The simplest fix is pairing sweet things with fibre or protein — a banana with a handful of almonds, for example — which slows absorption and prevents the spike-drop pattern.",
+            whatThisMeansForYou = "If your energy swings up sharply after sweet drinks and crashes a couple of hours later, the cycle is sugar-driven. The simplest fix is pairing sweet things with fiber or protein — a banana with a handful of almonds, for example — which slows absorption and prevents the spike-drop pattern.",
             practicalTips = listOf(
-                "Always pair sweet drinks or snacks with a source of protein or fibre",
-                "Whole fruit causes a smaller spike than juice because fibre slows absorption",
+                "Always pair sweet drinks or snacks with a source of protein or fiber",
+                "Whole fruit causes a smaller spike than juice because fiber slows absorption",
                 "Avoid high-sugar drinks on an empty stomach — this creates the sharpest spikes",
-                "Switch from fizzy drinks to sparkling water with a small amount of fruit juice"
+                "Switch from soda to sparkling water with a small amount of fruit juice"
             ),
             hydraComment = "That 3pm energy slump after a sweet drink? That's the crash talking. You can prevent it 📊"
         ),
         EducationTopic(
             titleRes = R.string.edu_sweeteners_title,
             icon = "🔬",
-            colour = Color(0xFFE879F9),
+            color = Color(0xFFE879F9),
             category = TopicCategory.SUGAR,
             content = "Artificial sweeteners — including aspartame, sucralose, acesulfame K, and saccharin — provide sweetness with minimal or zero calories and no blood sugar impact. They are approved as safe by major regulatory bodies including the FDA, EFSA, and WHO at normal consumption levels. However, research on their long-term effects on gut microbiome composition, appetite regulation, and insulin response is ongoing and inconclusive. Some studies suggest that intensely sweet tastes (even without calories) may maintain a preference for very sweet foods, potentially affecting eating patterns over time. More recent research has raised questions about cardiovascular effects of some sweeteners (particularly erythritol and xylitol at very high doses), though these findings are preliminary. For most people, artificially sweetened drinks are a substantially better choice than their sugary equivalents — the key risk is using them as permission to overeat elsewhere.",
             previewText = "Sweeteners aren't the villain they're made out to be",
@@ -671,12 +671,12 @@ object EducationData {
                 "Maintaining a high preference for very sweet tastes makes water feel dull",
                 "Some people experience digestive sensitivity to certain sweeteners (sorbitol, xylitol)"
             ),
-            whatThisMeansForYou = "If you're switching from regular fizzy drinks to zero-sugar versions, that's a genuine improvement. The goal longer-term is reducing the dependence on intense sweetness — but as a transition strategy, sugar-free works. Don't let perfect be the enemy of better.",
+            whatThisMeansForYou = "If you're switching from regular soda to zero-sugar versions, that's a genuine improvement. The goal longer-term is reducing the dependence on intense sweetness — but as a transition strategy, sugar-free works. Don't let perfect be the enemy of better.",
             practicalTips = listOf(
                 "Zero-sugar drinks are a better choice than high-sugar equivalents for most people",
                 "Gradually reduce sweetness preference by mixing full-sugar with sparkling water",
                 "Don't treat 'diet' or 'zero' drinks as a free pass for extra sweet food elsewhere",
-                "Experiment with naturally flavoured water (mint, citrus, ginger) to reduce sweetener reliance"
+                "Experiment with naturally flavored water (mint, citrus, ginger) to reduce sweetener reliance"
             ),
             mythVsFact = listOf(
                 MythFact("Artificial sweeteners cause cancer", "At doses consumed in everyday drinks, there is no established cancer risk. The studies suggesting risk used far higher amounts than any person would realistically consume."),
@@ -687,7 +687,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_alcohol_title,
             icon = "🍷",
-            colour = Color(0xFFA855F7),
+            color = Color(0xFFA855F7),
             category = TopicCategory.ALCOHOL,
             content = "Alcohol's dehydrating mechanism is specific and significant. Ethanol suppresses the production of antidiuretic hormone (ADH), also known as vasopressin, in the pituitary gland. ADH normally signals the kidneys to reabsorb water and concentrate urine. Without it, the kidneys produce far more dilute urine — approximately 100–120ml of extra fluid loss per standard drink. This is in addition to the volume of the drink itself, meaning alcohol creates a net fluid deficit rather than contributing to hydration. Spirits are the most dehydrating because they contain the highest ethanol concentration per volume. Beer dehydrates less per glass than spirits, but the volume consumed often makes total dehydration comparable. Wine sits in between. The dry mouth, headache, and fatigue of a hangover are substantially dehydration symptoms amplified by acetaldehyde (the toxic metabolite of alcohol).",
             previewText = "Alcohol takes more fluid from your body than it gives",
@@ -709,7 +709,7 @@ object EducationData {
             practicalTips = listOf(
                 "Alternate every alcoholic drink with a full glass of still water",
                 "Drink a large glass of water before bed after a night out",
-                "Eat a proper meal before or alongside drinking — it slows alcohol absorption significantly",
+                "Eat a real meal before or alongside drinking — it slows alcohol absorption significantly",
                 "Avoid alcohol before exercise or on very hot days — dehydration compounds quickly",
                 "Lower-ABV options (wine spritzers, low-alcohol beer) significantly reduce fluid loss"
             ),
@@ -719,9 +719,9 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_alcohol_sleep_title,
             icon = "🛏️",
-            colour = Color(0xFF9333EA),
+            color = Color(0xFF9333EA),
             category = TopicCategory.ALCOHOL,
-            content = "The popular belief that alcohol helps sleep is one of the most consequential misconceptions in health and wellness. While alcohol does reduce the time it takes to fall asleep (sleep latency), it severely disrupts sleep architecture — specifically REM sleep, which is the stage associated with emotional processing, memory consolidation, and mental restoration. Even moderate drinking (1–2 units) measurably reduces REM sleep in the first half of the night. The rebound effect in the second half of the night — as alcohol is metabolised — causes lighter, more fragmented sleep and earlier waking. Heart rate remains elevated throughout the night, and sleep quality monitoring consistently shows significantly poorer sleep scores on nights with alcohol, even when total sleep hours are similar. Over time, using alcohol as a sleep aid creates dependency and progressively worsens the underlying sleep issues it's masking.",
+            content = "The popular belief that alcohol helps sleep is one of the most consequential misconceptions in health and wellness. While alcohol does reduce the time it takes to fall asleep (sleep latency), it severely disrupts sleep architecture — specifically REM sleep, which is the stage associated with emotional processing, memory consolidation, and mental restoration. Even moderate drinking (1–2 units) measurably reduces REM sleep in the first half of the night. The rebound effect in the second half of the night — as alcohol is metabolized — causes lighter, more fragmented sleep and earlier waking. Heart rate remains elevated throughout the night, and sleep quality monitoring consistently shows significantly poorer sleep scores on nights with alcohol, even when total sleep hours are similar. Over time, using alcohol as a sleep aid creates dependency and progressively worsens the underlying sleep issues it's masking.",
             previewText = "That nightcap is costing you deep sleep you won't notice losing",
             summary = "Alcohol and good sleep are a genuine contradiction. It feels like a relaxing wind-down, but the science is consistent: even small amounts meaningfully damage sleep quality in ways you feel the next day — even if you don't connect the cause.",
             keyFacts = listOf(
@@ -749,9 +749,9 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_hangovers_title,
             icon = "🥴",
-            colour = Color(0xFF7C3AED),
+            color = Color(0xFF7C3AED),
             category = TopicCategory.ALCOHOL,
-            content = "A hangover is a cluster of symptoms caused by several simultaneous processes: dehydration from ADH suppression; acetaldehyde toxicity as the liver metabolises alcohol; alcohol-induced inflammation through cytokine release; disrupted sleep architecture; blood sugar fluctuations; and, for those with alcohol sensitivity, a histamine response from fermented drinks. Contrary to popular belief, the primary hangover driver is acetaldehyde (a toxic metabolite) and systemic inflammation — not dehydration alone. This is why drinking water helps with headache and dry mouth but doesn't resolve the nausea, fatigue, and cognitive fog that are inflammation and acetaldehyde-driven. There is no proven 'hangover cure' — the only effective strategy is time, rest, and supportive care. Greasy food, paracetamol (never ibuprofen on an empty stomach after drinking), hydration, electrolytes, and sleep are the evidence-supported supports.",
+            content = "A hangover is a cluster of symptoms caused by several simultaneous processes: dehydration from ADH suppression; acetaldehyde toxicity as the liver metabolizes alcohol; alcohol-induced inflammation through cytokine release; disrupted sleep architecture; blood sugar fluctuations; and, for those with alcohol sensitivity, a histamine response from fermented drinks. Contrary to popular belief, the primary hangover driver is acetaldehyde (a toxic metabolite) and systemic inflammation — not dehydration alone. This is why drinking water helps with headache and dry mouth but doesn't resolve the nausea, fatigue, and cognitive fog that are inflammation and acetaldehyde-driven. There is no proven 'hangover cure' — the only effective strategy is time, rest, and supportive care. Greasy food, paracetamol (never ibuprofen on an empty stomach after drinking), hydration, electrolytes, and sleep are the evidence-supported supports.",
             previewText = "A hangover is three different problems happening at once",
             summary = "Hangovers are more complex than just dehydration. Understanding what's actually happening makes it easier to support your body properly — and to avoid the myths that don't help.",
             keyFacts = listOf(
@@ -769,7 +769,7 @@ object EducationData {
             whatThisMeansForYou = "The best hangover strategy is pre-emptive: alternating drinks with water, eating a full meal, and having 500ml of water with an electrolyte before bed reduces the severity reliably. After the fact, rest, oral rehydration, and paracetamol if needed are the only genuinely effective tools.",
             practicalTips = listOf(
                 "Drink 500ml of water with an electrolyte tablet before sleeping after a night out",
-                "Eat a proper meal before or during drinking — food slows alcohol absorption dramatically",
+                "Eat a real meal before or during drinking — food slows alcohol absorption dramatically",
                 "Paracetamol for headache is safer than ibuprofen on an irritated stomach",
                 "Avoid 'hair of the dog' — it delays and sometimes worsens the eventual hangover",
                 "Bland carbohydrates (toast, rice) are the most tolerated food during a hangover"
@@ -779,7 +779,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_drinking_hydration_title,
             icon = "🫧",
-            colour = Color(0xFFBF5AF2),
+            color = Color(0xFFBF5AF2),
             category = TopicCategory.ALCOHOL,
             content = "Mitigating alcohol's dehydrating effects is practical and meaningful, even if no strategy fully eliminates the net fluid deficit that ethanol creates. The most evidence-supported approaches are: eating a substantial meal before or during drinking, which slows alcohol absorption and reduces the ADH suppression effect; alternating alcoholic drinks with water throughout the evening, which partially replaces ongoing fluid losses; choosing lower-ABV options where possible, since dehydration is directly proportional to alcohol content; and drinking 500ml of water with an electrolyte source before bed, which provides the body's best opportunity for overnight rehydration. Drinking coconut water or oral rehydration salts before sleep provides superior electrolyte replacement compared to plain water alone, because alcohol also depletes sodium and potassium alongside fluid.",
             previewText = "Two simple habits that make a real difference the morning after",
@@ -797,7 +797,7 @@ object EducationData {
             ),
             whatThisMeansForYou = "The most effective single habit you can build around drinking is the pre-bed routine: 500ml of water, an electrolyte tablet or coconut water, and a light snack if your stomach allows it. It sounds simple because it is — and the next-day difference is consistent.",
             practicalTips = listOf(
-                "Eat a proper meal — not snacks — before or during a drinking occasion",
+                "Eat a real meal — not snacks — before or during a drinking occasion",
                 "One glass of water for every alcoholic drink throughout the evening",
                 "Keep electrolyte tablets or coconut water at home for the pre-bed routine",
                 "Choose wine spritzers, low-alcohol beer, or lighter options when possible"
@@ -807,7 +807,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_energy_title,
             icon = "🔋",
-            colour = Color(0xFFFACC15),
+            color = Color(0xFFFACC15),
             category = TopicCategory.ENERGY_DRINKS,
             content = "Energy drinks typically contain 80–200mg of caffeine per 500ml can, plus varying amounts of sugar, taurine, guarana, B vitamins, and other additives. The combination of high caffeine and significant sugar creates a pronounced spike-and-crash cycle: blood glucose rises rapidly from the sugar, energy and alertness increase from the caffeine, then both decline as insulin responds to the glucose and caffeine begins to clear. Taurine is an amino acid present in most energy drinks; at the quantities used, evidence for any independent benefit beyond placebo is weak. The dehydrating effect of energy drinks comes from both the caffeine (mild diuretic at higher doses) and the high sugar content drawing water into the digestive tract. This is why energy drinks appear as a significant dehydration penalty in HydraHeart — the gross liquid volume is misleading as a hydration measure.",
             previewText = "Energy drinks are engineered for a spike, not for sustained energy",
@@ -833,7 +833,7 @@ object EducationData {
                 "B vitamins and taurine are not 'magic' — the stimulant effect comes from the caffeine",
                 "One per day maximum; avoid after 2pm to protect sleep"
             ),
-            insightCallout = "The buzz in an energy drink is the caffeine. Everything else is marketing and flavouring.",
+            insightCallout = "The buzz in an energy drink is the caffeine. Everything else is marketing and flavoring.",
             mythVsFact = listOf(
                 MythFact("Taurine gives energy drinks their effect", "Taurine is an amino acid with some physiological roles, but evidence for it causing stimulation at energy drink doses is very weak. The effect is from caffeine."),
                 MythFact("Sugar-free energy drinks are fine to drink freely", "They remove the sugar issue but the high caffeine content still carries all the same sleep, anxiety, and cardiovascular concerns.")
@@ -843,7 +843,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_energy_vs_coffee_title,
             icon = "⚡",
-            colour = Color(0xFFFACC15),
+            color = Color(0xFFFACC15),
             category = TopicCategory.ENERGY_DRINKS,
             content = "Although a strong cup of coffee and a standard energy drink can contain similar amounts of caffeine, energy drinks feel more intense for several compounding reasons. First, the caffeine is often paired with guarana — a natural caffeine source that is absorbed more slowly and extends the stimulant window. Second, the rapid sugar load in most energy drinks causes a simultaneous blood glucose spike, amplifying alertness in the short term but sharpening the eventual crash. Third, energy drinks are carbonated, which accelerates gastric emptying — meaning caffeine reaches the bloodstream faster than it does from coffee. Fourth, many people drink an entire 500ml can in one sitting, consuming the full caffeine dose in 10–15 minutes, whereas coffee is typically sipped over 20–30 minutes. The combination of delivery speed, sugar, and additional stimulants creates a more pronounced and less controllable stimulant effect than equivalent coffee.",
             previewText = "The same caffeine hits very differently when it arrives all at once",
@@ -874,7 +874,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_energy_crash_title,
             icon = "📉",
-            colour = Color(0xFFFACC15),
+            color = Color(0xFFFACC15),
             category = TopicCategory.ENERGY_DRINKS,
             content = "The crash after an energy drink is the result of two mechanisms colliding simultaneously. The first is the caffeine-adenosine rebound: caffeine works by blocking adenosine receptors in the brain, delaying the accumulation of the sleepiness signal. When caffeine clears — typically 1–2 hours after a large dose — adenosine floods back, often more intensely than before the drink because it has been building up throughout the blocking period. The second mechanism is the blood glucose crash: the rapid sugar absorption from the drink causes a sharp insulin response, which drives blood glucose down below baseline — leaving you more fatigued than if you had never had the sugar at all. These two crashes are temporally aligned, so when the energy drink wears off, both effects hit at roughly the same time. The result is a fatigue that feels more pronounced than the tiredness you started with.",
             previewText = "The harder the spike, the harder the fall — there is no avoiding this",
@@ -887,7 +887,7 @@ object EducationData {
             ),
             whatGoesWrong = listOf(
                 "Reaching for another energy drink to manage the crash creates a dependency loop",
-                "Repeated large spikes and crashes destabilise energy levels throughout the day",
+                "Repeated large spikes and crashes destabilize energy levels throughout the day",
                 "Late-afternoon crashes make it hard to function without additional stimulants",
                 "Over time the pattern disrupts circadian rhythm and natural energy cycles"
             ),
@@ -905,7 +905,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_energy_alcohol_title,
             icon = "🍹",
-            colour = Color(0xFFFACC15),
+            color = Color(0xFFFACC15),
             category = TopicCategory.ENERGY_DRINKS,
             content = "Mixing energy drinks with alcohol is genuinely dangerous in a way that goes beyond just the two substances combined. Alcohol is a central nervous system depressant — it slows reactions, impairs coordination, and produces the subjective feeling of intoxication that signals the body is impaired. Caffeine is a CNS stimulant. When the two are combined, the stimulant effect of caffeine significantly masks the sedative signals of alcohol: you feel more alert, more capable of continuing to drink, and less intoxicated than you actually are. This creates a dangerous disconnect between perceived intoxication and actual impairment — blood alcohol concentration rises as if you were drinking without the mixer, but your subjective experience is much closer to sobriety. Multiple studies have found that people who mix energy drinks and alcohol consume more alcohol per session, are more likely to make risky decisions, and are more likely to experience alcohol-related harm than those who drink alcohol alone. The combination does not reduce blood alcohol — it just disguises it.",
             previewText = "It makes you feel sober while your blood alcohol climbs just as high",
@@ -937,7 +937,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_energy_sugarfree_title,
             icon = "🏷️",
-            colour = Color(0xFFFACC15),
+            color = Color(0xFFFACC15),
             category = TopicCategory.ENERGY_DRINKS,
             content = "Sugar-free energy drinks replace sucrose and glucose with artificial sweeteners — typically sucralose, acesulfame-K, or erythritol. This removes the blood glucose spike and the corresponding insulin crash, which is a genuine improvement for energy stability and caloric intake. However, every other aspect of the energy drink remains entirely unchanged. The caffeine content is identical — typically 80–160mg per 500ml. The dehydrating effect from high caffeine persists. The sleep disruption risk from late consumption is exactly the same. The anxiety, palpitation, and tolerance-building effects of the caffeine are unchanged. The caffeine crash — driven by adenosine rebound rather than blood sugar — still happens. The net hydration deficit tracked in HydraHeart is still present, though slightly smaller than the full-sugar version. Sugar-free is the better of two options if you are going to drink energy drinks regularly, but it is worth being clear about what it actually solves and what it does not.",
             previewText = "Sugar-free fixes the sugar problem, but every caffeine risk stays exactly the same",
@@ -968,23 +968,23 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_skin_title,
             icon = "✨",
-            colour = Color(0xFFEC4899),
+            color = Color(0xFFEC4899),
             category = TopicCategory.BEAUTY,
-            content = "Your skin is your body's largest organ and contains approximately 64% water. Its primary barrier function — protecting against pathogens, UV, and transepidermal water loss — depends on adequate cellular hydration. When you're consistently well-hydrated, the stratum corneum (outer skin layer) retains flexibility and integrity; when dehydrated, it becomes compromised, leading to dryness, tightening, and increased sensitivity. Research has shown that in people who typically drink below adequate levels, increasing water intake produces measurable improvements in skin hydration, elasticity, and density within four weeks. The relationship between hydration and the visible signs of ageing (fine lines, dullness) is genuine — dehydrated skin amplifies the appearance of fine lines because it lacks the plumpness that keeps them less visible. Skincare products work at the surface; hydration works at the cellular level — and the difference is visible.",
+            content = "Your skin is your body's largest organ and contains approximately 64% water. Its primary barrier function — protecting against pathogens, UV, and transepidermal water loss — depends on adequate cellular hydration. When you're consistently well-hydrated, the stratum corneum (outer skin layer) retains flexibility and integrity; when dehydrated, it becomes compromised, leading to dryness, tightening, and increased sensitivity. Research has shown that in people who typically drink below adequate levels, increasing water intake produces measurable improvements in skin hydration, elasticity, and density within four weeks. The relationship between hydration and the visible signs of aging (fine lines, dullness) is genuine — dehydrated skin amplifies the appearance of fine lines because it lacks the plumpness that keeps them less visible. Skincare products work at the surface; hydration works at the cellular level — and the difference is visible.",
             previewText = "No serum works as well as drinking enough water consistently",
             summary = "Your skin reflects internal hydration more visibly than almost any other system. Skincare products work at the surface — but hydration works from within, and the difference shows in a way no serum can replicate.",
             keyFacts = listOf(
                 "Your skin is approximately 64% water",
                 "Dehydration accelerates the visible appearance of fine lines and dullness",
                 "Improved elasticity is measurable within 4 weeks of better hydration habits",
-                "The skin barrier — your protection against ageing and infection — depends on hydration"
+                "The skin barrier — your protection against aging and infection — depends on hydration"
             ),
             whatGoesWrong = listOf(
                 "Skin becomes dry, tight, and more prone to irritation and sensitivity",
                 "Fine lines appear more pronounced because dehydrated skin lacks plumpness",
                 "Complexion looks dull, uneven, and less luminous",
                 "Dark circles and puffiness are worsened by fluid retention from poor overall balance",
-                "Chronic dehydration accelerates visible skin ageing over years"
+                "Chronic dehydration accelerates visible skin aging over years"
             ),
             whatThisMeansForYou = "The most affordable and underrated skincare step costs nothing — it's just consistent daily water intake. If you're spending significant amounts on topical skincare while not hitting your water target consistently, the internal foundation isn't there to support what goes on the surface.",
             practicalTips = listOf(
@@ -1000,7 +1000,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_lips_dry_title,
             icon = "💋",
-            colour = Color(0xFFF43F5E),
+            color = Color(0xFFF43F5E),
             category = TopicCategory.BEAUTY,
             content = "The lips are uniquely vulnerable to dehydration because they are among the thinnest skin on the body, contain no oil glands to provide self-moisturisation, and are constantly exposed to evaporation through breathing and speaking. The lip mucosa is also highly permeable, meaning moisture loss is rapid compared to facial skin. Lip dryness and chapping are among the earliest and most visible signs of systemic dehydration, often appearing before other symptoms are noticeable. Environmental factors compound the problem: cold or dry air, sun exposure, central heating, and wind all accelerate evaporative moisture loss from the lips. Habitual lip licking is counterproductive — saliva evaporates quickly and takes additional moisture from the lips with it, worsening dryness over time. Consistent internal hydration is the most effective long-term solution.",
             previewText = "Reach for water before you reach for lip balm",
@@ -1030,11 +1030,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_dark_circles_title,
             icon = "👁️",
-            colour = Color(0xFFFDA4AF),
+            color = Color(0xFFFDA4AF),
             category = TopicCategory.BEAUTY,
             content = "Dark circles under the eyes are caused by several factors, and dehydration is one of the most direct contributors. When the body is under-hydrated, the delicate tissue under the eyes — where skin is thinnest — becomes more translucent, making the blood vessels and dark tissue beneath more visible. The skin also loses plumpness, causing slight hollowing that creates a shadow effect. Simultaneously, dehydration promotes water retention as a compensatory mechanism, which can cause puffiness and swelling — making the shadow-hollow contrast more pronounced. Salt, alcohol, and poor sleep all compound the effect: salt causes fluid retention around the eyes; alcohol disrupts sleep and worsens puffiness; poor sleep increases blood vessel dilation beneath thin skin. Addressing hydration is one of the few approaches that genuinely targets multiple causes simultaneously.",
             previewText = "Dehydration makes dark circles visibly worse — the fix is simpler than you think",
-            summary = "Dark circles have multiple causes — genetics, sleep, and ageing all play a role — but dehydration is a consistent aggravator that's easy to overlook and worth addressing first before anything else.",
+            summary = "Dark circles have multiple causes — genetics, sleep, and aging all play a role — but dehydration is a consistent aggravator that's easy to overlook and worth addressing first before anything else.",
             keyFacts = listOf(
                 "Under-eye skin is the thinnest on the body — most sensitive to dehydration",
                 "Dehydration causes skin to thin and lose plumpness, deepening the shadow",
@@ -1060,9 +1060,9 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_hair_dry_title,
             icon = "💆",
-            colour = Color(0xFFFF8FAB),
+            color = Color(0xFFFF8FAB),
             category = TopicCategory.BEAUTY,
-            content = "Hair strands are approximately 25% water, and adequate hydration is essential for maintaining hair elasticity, shine, and strength. The hair shaft is a dead structure — it doesn't receive nutrients from blood vessels — but the follicle that produces it is very much alive and dependent on proper blood flow and nutrient delivery, both of which are impaired by dehydration. When the body is consistently under-hydrated, it prioritises fluid delivery to vital organs, leaving hair follicles with reduced supply. This can slow hair growth rate, make strands more brittle and prone to breakage, and reduce scalp moisture, contributing to flakiness and itchiness. Hair products work externally; scalp and strand health from the inside depends on consistent internal hydration, micronutrient supply, and blood flow.",
+            content = "Hair strands are approximately 25% water, and adequate hydration is essential for maintaining hair elasticity, shine, and strength. The hair shaft is a dead structure — it doesn't receive nutrients from blood vessels — but the follicle that produces it is very much alive and dependent on proper blood flow and nutrient delivery, both of which are impaired by dehydration. When the body is consistently under-hydrated, it prioritizes fluid delivery to vital organs, leaving hair follicles with reduced supply. This can slow hair growth rate, make strands more brittle and prone to breakage, and reduce scalp moisture, contributing to flakiness and itchiness. Hair products work externally; scalp and strand health from the inside depends on consistent internal hydration, micronutrient supply, and blood flow.",
             previewText = "Healthy hair starts from inside, not from what you put on it",
             summary = "Most hair health conversations focus on external products — but the foundation of healthy hair is internal. Dehydration directly affects the follicle's nutrient supply and the strand's moisture content in ways no conditioner fully corrects.",
             keyFacts = listOf(
@@ -1089,11 +1089,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_calcium_title,
             icon = "🦴",
-            colour = Color(0xFFFEF3C7),
+            color = Color(0xFFFEF3C7),
             category = TopicCategory.WELLBEING,
             content = "Calcium is the most abundant mineral in the human body and far more than a bone-building nutrient. It's essential for muscle contraction (including the heart), nerve signal transmission, blood clotting, and hormone secretion. The vast majority of body calcium — about 99% — is stored in bones and teeth, where it provides structural strength. The remaining 1% in the blood is tightly regulated because even small fluctuations cause serious disruptions to heart and muscle function. Adults require approximately 1000mg per day, rising to 1200mg for women over 50 and men over 70 as bone density maintenance becomes more critical. Vitamin D is essential for calcium absorption from the gut — without adequate vitamin D, calcium intake becomes far less effective regardless of how much you consume.",
             previewText = "Calcium matters long after you stop growing — most people don't get enough",
-            summary = "Calcium does far more than build bones. It's essential for muscle contraction, nerve signalling, and blood clotting. Most people associate it with childhood, but consistent calcium intake matters throughout your entire life.",
+            summary = "Calcium does far more than build bones. It's essential for muscle contraction, nerve signaling, and blood clotting. Most people associate it with childhood, but consistent calcium intake matters throughout your entire life.",
             keyFacts = listOf(
                 "Daily target: 1000mg for most adults (1200mg for women over 50)",
                 "One glass of whole milk provides approximately 300mg",
@@ -1118,7 +1118,7 @@ object EducationData {
                 "Include dairy or fortified plant alternatives with at least two meals per day",
                 "Vitamin D supports calcium absorption — get some sunlight or supplement in winter",
                 "Dark leafy greens like kale and bok choy are excellent plant-based sources",
-                "Calcium supplements are less effective than food sources — prioritise dietary intake",
+                "Calcium supplements are less effective than food sources — prioritize dietary intake",
                 "Weight-bearing exercise (walking, running, strength training) further protects bone density"
             ),
             insightCallout = "Your bones are silently depending on what you eat today. The consequences of neglect show up decades later.",
@@ -1127,7 +1127,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_brain_fog_title,
             icon = "🧠",
-            colour = Color(0xFF818CF8),
+            color = Color(0xFF818CF8),
             category = TopicCategory.WELLBEING,
             content = "Brain fog — the subjective experience of mental haziness, difficulty concentrating, slow thinking, and reduced cognitive clarity — has several causes, and dehydration is one of the most common and most overlooked. The brain is approximately 75% water, and even mild dehydration measurably impairs working memory, attention, and psychomotor speed. Research shows that 1–2% dehydration reduces cognitive performance in tasks requiring sustained concentration, and the effect is dose-dependent — more dehydration, more impairment. Beyond dehydration, brain fog is associated with poor sleep, blood sugar instability, excess caffeine or alcohol, and chronic inflammation from poor diet. The overlap of causes makes it important to address the basics — hydration, sleep, nutrition, and movement — before assuming a more complex cause.",
             previewText = "Brain fog is usually a symptom, not a condition — and water is often the fix",
@@ -1147,8 +1147,8 @@ object EducationData {
             whatThisMeansForYou = "Before assuming brain fog has a complex cause, check the basics: How much water have you had today? How well did you sleep? Have you eaten balanced meals? These aren't dismissive questions — they genuinely account for the majority of mild cognitive impairment most people experience.",
             practicalTips = listOf(
                 "Drink 400ml of water when mental clarity drops — wait 20 minutes before escalating to caffeine",
-                "Eat balanced meals with protein and slow carbs to stabilise blood sugar and thinking",
-                "Prioritise sleep quality — poor deep sleep is one of the biggest fog drivers",
+                "Eat balanced meals with protein and slow carbs to stabilize blood sugar and thinking",
+                "Prioritize sleep quality — poor deep sleep is one of the biggest fog drivers",
                 "Regular gentle movement (a 10-minute walk) improves blood flow and clears fog quickly"
             ),
             insightCallout = "Dehydration can make you feel genuinely foggy and slow — and the fix often takes less than 30 minutes.",
@@ -1157,11 +1157,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_mood_hydration_title,
             icon = "🌸",
-            colour = Color(0xFFA78BFA),
+            color = Color(0xFFA78BFA),
             category = TopicCategory.WELLBEING,
             content = "The relationship between hydration and mood is well-documented but underappreciated. Multiple studies — including research from the University of Connecticut's Human Performance Laboratory — have shown that mild dehydration (as little as 1.5% fluid loss) causes statistically significant increases in fatigue, anxiety, tension, and negative mood, alongside reductions in energy and cognitive performance. The mechanism involves several pathways: reduced blood flow to the brain, changes in neurotransmitter synthesis (serotonin production requires adequate hydration), hormonal stress responses triggered by dehydration, and the physical discomfort of symptoms like headache and fatigue which themselves influence mood. Interestingly, some of these mood effects are more pronounced in women than men in controlled studies — likely related to hormonal interactions with fluid regulation.",
             previewText = "Your mood is more sensitive to dehydration than your body is",
-            summary = "Your mood and hydration are more connected than most people realise. The science is clear: even mild under-hydration changes how you feel emotionally — not just physically — and it's one of the most underappreciated drivers of a flat, irritable, or anxious baseline.",
+            summary = "Your mood and hydration are more connected than most people realize. The science is clear: even mild under-hydration changes how you feel emotionally — not just physically — and it's one of the most underappreciated drivers of a flat, irritable, or anxious baseline.",
             keyFacts = listOf(
                 "1.5% dehydration significantly increases anxiety, fatigue, and negative mood",
                 "Serotonin synthesis is partially dependent on adequate hydration",
@@ -1187,11 +1187,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_sleep_hydration_title,
             icon = "🌙",
-            colour = Color(0xFF6366F1),
+            color = Color(0xFF6366F1),
             category = TopicCategory.WELLBEING,
             content = "Hydration and sleep have a bidirectional relationship. Dehydration impairs sleep quality by increasing core body temperature (hydration helps with temperature regulation), increasing the likelihood of nocturnal leg cramps (often electrolyte-related but compounded by dehydration), and causing discomfort that disrupts sleep continuity. Conversely, poor sleep impairs the body's fluid-regulating hormone production — including ADH and cortisol — affecting the next day's hydration status and increasing cravings for caffeinated and high-sugar drinks. The body also manages much of its fluid regulation and renal function during the night. Drinking large amounts close to bedtime disrupts sleep through nocturia (waking to urinate), so the goal is to front-load intake during the day, taper down in the evening, and rehydrate promptly in the morning.",
             previewText = "Hydration and sleep are quietly affecting each other every single night",
-            summary = "Hydration and sleep influence each other more than most people realise. Poor habits with one tend to undermine the other — creating a cycle that affects energy, mood, and health in overlapping ways.",
+            summary = "Hydration and sleep influence each other more than most people realize. Poor habits with one tend to undermine the other — creating a cycle that affects energy, mood, and health in overlapping ways.",
             keyFacts = listOf(
                 "Dehydration raises core temperature and causes cramps that disrupt sleep",
                 "Poor sleep impairs ADH production, affecting next-day hydration",
@@ -1216,16 +1216,16 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_hydration_habit_title,
             icon = "✅",
-            colour = Color(0xFFFB923C),
+            color = Color(0xFFFB923C),
             category = TopicCategory.HABITS,
-            content = "Building a consistent hydration habit follows the same principles as any other behaviour change: environment design, habit stacking, and identity-based framing matter more than willpower alone. Environment design — having water visible, accessible, and ready to drink — is the single most effective intervention in hydration research, reducing the friction of drinking to essentially zero. Habit stacking involves linking water drinking to existing habits (after waking, before coffee, with each meal, before bed) so that the new behaviour rides on established ones. Identity framing — thinking of yourself as someone who takes care of their body, rather than someone 'trying to drink more water' — creates sustainable motivation. Apps, tracking, and reminder systems provide useful scaffolding while habits are forming, though the goal is eventually for the behaviour to feel automatic.",
+            content = "Building a consistent hydration habit follows the same principles as any other behavior change: environment design, habit stacking, and identity-based framing matter more than willpower alone. Environment design — having water visible, accessible, and ready to drink — is the single most effective intervention in hydration research, reducing the friction of drinking to essentially zero. Habit stacking involves linking water drinking to existing habits (after waking, before coffee, with each meal, before bed) so that the new behavior rides on established ones. Identity framing — thinking of yourself as someone who takes care of their body, rather than someone 'trying to drink more water' — creates sustainable motivation. Apps, tracking, and reminder systems provide useful scaffolding while habits are forming, though the goal is eventually for the behavior to feel automatic.",
             previewText = "People who drink consistently haven't got more willpower — they've designed better habits",
             summary = "The people who drink consistently aren't necessarily more disciplined — they've made drinking water the easier choice. Understanding how habits form makes it possible to build a hydration routine that actually sticks.",
             keyFacts = listOf(
                 "Visible, accessible water is the single most effective hydration intervention",
                 "Habit stacking — linking water to existing habits — dramatically increases consistency",
                 "Tracking in apps like HydraHeart provides external accountability while habits form",
-                "It takes 21–66 days for a behaviour to become automatic — depending on complexity"
+                "It takes 21–66 days for a behavior to become automatic — depending on complexity"
             ),
             whatGoesWrong = listOf(
                 "Relying on thirst means drinking reactively rather than consistently",
@@ -1238,7 +1238,7 @@ object EducationData {
                 "Keep a 500ml bottle on your desk or work surface at all times — visible and filled",
                 "Link water to three fixed daily moments: waking, lunch, and 4pm",
                 "Use HydraHeart's reminders system to prompt drinking at regular intervals",
-                "Start small: committing to 1 litre consistently beats failing at 2 litres",
+                "Start small: committing to 1 liter consistently beats failing at 2 liters",
                 "Track your streak — consistency matters more than volume in the early stages"
             ),
             insightCallout = "You don't need willpower. You need a water bottle in front of you. Environment wins every time.",
@@ -1247,11 +1247,11 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_forget_water_title,
             icon = "🔔",
-            colour = Color(0xFFF97316),
+            color = Color(0xFFF97316),
             category = TopicCategory.HABITS,
-            content = "Forgetting to drink water is one of the most common self-reported barriers to adequate hydration — and it's a behaviour with a clear psychological basis. Water drinking has no strong sensory reward (unlike food or caffeine), no immediate consequence for skipping it (thirst is delayed), and is easily displaced by focused work or other activities. Cognitive absorption during tasks that require sustained attention reliably suppresses awareness of internal states including thirst, hunger, and fatigue. This is why people in flow states — deeply focused on work, study, creative tasks, or gaming — are among the most likely to underdrink. The solution isn't trying to 'remember' to drink, which is cognitively demanding — it's using external cues (reminders, visible bottles, linked habits) to remove the memory requirement entirely.",
+            content = "Forgetting to drink water is one of the most common self-reported barriers to adequate hydration — and it's a behavior with a clear psychological basis. Water drinking has no strong sensory reward (unlike food or caffeine), no immediate consequence for skipping it (thirst is delayed), and is easily displaced by focused work or other activities. Cognitive absorption during tasks that require sustained attention reliably suppresses awareness of internal states including thirst, hunger, and fatigue. This is why people in flow states — deeply focused on work, study, creative tasks, or gaming — are among the most likely to underdrink. The solution isn't trying to 'remember' to drink, which is cognitively demanding — it's using external cues (reminders, visible bottles, linked habits) to remove the memory requirement entirely.",
             previewText = "Forgetting to drink isn't a lack of discipline — your brain is wired this way",
-            summary = "Forgetting to drink isn't about lack of care or discipline — it's a predictable result of how the brain prioritises tasks. Understanding why it happens makes the solution obvious.",
+            summary = "Forgetting to drink isn't about lack of care or discipline — it's a predictable result of how the brain prioritizes tasks. Understanding why it happens makes the solution obvious.",
             keyFacts = listOf(
                 "Deep focus reliably suppresses awareness of internal states including thirst",
                 "Thirst arrives after dehydration has already begun — making it a poor reminder",
@@ -1263,7 +1263,7 @@ object EducationData {
                 "Trying to catch up in the evening with large amounts — less effective than steady intake",
                 "Relying on thirst as the signal creates a perpetual lag behind actual needs"
             ),
-            whatThisMeansForYou = "On your most focused, productive days, you're at the highest risk of forgetting to drink. That's not a coincidence — it's your brain prioritising the immediate task. The fix is removing the memory requirement: set HydraHeart reminders, keep water visible, and link drinking to existing moments in the day.",
+            whatThisMeansForYou = "On your most focused, productive days, you're at the highest risk of forgetting to drink. That's not a coincidence — it's your brain prioritizing the immediate task. The fix is removing the memory requirement: set HydraHeart reminders, keep water visible, and link drinking to existing moments in the day.",
             practicalTips = listOf(
                 "Set HydraHeart reminders at your two lowest-drinking periods of the day",
                 "Keep water in your direct line of sight — if you can see it, you'll drink it",
@@ -1275,7 +1275,7 @@ object EducationData {
         EducationTopic(
             titleRes = R.string.edu_low_intake_recovery_title,
             icon = "🔄",
-            colour = Color(0xFFEF4444),
+            color = Color(0xFFEF4444),
             category = TopicCategory.HABITS,
             content = "Recovering from a low-intake day is not about chugging water to reach a target in the evening — it's about gentle, sustained rehydration that the body can actually process effectively. The kidneys can only absorb roughly 800–1000ml of water per hour. Drinking beyond this rate simply increases urine output without improving hydration. The most effective recovery strategy is a moderate, consistent intake over several hours alongside some electrolyte replenishment, which helps the body retain and distribute the fluid rather than simply excreting it. Adequate electrolytes — particularly sodium and potassium — are what allow absorbed water to actually enter cells and tissues rather than passing through. The next day's priority is to return to consistent pacing rather than playing catch-up again.",
             previewText = "Trying to catch up on water in the evening doesn't work the way you think",
@@ -1308,7 +1308,7 @@ object EducationData {
 
     fun contentLabel(titleRes: Int): String? = when (titleRes) {
         R.string.edu_water_title -> "Deep dive"
-        R.string.edu_water_needs_title -> "Personalised"
+        R.string.edu_water_needs_title -> "Personalized"
         R.string.edu_mild_dehy_title -> "Most missed"
         R.string.edu_severe_dehy_title -> "Important"
         R.string.edu_too_much_water_title -> "Myth buster"

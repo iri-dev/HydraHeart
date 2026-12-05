@@ -121,7 +121,7 @@ fun HydraTimePicker(
                     onClick = { onConfirm(hour, minute) },
                     modifier = Modifier.weight(2f),
                     theme = theme,
-                    colour = theme.accent,
+                    color = theme.accent,
                     isPrimary = true,
                     cornerRadius = 16.dp
                 )

@@ -98,9 +98,9 @@ private val unSelectedBorder = Brush.verticalGradient(
 private data class UnitOption(val symbol: String, val name: String, val description: String)
 
 private val unitOptions = listOf(
-    UnitOption("ml", "Millilitres", "Most common worldwide"),
+    UnitOption("ml", "Milliliters", "Most common worldwide"),
     UnitOption("oz", "Fluid Ounces", "US & UK standard"),
-    UnitOption("L", "Litres", "Larger volume tracking")
+    UnitOption("L", "Liters", "Larger volume tracking")
 )
 
 @Composable

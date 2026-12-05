@@ -438,8 +438,8 @@ private fun FeaturedCard(topic: EducationTopic, theme: HydraTheme, onClick: () -
                     .background(
                         Brush.radialGradient(
                             listOf(
-                                topic.colour.copy(alpha = if (theme.isLight) 0.22f else 0.28f),
-                                topic.colour.copy(alpha = if (theme.isLight) 0.08f else 0.1f),
+                                topic.color.copy(alpha = if (theme.isLight) 0.22f else 0.28f),
+                                topic.color.copy(alpha = if (theme.isLight) 0.08f else 0.1f),
                             )
                         )
                     ),
@@ -452,13 +452,13 @@ private fun FeaturedCard(topic: EducationTopic, theme: HydraTheme, onClick: () -
         Box(
             modifier = Modifier
                 .clip(RoundedCornerShape(22.dp))
-                .background(topic.colour.copy(alpha = if (theme.isLight) 0.09f else 0.15f))
+                .background(topic.color.copy(alpha = if (theme.isLight) 0.09f else 0.15f))
                 .padding(horizontal = 16.dp, vertical = 7.dp)
         ) {
             Text(
                 stringResource(R.string.learn_read_article),
                 style = MaterialTheme.typography.labelMedium.copy(letterSpacing = 0.3.sp),
-                color = topic.colour.copy(alpha = if (theme.isLight) 0.9f else 0.82f),
+                color = topic.color.copy(alpha = if (theme.isLight) 0.9f else 0.82f),
             )
         }
     }
@@ -484,8 +484,8 @@ private fun CompactTopicCard(topic: EducationTopic, theme: HydraTheme, isViewed:
                     .background(
                         Brush.radialGradient(
                             listOf(
-                                topic.colour.copy(alpha = if (theme.isLight) 0.18f else 0.22f),
-                                topic.colour.copy(alpha = if (theme.isLight) 0.06f else 0.08f),
+                                topic.color.copy(alpha = if (theme.isLight) 0.18f else 0.22f),
+                                topic.color.copy(alpha = if (theme.isLight) 0.06f else 0.08f),
                             )
                         )
                     ),
@@ -613,7 +613,7 @@ private fun ArticleView(
             ArticleHeroSection(topic, profile, theme, onDismiss)
 
             Spacer(Modifier.height(32.dp))
-            ArticleSectionHeader(stringResource(R.string.edu_article_key_facts), topic.colour, theme)
+            ArticleSectionHeader(stringResource(R.string.edu_article_key_facts), topic.color, theme)
             Spacer(Modifier.height(14.dp))
             Column(modifier = Modifier.padding(horizontal = 20.dp)) {
                 val facts = topic.resolvedKeyFacts(profile)
@@ -633,7 +633,7 @@ private fun ArticleView(
             }
 
             Spacer(Modifier.height(34.dp))
-            ArticleSectionHeader(stringResource(R.string.edu_article_how_it_works), topic.colour, theme)
+            ArticleSectionHeader(stringResource(R.string.edu_article_how_it_works), topic.color, theme)
             Spacer(Modifier.height(14.dp))
             Text(
                 topic.content,
@@ -648,7 +648,7 @@ private fun ArticleView(
             }
 
             Spacer(Modifier.height(36.dp))
-            ArticleSectionHeader(stringResource(R.string.edu_article_what_goes_wrong), topic.colour, theme)
+            ArticleSectionHeader(stringResource(R.string.edu_article_what_goes_wrong), topic.color, theme)
             Spacer(Modifier.height(14.dp))
             Column(modifier = Modifier.padding(horizontal = 20.dp)) {
                 topic.whatGoesWrong.forEachIndexed { i, item ->
@@ -658,13 +658,13 @@ private fun ArticleView(
             }
 
             Spacer(Modifier.height(36.dp))
-            ArticleSectionHeader(stringResource(R.string.edu_article_what_this_means), topic.colour, theme)
+            ArticleSectionHeader(stringResource(R.string.edu_article_what_this_means), topic.color, theme)
             Spacer(Modifier.height(14.dp))
             WhatThisMeansCard(topic.resolvedWhatThisMeansForYou(profile), topic, theme)
 
             Spacer(Modifier.height(36.dp))
             topic.mythVsFact?.let { myths ->
-                ArticleSectionHeader(stringResource(R.string.edu_article_myth_vs_fact), topic.colour, theme)
+                ArticleSectionHeader(stringResource(R.string.edu_article_myth_vs_fact), topic.color, theme)
                 Spacer(Modifier.height(14.dp))
                 Column(modifier = Modifier.padding(horizontal = 20.dp)) {
                     myths.forEachIndexed { i, mythFact ->
@@ -675,7 +675,7 @@ private fun ArticleView(
                 Spacer(Modifier.height(36.dp))
             }
 
-            ArticleSectionHeader(stringResource(R.string.edu_article_practical_tips), topic.colour, theme)
+            ArticleSectionHeader(stringResource(R.string.edu_article_practical_tips), topic.color, theme)
             Spacer(Modifier.height(14.dp))
             Column(modifier = Modifier.padding(horizontal = 20.dp)) {
                 topic.practicalTips.forEachIndexed { i, tip ->
@@ -707,8 +707,8 @@ private fun ArticleHeroSection(topic: EducationTopic, profile: Profile, theme: H
                 drawRect(
                     Brush.verticalGradient(
                         listOf(
-                            topic.colour.copy(alpha = if (theme.isLight) 0.14f else 0.18f),
-                            topic.colour.copy(alpha = if (theme.isLight) 0.03f else 0.05f),
+                            topic.color.copy(alpha = if (theme.isLight) 0.14f else 0.18f),
+                            topic.color.copy(alpha = if (theme.isLight) 0.03f else 0.05f),
                             Color.Transparent,
                         ),
                         endY = size.height * 1.05f
@@ -729,7 +729,7 @@ private fun ArticleHeroSection(topic: EducationTopic, profile: Profile, theme: H
                         scaleY = backScale
                     }
                     .clip(RoundedCornerShape(10.dp))
-                    .background(topic.colour.copy(alpha = if (theme.isLight) 0.1f else 0.14f))
+                    .background(topic.color.copy(alpha = if (theme.isLight) 0.1f else 0.14f))
                     .clickable(interactionSource = backInteraction, indication = null) {
                         HapticEngine.tick(context)
                         onDismiss()
@@ -739,7 +739,7 @@ private fun ArticleHeroSection(topic: EducationTopic, profile: Profile, theme: H
                 Text(
                     stringResource(R.string.learn_article_back),
                     style = MaterialTheme.typography.labelMedium,
-                    color = topic.colour.copy(alpha = if (theme.isLight) 1f else 0.92f),
+                    color = topic.color.copy(alpha = if (theme.isLight) 1f else 0.92f),
                 )
             }
 
@@ -748,10 +748,10 @@ private fun ArticleHeroSection(topic: EducationTopic, profile: Profile, theme: H
                 Box(
                     modifier = Modifier
                         .size(56.dp)
-                        .background(topic.colour.copy(alpha = if (theme.isLight) 0.14f else 0.2f), RoundedCornerShape(18.dp))
+                        .background(topic.color.copy(alpha = if (theme.isLight) 0.14f else 0.2f), RoundedCornerShape(18.dp))
                         .border(
                             0.5.dp,
-                            topic.colour.copy(alpha = if (theme.isLight) 0.14f else 0.2f),
+                            topic.color.copy(alpha = if (theme.isLight) 0.14f else 0.2f),
                             RoundedCornerShape(18.dp)
                         ),
                     contentAlignment = Alignment.Center
@@ -779,7 +779,7 @@ private fun ArticleHeroSection(topic: EducationTopic, profile: Profile, theme: H
 }
 
 @Composable
-private fun ArticleSectionHeader(title: String, topicColour: Color, theme: HydraTheme) {
+private fun ArticleSectionHeader(title: String, topicColor: Color, theme: HydraTheme) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -790,7 +790,7 @@ private fun ArticleSectionHeader(title: String, topicColour: Color, theme: Hydra
             Modifier
                 .width(3.dp)
                 .height(18.dp)
-                .background(topicColour.copy(alpha = if (theme.isLight) 0.8f else 0.72f), RoundedCornerShape(2.dp))
+                .background(topicColor.copy(alpha = if (theme.isLight) 0.8f else 0.72f), RoundedCornerShape(2.dp))
         )
         Spacer(Modifier.width(10.dp))
         Text(
@@ -808,15 +808,15 @@ private fun KeyFactBlock(fact: String, topic: EducationTopic, theme: HydraTheme)
         modifier = Modifier
             .fillMaxWidth()
             .clip(shape)
-            .background(topic.colour.copy(alpha = if (theme.isLight) 0.055f else 0.09f))
-            .border(0.5.dp, topic.colour.copy(alpha = if (theme.isLight) 0.1f else 0.14f), shape)
+            .background(topic.color.copy(alpha = if (theme.isLight) 0.055f else 0.09f))
+            .border(0.5.dp, topic.color.copy(alpha = if (theme.isLight) 0.1f else 0.14f), shape)
             .padding(horizontal = 14.dp, vertical = 14.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Box(
             Modifier
                 .size(5.dp)
-                .background(topic.colour.copy(alpha = if (theme.isLight) 0.55f else 0.45f), RoundedCornerShape(3.dp))
+                .background(topic.color.copy(alpha = if (theme.isLight) 0.55f else 0.45f), RoundedCornerShape(3.dp))
         )
         Spacer(Modifier.width(12.dp))
         Text(
@@ -840,19 +840,19 @@ private fun InsightCallout(text: String, topic: EducationTopic, theme: HydraThem
             .background(
                 Brush.verticalGradient(
                     listOf(
-                        topic.colour.copy(alpha = if (theme.isLight) 0.09f else 0.13f),
-                        topic.colour.copy(alpha = if (theme.isLight) 0.05f else 0.08f),
+                        topic.color.copy(alpha = if (theme.isLight) 0.09f else 0.13f),
+                        topic.color.copy(alpha = if (theme.isLight) 0.05f else 0.08f),
                     )
                 )
             )
-            .border(0.5.dp, topic.colour.copy(alpha = if (theme.isLight) 0.09f else 0.13f), shape)
+            .border(0.5.dp, topic.color.copy(alpha = if (theme.isLight) 0.09f else 0.13f), shape)
             .padding(horizontal = 22.dp, vertical = 22.dp)
     ) {
         Row(verticalAlignment = Alignment.Top) {
             Text(
                 "❝",
                 style = MaterialTheme.typography.headlineSmall.copy(fontSize = 22.sp),
-                color = topic.colour.copy(alpha = if (theme.isLight) 0.65f else 0.52f),
+                color = topic.color.copy(alpha = if (theme.isLight) 0.65f else 0.52f),
             )
             Spacer(Modifier.width(14.dp))
             Text(
@@ -868,21 +868,21 @@ private fun InsightCallout(text: String, topic: EducationTopic, theme: HydraThem
 
 @Composable
 private fun WhatGoesWrongRow(text: String, topic: EducationTopic, theme: HydraTheme) {
-    val warnColour = Color(0xFFC46060)
+    val warnColor = Color(0xFFC46060)
     val shape = RoundedCornerShape(11.dp)
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clip(shape)
-            .background(warnColour.copy(alpha = if (theme.isLight) 0.04f else 0.06f))
-            .border(0.5.dp, warnColour.copy(alpha = if (theme.isLight) 0.09f else 0.13f), shape)
+            .background(warnColor.copy(alpha = if (theme.isLight) 0.04f else 0.06f))
+            .border(0.5.dp, warnColor.copy(alpha = if (theme.isLight) 0.09f else 0.13f), shape)
             .padding(horizontal = 14.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Box(
             Modifier
                 .size(4.dp)
-                .background(warnColour.copy(alpha = if (theme.isLight) 0.55f else 0.45f), RoundedCornerShape(2.dp))
+                .background(warnColor.copy(alpha = if (theme.isLight) 0.55f else 0.45f), RoundedCornerShape(2.dp))
         )
         Spacer(Modifier.width(12.dp))
         Text(
@@ -903,8 +903,8 @@ private fun WhatThisMeansCard(text: String, topic: EducationTopic, theme: HydraT
             .padding(horizontal = 20.dp)
             .fillMaxWidth()
             .clip(shape)
-            .background(topic.colour.copy(alpha = if (theme.isLight) 0.035f else 0.055f))
-            .border(0.5.dp, topic.colour.copy(alpha = if (theme.isLight) 0.07f else 0.09f), shape)
+            .background(topic.color.copy(alpha = if (theme.isLight) 0.035f else 0.055f))
+            .border(0.5.dp, topic.color.copy(alpha = if (theme.isLight) 0.07f else 0.09f), shape)
             .padding(horizontal = 18.dp, vertical = 18.dp)
     ) {
         Text(text, style = MaterialTheme.typography.bodyLarge, color = theme.textSoft, lineHeight = 27.sp)
@@ -913,25 +913,25 @@ private fun WhatThisMeansCard(text: String, topic: EducationTopic, theme: HydraT
 
 @Composable
 private fun MythVsFactCard(mythFact: MythFact, topic: EducationTopic, theme: HydraTheme) {
-    val mythWarnColour = Color(0xFFC46060)
+    val mythWarnColor = Color(0xFFC46060)
     val shape = RoundedCornerShape(16.dp)
     Column(
         modifier = Modifier
             .fillMaxWidth()
             .clip(shape)
-            .border(0.5.dp, topic.colour.copy(alpha = if (theme.isLight) 0.09f else 0.12f), shape)
+            .border(0.5.dp, topic.color.copy(alpha = if (theme.isLight) 0.09f else 0.12f), shape)
     ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .background(mythWarnColour.copy(alpha = if (theme.isLight) 0.04f else 0.07f))
+                .background(mythWarnColor.copy(alpha = if (theme.isLight) 0.04f else 0.07f))
                 .padding(horizontal = 16.dp, vertical = 14.dp),
             verticalAlignment = Alignment.Top
         ) {
             Text(
                 "MYTH",
                 style = MaterialTheme.typography.labelSmall.copy(letterSpacing = 0.8.sp),
-                color = mythWarnColour.copy(alpha = if (theme.isLight) 0.72f else 0.58f),
+                color = mythWarnColor.copy(alpha = if (theme.isLight) 0.72f else 0.58f),
                 fontWeight = FontWeight.Medium,
                 modifier = Modifier.width(42.dp),
             )
@@ -944,18 +944,18 @@ private fun MythVsFactCard(mythFact: MythFact, topic: EducationTopic, theme: Hyd
                 modifier = Modifier.weight(1f),
             )
         }
-        HorizontalDivider(color = topic.colour.copy(alpha = if (theme.isLight) 0.07f else 0.1f), thickness = 0.5.dp)
+        HorizontalDivider(color = topic.color.copy(alpha = if (theme.isLight) 0.07f else 0.1f), thickness = 0.5.dp)
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .background(topic.colour.copy(alpha = if (theme.isLight) 0.04f else 0.07f))
+                .background(topic.color.copy(alpha = if (theme.isLight) 0.04f else 0.07f))
                 .padding(horizontal = 16.dp, vertical = 14.dp),
             verticalAlignment = Alignment.Top
         ) {
             Text(
                 "FACT",
                 style = MaterialTheme.typography.labelSmall.copy(letterSpacing = 0.8.sp),
-                color = topic.colour.copy(alpha = if (theme.isLight) 0.78f else 0.65f),
+                color = topic.color.copy(alpha = if (theme.isLight) 0.78f else 0.65f),
                 fontWeight = FontWeight.Medium,
                 modifier = Modifier.width(42.dp),
             )
@@ -977,13 +977,13 @@ private fun PracticalTipRow(number: Int, tip: String, topic: EducationTopic, the
         Box(
             modifier = Modifier
                 .size(24.dp)
-                .background(topic.colour.copy(alpha = if (theme.isLight) 0.12f else 0.18f), RoundedCornerShape(7.dp)),
+                .background(topic.color.copy(alpha = if (theme.isLight) 0.12f else 0.18f), RoundedCornerShape(7.dp)),
             contentAlignment = Alignment.Center
         ) {
             Text(
                 "$number",
                 style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                color = topic.colour.copy(alpha = if (theme.isLight) 1f else 0.9f),
+                color = topic.color.copy(alpha = if (theme.isLight) 1f else 0.9f),
             )
         }
         Spacer(Modifier.width(12.dp))

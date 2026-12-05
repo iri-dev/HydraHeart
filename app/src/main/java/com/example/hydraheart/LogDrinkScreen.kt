@@ -65,7 +65,7 @@ fun LogDrinkScreen(
             subtitle = when (type.category) {
                 HydraDrinkCategory.WATER -> "Pure hydration"
                 HydraDrinkCategory.MILK -> "Nourishing calcium"
-                HydraDrinkCategory.CAFFEINE -> "A warm or energising boost"
+                HydraDrinkCategory.CAFFEINE -> "A warm or energizing boost"
                 HydraDrinkCategory.OTHER -> "A drink worth tracking"
             },
             tileTop = when (type.category) {

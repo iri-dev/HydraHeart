@@ -32,13 +32,13 @@ fun StatPill(
     value: Float,
     max: Float,
     unit: String,
-    colour: Color,
+    color: Color,
     theme: HydraTheme,
     modifier: Modifier = Modifier
 ) {
     val percent = minOf(value / max, 1f)
     val isOver = value > max
-    val barColour by animateColorAsState(if (isOver) Color(0xFFEF4444) else colour, tween(400), label = "bc")
+    val barColor by animateColorAsState(if (isOver) Color(0xFFEF4444) else color, tween(400), label = "bc")
     val fillPct by animateFloatAsState(percent, spring(Spring.DampingRatioLowBouncy, Spring.StiffnessMediumLow), label = "fp")
     Column(modifier = modifier) {
         Row(
@@ -49,7 +49,7 @@ fun StatPill(
             Text(
                 "${value.toInt()}/${max.toInt()}$unit",
                 style = MaterialTheme.typography.labelMedium,
-                color = if (isOver) Color(0xFFEF4444) else colour
+                color = if (isOver) Color(0xFFEF4444) else color
             )
         }
         Spacer(Modifier.height(4.dp))
@@ -65,7 +65,7 @@ fun StatPill(
                     .fillMaxHeight()
                     .fillMaxWidth(fillPct)
                     .clip(RoundedCornerShape(3.dp))
-                    .background(Brush.horizontalGradient(listOf(barColour.copy(alpha = 0.7f), barColour)))
+                    .background(Brush.horizontalGradient(listOf(barColor.copy(alpha = 0.7f), barColor)))
             )
         }
     }

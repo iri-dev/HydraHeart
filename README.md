@@ -17,11 +17,11 @@ ads, subscriptions or paywalls.
   <a href="docs/showcase-track.webp"><img src="docs/showcase-track.webp" alt="Track beautifully: the Log a Drink screen in the Matcha theme, with Water, Coffee and Tea, Energy Drinks, Soft Drinks, Fruit Juice, Milk and Calcium, and Alcohol" width="260"></a>
   <a href="docs/showcase-hydra.webp"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/showcase-hydra-still.webp">
-    <img src="docs/showcase-hydra.webp" alt="Meet Hydra: on the Home screen Hydra is a little worried at 500 ml, then a litre of water is logged, the heart fills to 1500 ml and she smiles: More than halfway to your goal and the day is still young!" width="260">
+    <img src="docs/showcase-hydra.webp" alt="Meet Hydra: on the Home screen Hydra is a little worried at 500 ml, then a liter of water is logged, the heart fills to 1500 ml and she smiles: More than halfway to your goal and the day is still young!" width="260">
   </picture></a>
   <a href="docs/showcase-progress.webp"><img src="docs/showcase-progress.webp" alt="Celebrate progress: the Trophies screen in Ocean Depths with 32 of 60 trophies earned and 3150 HP from trophies" width="260"></a>
 </p>
-<p align="center"><em>Mia logs a litre of water and Hydra cheers up. (Mia is made up for these screenshots. Tap any image to see it full size.)</em></p>
+<p align="center"><em>Mia logs a liter of water and Hydra cheers up. (Mia is made up for these screenshots. Tap any image to see it full size.)</em></p>
 
 ## Why HydraHeart exists
 
@@ -53,7 +53,7 @@ your own?
 That idea became HydraHeart: a personal hydration companion with a little more character, a little
 more encouragement, and a lot of care behind it.
 
-And somewhere along the way, I realised I didn't want to keep it just for myself. If it could help
+And somewhere along the way, I realized I didn't want to keep it just for myself. If it could help
 me build a better habit, perhaps it could help someone else too.
 
 **What began as a personal project became something I wanted everyone to have access to.**
@@ -63,7 +63,7 @@ Because looking after yourself shouldn't come with a price tag.
 ## Meet Hydra, your little hydration companion
 
 Hydra isn't just a progress bar with a face. She's a little character who brings encouragement,
-personality and a bit of joy to your day. Every drink you log pours into her in its own colour.
+personality and a bit of joy to your day. Every drink you log pours into her in its own color.
 Every goal you reach, she celebrates with you. And the longer you spend together, the more she
 grows alongside your progress.
 
@@ -99,10 +99,10 @@ the way. It all works together, so the routine feels natural rather than like an
 ### Effortless drink tracking
 
 Tap the big **+**, pick a category and add a drink. There are 70 of them in real sizes, from a 30 ml
-espresso to a litre of water, across Water, Coffee & Tea, Energy Drinks, Soft Drinks, Fruit Juice,
+espresso to a liter of water, across Water, Coffee & Tea, Energy Drinks, Soft Drinks, Fruit Juice,
 Milk & Calcium and Alcohol. Each one knows its caffeine, sugar, calcium, alcohol and electrolytes.
 
-Every drink also comes with an estimate of how much water it adds to your day. A litre of water
+Every drink also comes with an estimate of how much water it adds to your day. A liter of water
 counts in full, a 355 ml latte counts as about 283 ml, and alcohol, energy drinks and the stronger
 coffees show how much HydraHeart takes off your total before you add them. These are the app's own
 rough estimates for comparing drinks, not exact or medical measurements.
@@ -116,7 +116,7 @@ rough estimates for comparing drinks, not exact or medical measurements.
 
 ### A goal made for you
 
-Your body isn't average, so your goal isn't a flat 2 litres. HydraHeart works it out from your
+Your body isn't average, so your goal isn't a flat 2 liters. HydraHeart works it out from your
 weight, how active you are and your climate, and **Why this goal?** shows you exactly how. Rather
 pick your own? Switch to **Custom**. You also get daily limits for caffeine, sugar and alcohol, and
 targets for calcium, sodium, potassium and magnesium.
@@ -132,7 +132,7 @@ targets for calcium, sodium, potassium and magnesium.
 
 | Goal | How HydraHeart sets it |
 | --- | --- |
-| **Water** | 35 ml for each kg you weigh, plus 300 ml if you're lightly active, 600 ml if you're moderately active or 1 litre if you're very active. Add 600 ml for a hot climate or take off 200 ml for a cold one, then 10% less if you're over 65. It always stays between 1.2 and 5 litres. |
+| **Water** | 35 ml for each kg you weigh, plus 300 ml if you're lightly active, 600 ml if you're moderately active or 1 liter if you're very active. Add 600 ml for a hot climate or take off 200 ml for a cold one, then 10% less if you're over 65. It always stays between 1.2 and 5 liters. |
 | **Caffeine** | Up to 400 mg a day, or 100 mg if you're under 18 |
 | **Sugar** | Up to 50 g |
 | **Alcohol** | Up to 16 g |
@@ -158,7 +158,7 @@ affects how much you should drink, ask your doctor what's right for you.
 HydraHeart isn't only interested in what you've been drinking. It's interested in how you're doing.
 
 Once a day, check in with **Happy**, **Calm**, **Okay**, **Tired** or **Stressed**, add a note if
-you like, and Hydra answers in her own way. Over time your **Mood Calendar** becomes a colourful
+you like, and Hydra answers in her own way. Over time your **Mood Calendar** becomes a colorful
 picture of the days you've had: the happy ones, the stressful ones and everything in between.
 Because taking care of yourself is about more than reaching a number.
 
@@ -169,7 +169,7 @@ Because taking care of yourself is about more than reaching a number.
 <p align="center">
   <a href="docs/screenshots/09-mood.webp"><img src="docs/screenshots/09-mood.webp" alt="The How We Feel check-in with Happy selected and Hydra's reply: Happy energy only! Love this for you" width="170"></a>
   <a href="docs/screenshots/09-mood-calendar.webp"><img src="docs/screenshots/09-mood-calendar.webp" alt="The Mood Calendar: lately you've been feeling mostly Happy, today's mood with a note, this week as a row of faces and October" width="170"></a>
-  <a href="docs/screenshots/09-mood-year.webp"><img src="docs/screenshots/09-mood-year.webp" alt="The year view of the Mood Calendar with October, September and August coloured by mood" width="170"></a>
+  <a href="docs/screenshots/09-mood-year.webp"><img src="docs/screenshots/09-mood-year.webp" alt="The year view of the Mood Calendar with October, September and August colored by mood" width="170"></a>
 </p>
 <p align="center"><em>The same Hydra on five different days, a check-in, and the calendar it builds.</em></p>
 
@@ -205,7 +205,7 @@ Hydra can be your **Bestie**, a **Slay Queen**, a **Soft Girl**, in her **Villai
 **Zen Master** or your **Coach**: same Hydra, completely different voice. Tell her you're tired and
 Bestie says *"Rest is so valid Mia 💤"*, while Villain Era says *"Tired? Rest now, scheme later 😈"*.
 
-Two more are hidden. **Cold CEO** turns up when you've been consistently brilliant, and
+Two more are hidden. **Cold CEO** turns up when you've been consistently great, and
 **Heartbreak Era** turns up when things have been hard and gets softer and more honest with you.
 When one unlocks, Hydra tells you herself and you choose whether to switch.
 
@@ -217,7 +217,7 @@ When one unlocks, Hydra tells you herself and you choose whether to switch.
 <details>
 <summary><strong>When the hidden personalities unlock</strong></summary>
 
-- **Cold CEO:** ten days in a row at 90% or more of your goal, or a solid fortnight at 85% or more.
+- **Cold CEO:** ten days in a row at 90% or more of your goal, or a solid two weeks at 85% or more.
 - **Heartbreak Era:** a week of missed goals, or a week of low water when your moods have mostly been tired or stressed.
 
 <p align="center">
@@ -245,9 +245,9 @@ you are, and nothing you've earned is ever taken away.
 
 **Thirty themes. One HydraHeart. Entirely yours.**
 
-HydraHeart should feel like your space, so personalising it goes much further than a background
-colour. Every theme changes the whole atmosphere of the app, Hydra included. Choose from 18 light
-themes and 12 dark ones, from soft, dreamy pastels to rich, dramatic colours. Six are yours from the
+HydraHeart should feel like your space, so personalizing it goes much further than a background
+color. Every theme changes the whole atmosphere of the app, Hydra included. Choose from 18 light
+themes and 12 dark ones, from soft, dreamy pastels to rich, dramatic colors. Six are yours from the
 start, and the rest open up as you level up or earn certain trophies.
 
 <p align="center">
@@ -268,7 +268,7 @@ yourself. The Level 8 to 10 rewards each have their own switch.
 
 <p align="center">
   <a href="docs/screenshots/07-look.webp"><img src="docs/screenshots/07-look.webp" alt="Hydra's Look in Sugar Plum with a live preview, face and speech switches, and the six shapes" width="170"></a>
-  <a href="docs/screenshots/07-accessories.webp"><img src="docs/screenshots/07-accessories.webp" alt="The accessories: jewellery, head and face, visual effects and decorative" width="170"></a>
+  <a href="docs/screenshots/07-accessories.webp"><img src="docs/screenshots/07-accessories.webp" alt="The accessories: jewelry, head and face, visual effects and decorative" width="170"></a>
   <a href="docs/screenshots/07-bubbles.webp"><img src="docs/screenshots/07-bubbles.webp" alt="Speech bubble styles and custom messages" width="170"></a>
 </p>
 
@@ -360,7 +360,7 @@ all of it later in Settings.
 | **Calendar** | Day or month first, a 12 or 24-hour clock, and which day your week starts |
 | **Reminders** | Times, messages and the sound |
 | **Themes** | All 30 themes |
-| **Units** | Millilitres, fluid ounces or litres |
+| **Units** | Milliliters, fluid ounces or liters |
 | **General** | Haptics, sounds, animations, battery-aware mode, reduce motion, keep the screen on, and the language |
 | **About** | The version, what's new, the privacy policy and the terms |
 
@@ -412,14 +412,14 @@ account system and no network code.
 ### How Hydra comes to life
 
 Hydra is drawn in code on a Compose `Canvas` rather than put together from image or animation
-files. Her shape, her face and expressions, the layered colours of each drink, her accessories and
+files. Her shape, her face and expressions, the layered colors of each drink, her accessories and
 her level effects are all drawn fresh as you use the app. That's what lets her react the moment you
 log a drink, change shape or theme, or reach a new level.
 
 ### Contributing
 
 I'm not taking code contributions (pull requests) at the moment, because HydraHeart is
-source-available rather than open source (see the [licence](#licence)). Bug reports and ideas are
+source-available rather than open source (see the [license](#license)). Bug reports and ideas are
 very welcome, though, and they're the best way to help: [open an
 issue](https://github.com/iri-dev/HydraHeart/issues/new) and tell me what happened or what you'd
 love to see. Every idea gets measured against the promises above: free for everyone, no ads, no
@@ -435,7 +435,7 @@ hydration habits, stay motivated, and have an app that worked the way I wanted i
 originally planned for it to become something I'd share with other people.
 
 But as HydraHeart grew, so did my ambitions for it. What started as a little personal project
-became something I realised could make a difference to somebody else. And that's what matters to
+became something I realized could make a difference to somebody else. And that's what matters to
 me now.
 
 **I don't measure HydraHeart's success in downloads, ratings or revenue. I measure it by whether it
@@ -459,7 +459,7 @@ Thank you for giving it a chance.
 
 — [Iri](https://github.com/iri-dev)
 
-## Licence, feedback and support
+## License, feedback and support
 
 ### Feedback
 
@@ -475,7 +475,7 @@ read every message myself.
 There's nothing to pay for and no way to donate yet. The most helpful things right now are telling
 me what works and what doesn't, and sharing HydraHeart with someone who might like it.
 
-### Licence
+### License
 
 Copyright (C) 2026 Iri. All rights reserved.
 

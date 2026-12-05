@@ -18,5 +18,5 @@ data class Drink(
     val chlorideMg: Int,
     val phosphorusMg: Int,
     val dehydrationFactor: Float,
-    val fillColour: Color
+    val fillColor: Color
 )

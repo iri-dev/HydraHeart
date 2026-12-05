@@ -151,7 +151,7 @@ object HydraDataStore {
     // Gson can leave Kotlin's non-null fields as null when a saved value is missing or unknown, so every
     // loaded object gets checked and filled in before the app uses it.
     @Suppress("USELESS_CAST")
-    private fun Profile.sanitised(): Profile = Profile(
+    private fun Profile.sanitized(): Profile = Profile(
         name = (name as String?) ?: "",
         gender = (gender as Gender?) ?: Gender.FEMALE,
         birthDate = (birthDate as String?) ?: "",
@@ -163,31 +163,31 @@ object HydraDataStore {
     )
 
     @Suppress("USELESS_CAST")
-    private fun DailyRecord.sanitised(): DailyRecord? {
+    private fun DailyRecord.sanitized(): DailyRecord? {
         val d = (date as String?) ?: return null
         return copy(date = d, logHours = (logHours as List<Int>?) ?: emptyList(), moodValue = (moodValue as String?) ?: "")
     }
 
     @Suppress("USELESS_CAST")
-    private fun MoodEntry.sanitised(): MoodEntry? {
+    private fun MoodEntry.sanitized(): MoodEntry? {
         val d = (date as String?) ?: return null
         val m = (mood as String?) ?: return null
         return copy(date = d, mood = m, note = (note as String?) ?: "")
     }
 
     @Suppress("USELESS_CAST")
-    private fun LoggedDrink.sanitised(): LoggedDrink? {
+    private fun LoggedDrink.sanitized(): LoggedDrink? {
         val d = (drink as Drink?) ?: return null
         if ((d.id as String?) == null || (d.name as String?) == null) return null
         return copy(categoryName = (categoryName as String?) ?: "", categoryIcon = (categoryIcon as String?) ?: "")
     }
 
     @Suppress("USELESS_CAST")
-    private fun CustomReminder.sanitised(): CustomReminder =
+    private fun CustomReminder.sanitized(): CustomReminder =
         copy(id = (id as String?) ?: System.nanoTime().toString(), time = (time as String?) ?: "12:00")
 
     @Suppress("USELESS_CAST")
-    private fun DiaryEntry.sanitised(): DiaryEntry? {
+    private fun DiaryEntry.sanitized(): DiaryEntry? {
         val t = (text as String?) ?: return null
         return copy(time = (time as String?) ?: "", text = t)
     }
@@ -200,7 +200,7 @@ object HydraDataStore {
             gson.fromJson<Map<String, String>?>(json, type)?.let { recovery.putAll(it) }
         }
 
-        prefs.readKey(KEY_PROFILE, recovery) { vm.profile = gson.fromJson(it, Profile::class.java).sanitised() }
+        prefs.readKey(KEY_PROFILE, recovery) { vm.profile = gson.fromJson(it, Profile::class.java).sanitized() }
         prefs.readKey(KEY_ONBOARDING, recovery) { vm.onboardingComplete = it }
         prefs.readKey(KEY_THEME_ID, recovery) { vm.themeId = it }
         prefs.readKey(KEY_SHOW_FACE, recovery) { vm.showFace = it }
@@ -273,7 +273,7 @@ object HydraDataStore {
         prefs.readKey(KEY_REMINDERS_ENABLED, recovery) { vm.remindersEnabled = it }
         prefs.readKey(KEY_REMINDER_SOUND, recovery) { vm.reminderSound = it }
         prefs.readKey(KEY_CUSTOM_REMINDERS, recovery) {
-            val reminders = listFrom<CustomReminder>(it).map { r -> r.sanitised() }
+            val reminders = listFrom<CustomReminder>(it).map { r -> r.sanitized() }
             vm.customReminders.clear()
             vm.customReminders.addAll(reminders)
         }
@@ -305,18 +305,18 @@ object HydraDataStore {
         prefs.readKey(KEY_MOOD_LOGGED_TODAY, recovery) { vm.moodLoggedToday = it }
         prefs.readKey(KEY_APP_OPENED_TODAY, recovery) { vm.appOpenedToday = it }
         prefs.readKey(KEY_MOOD_ENTRIES, recovery) {
-            val entries = listFrom<MoodEntry>(it).mapNotNull { e -> e.sanitised() }
+            val entries = listFrom<MoodEntry>(it).mapNotNull { e -> e.sanitized() }
             vm.moodEntries.clear()
             vm.moodEntries.addAll(entries)
         }
         prefs.readKey(KEY_DAILY_RECORDS, recovery) {
-            val records = listFrom<DailyRecord>(it).mapNotNull { r -> r.sanitised() }
+            val records = listFrom<DailyRecord>(it).mapNotNull { r -> r.sanitized() }
             vm.dailyRecords.clear()
             vm.dailyRecords.addAll(records)
         }
         prefs.readKey(KEY_DIARY_ENTRIES, recovery) {
             val cutoff = System.currentTimeMillis() - DIARY_KEEP_DAYS * 86_400_000L
-            val entries = listFrom<DiaryEntry>(it).mapNotNull { e -> e.sanitised() }.filter { e -> e.timestamp >= cutoff }
+            val entries = listFrom<DiaryEntry>(it).mapNotNull { e -> e.sanitized() }.filter { e -> e.timestamp >= cutoff }
             vm.diaryEntries.clear()
             vm.diaryEntries.addAll(entries)
         }
@@ -334,7 +334,7 @@ object HydraDataStore {
         val savedDate = prefs[KEY_TODAY_DRINKS_DATE] ?: ""
         vm.openStreak = prefs[KEY_OPEN_STREAK] ?: usedDaysEndingOn(savedDate, vm.dailyRecords)
         prefs.readKey(KEY_TODAY_DRINKS, recovery) {
-            val drinks = listFrom<LoggedDrink>(it).mapNotNull { d -> d.sanitised() }
+            val drinks = listFrom<LoggedDrink>(it).mapNotNull { d -> d.sanitized() }
             vm.todayDrinks.clear()
             vm.todayDrinks.addAll(drinks)
         }

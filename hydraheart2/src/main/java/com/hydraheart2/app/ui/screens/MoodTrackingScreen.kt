@@ -171,7 +171,7 @@ fun MoodTrackingScreen(viewModel: HydraViewModel, onBack: () -> Unit) {
                             theme = theme,
                             showFace = viewModel.showFace,
                             hydraShape = viewModel.hydraShape,
-                            drinkColours = viewModel.drinkColourPortions,
+                            drinkColors = viewModel.drinkColorPortions,
                             level = viewModel.levelInfo.level,
                             showRainbowShimmer = viewModel.showRainbowShimmer,
                             showButterfly = viewModel.showButterfly,
@@ -329,7 +329,7 @@ fun MoodTrackingScreen(viewModel: HydraViewModel, onBack: () -> Unit) {
                                 },
                                 modifier = Modifier.fillMaxWidth(),
                                 theme = theme,
-                                colour = moodColor,
+                                color = moodColor,
                                 isPrimary = true,
                                 cornerRadius = 16.dp
                             )

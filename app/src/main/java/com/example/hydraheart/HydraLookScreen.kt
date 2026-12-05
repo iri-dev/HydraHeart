@@ -113,7 +113,7 @@ private val shapeOptions = listOf(
 
 private data class Accessory(val name: String, val unlockNote: String)
 
-private val jewelleryItems = listOf(
+private val jewelryItems = listOf(
     Accessory("Gold Necklace", "Lvl 2"),
     Accessory("Crystal Bracelet", "Lvl 5"),
     Accessory("Pearl Ring", "Lvl 8")
@@ -200,7 +200,7 @@ fun HydraLookScreen(onBack: () -> Unit = {}) {
             )
             Spacer(modifier = Modifier.height(4.dp))
             BasicText(
-                text = "Personalise your companion",
+                text = "Personalize your companion",
                 style = TextStyle(
                     color = HlLavender.copy(alpha = 0.88f),
                     fontSize = 15.sp,
@@ -264,7 +264,7 @@ fun HydraLookScreen(onBack: () -> Unit = {}) {
             )
 
             Spacer(modifier = Modifier.height(14.dp))
-            AccessorySubsection("💎", "JEWELLERY", jewelleryItems)
+            AccessorySubsection("💎", "JEWELRY", jewelryItems)
             Spacer(modifier = Modifier.height(18.dp))
             AccessorySubsection("👑", "HEAD & FACE", headFaceItems)
             Spacer(modifier = Modifier.height(18.dp))

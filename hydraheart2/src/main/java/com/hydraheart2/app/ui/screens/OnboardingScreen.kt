@@ -116,7 +116,7 @@ fun OnboardingScreen(viewModel: HydraViewModel, onComplete: () -> Unit) {
                     theme = theme,
                     showFace = true,
                     hydraShape = "heart",
-                    drinkColours = listOf(HydraViewModel.DrinkColourPortion(theme.accent, 1f)),
+                    drinkColors = listOf(HydraViewModel.DrinkColorPortion(theme.accent, 1f)),
                     level = 1
                 )
             }
@@ -337,7 +337,7 @@ fun OnboardingScreen(viewModel: HydraViewModel, onComplete: () -> Unit) {
                         },
                         modifier = Modifier.weight(1f),
                         theme = theme,
-                        colour = if (canProceed) theme.accent else theme.textMuted.copy(0.3f),
+                        color = if (canProceed) theme.accent else theme.textMuted.copy(0.3f),
                         isPrimary = true,
                         enabled = canProceed,
                         cornerRadius = 20.dp

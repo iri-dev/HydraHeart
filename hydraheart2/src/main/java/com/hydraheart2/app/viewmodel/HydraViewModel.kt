@@ -262,7 +262,7 @@ class HydraViewModel : ViewModel() {
             if (customSpeechEnabled && customSpeechLines.isNotEmpty()) {
                 return customSpeechLines[speechRotation % customSpeechLines.size]
             }
-            val n = profile.name.ifBlank { "lovely" }
+            val n = profile.name.ifBlank { "friend" }
             val p = profile.personality
             val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
             val isMorning = hour in 5..10
@@ -288,7 +288,7 @@ class HydraViewModel : ViewModel() {
                     "Okay the drinkies were cute but we have crossed a LINE. Hydrate immediately. Your skin will thank you. 💅",
                     "Being that girl means knowing when to stop. We are STOPPING. Water. Go. 👑",
                     "Alcohol limit exceeded and your glow is literally leaving the building. WATER. I will not repeat myself. ✨",
-                    "Iconic behaviour is knowing your limits. This is me telling you: we've hit them. Sparkling water ONLY from here. 🫧",
+                    "Iconic behavior is knowing your limits. This is me telling you: we've hit them. Sparkling water ONLY from here. 🫧",
                     "The body is a temple and right now it's getting fumigated. Water. Immediately. We do not let the temple suffer. 👑",
                     "I'm going to need you to take a break from the evening's drama and drink water — because TOMORROW we have standards to maintain. 💅",
                     "Over limit and the glow is genuinely at risk. I did not watch you build this aesthetic for it to be derailed by dehydration. WATER. ✨"
@@ -316,7 +316,7 @@ class HydraViewModel : ViewModel() {
                 Personality.ZEN_MASTER -> listOf(
                     "Your body is asking for balance. Alcohol disrupts your harmony. Return to water 🌊",
                     "Notice how you feel right now. That sensation is your body seeking equilibrium. Water restores it 🌿",
-                    "The river that flows too fast loses its clarity. Slow down. Drink water. Find your centre again 🧘\u200d♀️",
+                    "The river that flows too fast loses its clarity. Slow down. Drink water. Find your center again 🧘\u200d♀️",
                     "Alcohol takes — water gives. Your body knows the difference. Give it what it asks for 💧",
                     "Even the strongest storms need stillness after. Be still. Drink water. Restore your peace 🌙",
                     "The tide has come in strong. Now let it recede. Water is the shore that waits without judgment 🌊",
@@ -325,13 +325,13 @@ class HydraViewModel : ViewModel() {
                 ).hydraRandom()
                 Personality.COACH -> listOf(
                     "Over your alcohol limit. Hydrate immediately. Your body needs recovery fuel. 💧",
-                    "Alcohol metabolises at roughly one unit per hour. You need water to support that process. Drink now.",
+                    "Alcohol metabolizes at roughly one unit per hour. You need water to support that process. Drink now.",
                     "Red flag on today's log. Alcohol is a diuretic — you're losing fluids faster than you think. Counter it.",
                     "Performance tomorrow starts with recovery tonight. Water is non-negotiable right now. 🎯",
                     "Alcohol limit: exceeded. Protocol: 500ml water minimum before sleep. Execute. 💪",
                     "Alcohol disrupts sleep architecture, impairs recovery, and dehydrates. Counter it now — 500ml water, then bed. 📊",
                     "Your cells are working overtime on alcohol metabolism right now. Give them water to work with. Non-negotiable. 💪",
-                    "Every elite performer knows when to call it on the drinking and prioritise recovery. Call it. Water. Now. 🎯"
+                    "Every elite performer knows when to call it on the drinking and prioritize recovery. Call it. Water. Now. 🎯"
                 ).hydraRandom()
                 Personality.HEARTBREAK_ERA -> listOf(
                     "Hey... I just want to make sure you're okay tonight. Some water before you sleep? Even just a little 💔",
@@ -389,7 +389,7 @@ class HydraViewModel : ViewModel() {
                     "Caffeine limit: obliterated. My patience: also obliterated. DRINK SOME WATER BEFORE I LOSE IT. 😤",
                     "I've been watching the caffeine counter climb all day and I have aged approximately fifteen years as a result. WATER. NOW. 😤",
                     "You are out here having a caffeine crisis and I am experiencing it ALONGSIDE you and I want it to STOP. Water. 😡",
-                    "Every espresso shot has been a personal affront. I have catalogued them all. The catalogue ends HERE. Water. 💢"
+                    "Every espresso shot has been a personal affront. I have cataloged them all. The catalog ends HERE. Water. 💢"
                 ).hydraRandom()
                 Personality.ZEN_MASTER -> listOf(
                     "Your nervous system seeks stillness. Consider replacing caffeine with the quiet clarity of water 🧘\u200d♀️",
@@ -456,7 +456,7 @@ class HydraViewModel : ViewModel() {
                     "Sugar can make us feel a little wobbly later... shall we have some water to balance things out? 💕",
                     "I just want you to feel your best angel 🥹 some water now would be so good for you...",
                     "So many sweet things today 🥺 your body might just be craving something plain and simple now. Water, gently? 🌸",
-                    "The sweetness has been lovely but your body is so wise — I think it's quietly asking for water now 🌷",
+                    "The sweetness has been nice but your body is so wise — I think it's quietly asking for water now 🌷",
                     "I just want every part of you to feel taken care of $n 🥹 right now that means something clean and pure. Water? 💕"
                 ).hydraRandom()
                 Personality.VILLAIN_ERA -> listOf(
@@ -470,7 +470,7 @@ class HydraViewModel : ViewModel() {
                     "You know what sweet drinks do to me? They give me anxiety. About YOU. On YOUR behalf. Water. To fix YOUR situation. 💢"
                 ).hydraRandom()
                 Personality.ZEN_MASTER -> listOf(
-                    "Sweetness has its place. But the body craves balance. A glass of water brings you back to centre 🌿",
+                    "Sweetness has its place. But the body craves balance. A glass of water brings you back to center 🌿",
                     "Notice how much sweetness you have consumed today. Your body seeks the simplicity of water now 🧘\u200d♀️",
                     "The natural state of the body is balance. Too much sweetness disturbs it. Return to water 💧",
                     "Sugar excites the body — water restores it. You have had enough excitement. Rest in water 🌊",
@@ -482,7 +482,7 @@ class HydraViewModel : ViewModel() {
                 Personality.COACH -> listOf(
                     "Sugar intake nearing limit. Plain water only from here — no more sweetened drinks today.",
                     "High sugar detected in today's log. Flush it through with water — minimum 500ml now. 📊",
-                    "Sugar spikes disrupt performance and recovery. Water rebalances. Prioritise it. 🎯",
+                    "Sugar spikes disrupt performance and recovery. Water rebalances. Prioritize it. 🎯",
                     "Your sugar is at ${totalSugar.toInt()}g — ceiling is ${goals.sugarG}g. Water only from here. 💪",
                     "Sweet drinks accounted for. Pivot to clean hydration immediately. Body will thank you. ✅",
                     "Sugar spikes insulin, disrupts energy levels, and impairs recovery. Water helps flush it. Do that now. 📊",
@@ -534,7 +534,7 @@ class HydraViewModel : ViewModel() {
                     "This is the most wholesome thing I've seen today. You set a goal and you did it. I love you so much 🌷",
                     "I've been cheering for you all day and look at you 🥹 goal complete. You're so good to yourself 💕",
                     "Oh $n... you actually did it 🥹 I've been watching you all day and you just took such beautiful care of yourself",
-                    "My heart is genuinely full right now 🌸 you honoured your body today. That's something really special 💕",
+                    "My heart is genuinely full right now 🌸 you honored your body today. That's something really special 💕",
                     "The goal is complete and I want you to sit with that for a moment 🥹 you were kind to yourself today and that matters so much 🌷"
                 ).hydraRandom()
                 Personality.VILLAIN_ERA -> listOf(
@@ -548,7 +548,7 @@ class HydraViewModel : ViewModel() {
                     "FINE. You made it. Are you happy? Because I'm happy. I'm not happy. I'm thrilled. Don't tell anyone. 😭✨"
                 ).hydraRandom()
                 Personality.ZEN_MASTER -> listOf(
-                    "You have honoured your body today. Your goal is complete. Sit with this accomplishment 🙏✨",
+                    "You have honored your body today. Your goal is complete. Sit with this accomplishment 🙏✨",
                     "The river has reached the sea. Your goal flows into completion. Be still and receive it 🌊",
                     "Today you were disciplined, consistent, and kind to yourself. Your body is grateful 🌿",
                     "Goal reached. Not with force — with patience and presence. That is the way 🧘\u200d♀️",
@@ -562,7 +562,7 @@ class HydraViewModel : ViewModel() {
                     "100%. Done. That is how it's supposed to look. Log it, own it, repeat it tomorrow. ✅",
                     "Hydration target: met. That's what consistency looks like. Same again tomorrow. 🎯",
                     "Full goal achieved — ${convertDisplay(effectiveWater)} logged. Performance-level hydration. Well executed. 📊",
-                    "Goal complete. Body fuelled. Recovery optimised. You showed up for yourself today. 💪",
+                    "Goal complete. Body fueled. Recovery optimized. You showed up for yourself today. 💪",
                     "Full goal achieved. This is what peak daily performance looks like. Build on it — repeat tomorrow. 📊",
                     "Today's hydration: complete. Sleep will be better. Recovery will be better. Tomorrow will be better. 🎯",
                     "Consistent execution wins. Today you executed. That's not luck — that's skill. Log it and replicate. 💪"
@@ -646,11 +646,11 @@ class HydraViewModel : ViewModel() {
                     "First drink acknowledged. I'm choosing to take this as a sign you're taking this seriously. Don't let me down. 💢",
                     "We've begun. Good. Now we keep GOING. I did not spend all morning worrying for ONE drink. 😤",
                     "At LAST. A drink. Do you know how long I was sitting here in SILENCE waiting for this? Log more. Immediately. 😤",
-                    "One drink. I have clocked it. It is the MINIMUM acceptable behaviour and you've barely cleared the bar but we're here. Keep going. 💢",
+                    "One drink. I have clocked it. It is the MINIMUM acceptable behavior and you've barely cleared the bar but we're here. Keep going. 💢",
                     "You've had ONE drink and I feel marginally better. Not fully better. MARGINALLY. Add more. I need to feel FULLY better. 👀"
                 ).hydraRandom()
                 Personality.ZEN_MASTER -> listOf(
-                    "The first sip of the day is an act of self-honouring. Begin with intention 🌿",
+                    "The first sip of the day is an act of self-honoring. Begin with intention 🌿",
                     "Every river begins with a single drop. You have taken yours. Continue with awareness 💧",
                     "You have started. This is the most important step — all others follow naturally 🧘\u200d♀️",
                     "The body stirs and the first water comes to meet it. A good beginning 🌅",
@@ -718,12 +718,12 @@ class HydraViewModel : ViewModel() {
                         "Really late! Nothing logged! Two things that don't go together! Please drink something before your beautiful head hits the pillow 💕"
                     ).hydraRandom()
                     Personality.SLAY_QUEEN -> listOf(
-                        "It is almost midnight and you have logged ZERO drinks. That is NOT that girl behaviour. Water. Now. 💅",
+                        "It is almost midnight and you have logged ZERO drinks. That is NOT that girl behavior. Water. Now. 💅",
                         "Absolutely iconic in every way EXCEPT the drinking nothing all day part. Fix it. Before you sleep. 👑",
                         "You know what's not a serve? Going to bed dehydrated. Water before sleep. Non-negotiable. 🫧",
                         "That girl does NOT forget to hydrate. It's late but there's still time. Go. 💄",
                         "Late night hydration check — you failed it. Fix it right now with a glass of water. We don't sleep parched. 💅",
-                        "No drink. Very late. This is beneath you and you know it. One glass. Then you may sleep. That girl behaviour. 💅",
+                        "No drink. Very late. This is beneath you and you know it. One glass. Then you may sleep. That girl behavior. 💅",
                         "The empire does not neglect its hydration needs. Not even at this hour. Water now, then rest. 👑",
                         "Zero intake on a day when you deserved better from yourself. Still fixable. One drink, then bed. ✨"
                     ).hydraRandom()
@@ -749,11 +749,11 @@ class HydraViewModel : ViewModel() {
                     ).hydraRandom()
                     Personality.ZEN_MASTER -> listOf(
                         "The day draws to its close and your body has not yet received water. Even in the late hour, it is not too late 🌙",
-                        "As you prepare for rest, honour your body with a final gift of water. Sleep comes more gently after 🌿",
+                        "As you prepare for rest, honor your body with a final gift of water. Sleep comes more gently after 🌿",
                         "Before you close your eyes, open your lips to water. The body repairs itself in sleep — give it what it needs 🌊",
                         "Night is a time of restoration. Water before sleep deepens that restoration. A small glass now 🧘\u200d♀️",
                         "The day is almost done. Let the last thing you give yourself be kindness in the form of water 🌙",
-                        "In the quiet of late night, the body still speaks. It has spoken all day of thirst. Honour it now 🌙",
+                        "In the quiet of late night, the body still speaks. It has spoken all day of thirst. Honor it now 🌙",
                         "The deepest rest comes to the nourished body. A glass of water before sleep is a gift to tomorrow's self 🌿",
                         "Even at the day's end, there is still time to give. The body will carry what you give it into sleep and heal 🌊"
                     ).hydraRandom()
@@ -900,7 +900,7 @@ class HydraViewModel : ViewModel() {
                         "Look I know life gets busy but your body has been waiting all $greeting for something to drink and I finally have to say something 🌊"
                     ).hydraRandom()
                     Personality.SLAY_QUEEN -> listOf(
-                        "Good $greeting ICON. Nothing logged yet. That is not that girl behaviour. First drink. Now. 💅",
+                        "Good $greeting ICON. Nothing logged yet. That is not that girl behavior. First drink. Now. 💅",
                         "It is $greeting and you haven't had a single drink. Deeply concerning. Fix it. Immediately. 👑",
                         "Zero intake so far today?? We are so much better than this. Water. Now. Redeem yourself. ✨",
                         "The hydration gap is real and embarrassing. We're fixing it. First drink. Go. 💄",
@@ -1004,9 +1004,9 @@ class HydraViewModel : ViewModel() {
                 ).hydraRandom()
                 Personality.SLAY_QUEEN -> listOf(
                     "75%+ and STILL going?? Main character energy is EXCEPTIONALLY STRONG today 💅",
-                    "Almost there and she is NOT slowing down. That's the icon behaviour I expect. Keep it up 👑",
+                    "Almost there and she is NOT slowing down. That's the icon behavior I expect. Keep it up 👑",
                     "${waterPercent.toInt()}% and closing in on that goal. Finish what you started queen. 💄",
-                    "This close to 100% and you're still going?? Absolute royalty behaviour. Finish it. ✨",
+                    "This close to 100% and you're still going?? Absolute royalty behavior. Finish it. ✨",
                     "Three quarters done and she's still pushing. Textbook main character. Wrap it up 💅",
                     "$n is three quarters of the way to full hydration and she is NOT stopping here. The final stretch is the real character test. 💅",
                     "75% of the way to being undeniably that girl today. The remaining 25% is nothing. You've already proven you can do this. 👑",
@@ -1034,7 +1034,7 @@ class HydraViewModel : ViewModel() {
                 ).hydraRandom()
                 Personality.ZEN_MASTER -> listOf(
                     "You are close to completion. Stay present with each final sip 🌿",
-                    "The summit is near. Each small sip now is a step toward fulfilment 🧘\u200d♀️",
+                    "The summit is near. Each small sip now is a step toward fulfillment 🧘\u200d♀️",
                     "${waterPercent.toInt()}% — you have carried yourself far. A little further remains 💧",
                     "Nearing completion, you may feel the satisfaction already. Let it motivate the final stretch 🌊",
                     "The river approaches the sea. You are almost there. Continue with the same calm that brought you here 🌙",
@@ -1061,7 +1061,7 @@ class HydraViewModel : ViewModel() {
                         "This is real progress $n. I see it even if you don't 💔 just a tiny bit more",
                         "75% $n. After everything. I'm so gently proud of you. Just finish it 🌹"
                     ) else listOf(
-                        "Almost there $n 💔 one more drink and you'll have done something really lovely for yourself today",
+                        "Almost there $n 💔 one more drink and you'll have done something really good for yourself today",
                         "So close 🤍 your body has been so well cared for today. Just a little more to complete it",
                         "75% and I can feel the finish line 🥀 you've been taking such good care of yourself today",
                         "Nearly there. Just a little more kindness to yourself 💔 you're almost done",
@@ -1089,7 +1089,7 @@ class HydraViewModel : ViewModel() {
             // Halfway
             if (waterPercent >= 50f) return when (p) {
                 Personality.BESTIE -> listOf(
-                    "Over halfway there! You're doing brilliantly, keep going! 💪",
+                    "Over halfway there! You're doing great, keep going! 💪",
                     "Halfway done and still going strong! I knew you had it in you $n 💕",
                     "More than halfway to your goal and the day is still young! Let's keep this up! 🌊",
                     "${waterPercent.toInt()}% — you crossed the halfway mark! That's huge! Celebrate and keep going! 🎉",
@@ -1102,7 +1102,7 @@ class HydraViewModel : ViewModel() {
                     "Halfway and SERVING HYDRATION. Keep this energy going queen 💧👑",
                     "${waterPercent.toInt()}% and we're PAST the halfway point. The goal is literally RIGHT THERE. 💅",
                     "Over halfway done and she hasn't even broken a sweat. That's a serve. Keep it up. ✨",
-                    "Past the midpoint and still glowing. This is that girl behaviour. Continue. 💄",
+                    "Past the midpoint and still glowing. This is that girl behavior. Continue. 💄",
                     "Halfway there and the momentum is everything. Don't break it now. We push through. 👑",
                     "Halfway and the dedication is already giving main character. I expect the same energy for the second half. 💄",
                     "Past the midpoint. You're in the chapter of the story where the protagonist has everything to prove. Prove it. 💅",
@@ -1133,7 +1133,7 @@ class HydraViewModel : ViewModel() {
                     "The midpoint has been passed. Neither beginning nor end — simply the continuation 🌿",
                     "You have reached the balance point. The second half awaits your same quiet dedication 💧",
                     "Halfway done, halfway to go. The path is familiar now. Walk it with the same presence 🌊",
-                    "Past the centre now. Notice how far you have come — then look forward to where you are going 🌙",
+                    "Past the center now. Notice how far you have come — then look forward to where you are going 🌙",
                     "The midpoint is also a mirror — look back at how far you've come, then turn and keep walking 🌿",
                     "Exactly in the middle now. From here, one step forward is all that is asked 🌊",
                     "Halfway is not ordinary. It means you kept going past the beginning. That is the whole practice 🌙"
@@ -1294,7 +1294,7 @@ class HydraViewModel : ViewModel() {
                     "Only ${convertDisplay(effectiveWater)} so far?? We need to step it UP, gorgeous 💅",
                     "The hydration gap is giving concerning. We can do better than this. More drinks. Now. 👑",
                     "${convertDisplay(effectiveWater)} is not the energy we're bringing today. Pick it up. 💄",
-                    "Early in the day or not, that intake is not queen behaviour. More water. Sooner. 💅",
+                    "Early in the day or not, that intake is not queen behavior. More water. Sooner. 💅",
                     "That's a start but barely. We are that girl and that girl drinks MORE. Step it up. ✨",
                     "The numbers are not yet giving what I want but the commitment to improvement is noted. Drink more. Elevate them. 👑",
                     "Early. Low. Recoverable. The queen does not wallow in slow starts — she accelerates. Now would be the time. 💄",
@@ -1326,7 +1326,7 @@ class HydraViewModel : ViewModel() {
                     "${convertDisplay(effectiveWater)} consumed so far. The body receives each sip as a gift. Keep giving 💧",
                     "The river does not hurry. Neither must you. You have started — continue with presence 🧘\u200d♀️",
                     "Small beginnings hold no shame. ${convertDisplay(effectiveWater)} is a beginning. Build gently from here 🌙",
-                    "The beginning is always small. The seed does not apologise for not yet being a tree 🌿",
+                    "The beginning is always small. The seed does not apologize for not yet being a tree 🌿",
                     "Small amounts of water are still water. The body does not count — it only receives 🌊",
                     "You have begun, and the beginning is sacred. Let what is small grow naturally from here 🌙"
                 ).hydraRandom()
@@ -1385,8 +1385,8 @@ class HydraViewModel : ViewModel() {
             Personality.BESTIE -> when (categoryId) {
                 "water" -> listOf(
                     "Dear diary, " + n + " drank water and my heart is literally singing! That's the kind of self-care I'm here for 💕",
-                    "Dear diary, water has been consumed and I could not be more proud of my " + n + "! Hydration queen behaviour! 💧",
-                    "Dear diary, " + n + " chose water and honestly? That's the bestie behaviour I signed up for 🌊",
+                    "Dear diary, water has been consumed and I could not be more proud of my " + n + "! Hydration queen behavior! 💧",
+                    "Dear diary, " + n + " chose water and honestly? That's the bestie behavior I signed up for 🌊",
                     "Dear diary, plain beautiful water logged today. " + n + ", you're taking such good care of yourself! ☀️",
                     "Dear diary, water o'clock! " + n + " never lets me down when it counts. So proud! 💕",
                     "Dear diary, " + n + " chose water again today and every single time they do it my whole heart lights up 💕 the self-care is unmatched",
@@ -1402,12 +1402,12 @@ class HydraViewModel : ViewModel() {
                     "Dear diary, " + n + " had " + drinkName + " and I've accepted I cannot compete with coffee but I can remind them about water afterwards 😅💕"
                 ).pick()
                 "tea" -> listOf(
-                    "Dear diary, " + n + " had some " + drinkName + "! A cosy hydrated bestie is my favourite kind of bestie 🍵",
+                    "Dear diary, " + n + " had some " + drinkName + "! A cozy hydrated bestie is my favorite kind of bestie 🍵",
                     "Dear diary, " + drinkName + " vibes today! Warm, comforting, and actually hydrating — love that 💕",
-                    "Dear diary, tea o'clock! " + n + " and " + drinkName + " sitting in a cosy moment and I'm living for it 🍵",
+                    "Dear diary, tea o'clock! " + n + " and " + drinkName + " sitting in a cozy moment and I'm living for it 🍵",
                     "Dear diary, " + drinkName + " logged! Soft warm vibes and hydration at the same time — double win 💕",
                     "Dear diary, " + n + " chose tea and that is a choice that brings me genuine peace and joy 🍵",
-                    "Dear diary, " + drinkName + " vibes and I am SO here for the cosy hydrated soft life " + n + " is living 🍵💕",
+                    "Dear diary, " + drinkName + " vibes and I am SO here for the cozy hydrated soft life " + n + " is living 🍵💕",
                     "Dear diary, " + n + " had " + drinkName + " and the energy is warm blanket, soft light, excellent choice. Love it. 🍵🤍"
                 ).pick()
                 "energy" -> listOf(
@@ -1449,9 +1449,9 @@ class HydraViewModel : ViewModel() {
             }
             Personality.SLAY_QUEEN -> when (categoryId) {
                 "water" -> listOf(
-                    "Dear diary, " + n + " chose WATER. Hydration queen behaviour. Fully iconic. We stan. 💅",
+                    "Dear diary, " + n + " chose WATER. Hydration queen behavior. Fully iconic. We stan. 💅",
                     "Dear diary, water was consumed and the glow up continues as scheduled. Expected nothing less 👑",
-                    "Dear diary, " + n + " logged water and the skin is THRIVING. This is that girl behaviour. Period. ✨",
+                    "Dear diary, " + n + " logged water and the skin is THRIVING. This is that girl behavior. Period. ✨",
                     "Dear diary, water. Clean. Hydrating. Iconic. The choice of people who know what they're doing 💄",
                     "Dear diary, water logged. AGAIN. Because " + n + " is consistent and that's the real serve 💅",
                     "Dear diary, " + n + " drank water. Skin glowing, cells hydrated, glow maintained. This is the algorithm. 💅",
@@ -1479,13 +1479,13 @@ class HydraViewModel : ViewModel() {
                     "Dear diary, " + drinkName + " consumed because we needed WINGS apparently. Energy first, hydration second but not forgotten 💅",
                     "Dear diary, " + n + " had an energy drink. Efficient, if dehydrating. Water shall follow. We run a tight ship here 👑",
                     "Dear diary, " + drinkName + " in the system. The hustle continues. Somebody remind us to drink water eventually ✨",
-                    "Dear diary, " + n + " fuelled up with " + drinkName + ". That girl energy is activated. Now someone make sure she also drinks water 💄",
+                    "Dear diary, " + n + " fueled up with " + drinkName + ". That girl energy is activated. Now someone make sure she also drinks water 💄",
                     "Dear diary, energy drink logged. We are BUSY and FIERCE and also need water. Multi-tasking queens. 💅",
                     "Dear diary, " + drinkName + " consumed in the service of productivity. Functional and fierce. Water as a follow-up. 💄",
                     "Dear diary, " + n + " had " + drinkName + ". That girl does what needs doing. That girl also follows the energy drink with water. 💅"
                 ).pick()
                 "milk" -> listOf(
-                    "Dear diary, " + n + " had " + drinkName + ". Calcium? In this economy? Incredibly responsible queen behaviour 💅",
+                    "Dear diary, " + n + " had " + drinkName + ". Calcium? In this economy? Incredibly responsible queen behavior 💅",
                     "Dear diary, " + drinkName + " logged. Strong bones, strong woman. This is the icon energy we maintain 👑",
                     "Dear diary, " + n + " chose " + drinkName + ". Building herself from the inside out. We respect the dedication 🥛",
                     "Dear diary, " + drinkName + " consumed. Not everything has to be glamorous — some choices are just smart ✨",
@@ -1524,7 +1524,7 @@ class HydraViewModel : ViewModel() {
                 ).pick()
                 "coffee" -> listOf(
                     "Dear diary, " + n + " had a " + drinkName + " 🍵 coffee is like a warm hug in a cup, I understand the appeal",
-                    "Dear diary, " + drinkName + " moment for " + n + " today... there's something so cosy about a person and their coffee 🌸",
+                    "Dear diary, " + drinkName + " moment for " + n + " today... there's something so cozy about a person and their coffee 🌸",
                     "Dear diary, " + n + " chose " + drinkName + ". The ritual of it, the warmth of it — I love that for them 🍵💕",
                     "Dear diary, coffee logged. " + n + " deserves their little comforts 🥺 I just hope they have water later too",
                     "Dear diary, " + drinkName + " for " + n + " today 🌷 the gentle caffeine ritual. I love seeing them take care of themselves",
@@ -1543,7 +1543,7 @@ class HydraViewModel : ViewModel() {
                 "energy" -> listOf(
                     "Dear diary, " + n + " had a " + drinkName + " 🥺 I know they needed the boost. I just want them to rest too 🌸",
                     "Dear diary, " + drinkName + " today... " + n + " must be tired. I wish I could do more for them 💕",
-                    "Dear diary, " + n + " chose " + drinkName + " for energy. I hope they get some proper rest later 🌷",
+                    "Dear diary, " + n + " chose " + drinkName + " for energy. I hope they get some real rest later 🌷",
                     "Dear diary, energy drink noted 🤍 life has been busy for " + n + " and I just want them to be okay",
                     "Dear diary, " + drinkName + " consumed. " + n + " is pushing through something and I'm rooting for them so much 🥹",
                     "Dear diary, " + n + " had a " + drinkName + " 🌷 the world asks so much of them. I hope they rest soon. Water and rest, whenever they can 💕",
@@ -1754,7 +1754,7 @@ class HydraViewModel : ViewModel() {
                     drinkName + " recorded. Good macros. Counts toward fluid intake but water remains the primary target. 🎯"
                 ).pick()
                 "alcohol" -> listOf(
-                    "LOGGED: " + drinkName + ". Alcohol metabolised at roughly one unit/hour. Counter with water intake. 📊",
+                    "LOGGED: " + drinkName + ". Alcohol metabolized at roughly one unit/hour. Counter with water intake. 📊",
                     "LOGGED: Alcohol. Track your units. Stay within limits. Hydrate between drinks. That's the protocol.",
                     drinkName + " logged. Note: alcohol is a diuretic. Add a glass of water per drink to maintain hydration. 🎯",
                     "LOGGED: " + drinkName + ". Your limits exist for performance reasons. Track carefully and follow up with water. 💪",
@@ -2058,14 +2058,14 @@ class HydraViewModel : ViewModel() {
     private fun List<String>.moodRandom(): String = this[moodRotation % size]
 
     fun moodResponseFor(mood: String): String {
-        val n = profile.name.ifBlank { "lovely" }
+        val n = profile.name.ifBlank { "friend" }
         return when (mood) {
             "Happy" -> when (profile.personality) {
                 Personality.BESTIE -> listOf("You're literally glowing today $n ✨", "Happy energy only! Love this for you 💕", "Yessss $n! This is the vibe 🩷")
                 Personality.SLAY_QUEEN -> listOf("Happy? Good. That's the only acceptable mood for someone this iconic 👑", "You're radiating today $n 💫", "Slay, $n. The world can see it 💅")
-                Personality.SOFT_GIRL -> listOf("You being happy makes my whole heart happy 🧸", "This is so soft and beautiful $n 🌸", "Happy $n is my favourite $n 🫶")
+                Personality.SOFT_GIRL -> listOf("You being happy makes my whole heart happy 🧸", "This is so soft and beautiful $n 🌸", "Happy $n is my favorite $n 🫶")
                 Personality.VILLAIN_ERA -> listOf("Ugh happy energy but honestly… keep it up 😈💕", "Even villains smile sometimes. You earned it $n 🖤", "The best villain energy comes from a good mood. Go conquer 💅")
-                Personality.ZEN_MASTER -> listOf("Happiness flows through you today $n. Honour this feeling 🌿", "A joyful heart is a hydrated heart 🍃", "Joy is not a destination — you are living it right now $n ✨")
+                Personality.ZEN_MASTER -> listOf("Happiness flows through you today $n. Honor this feeling 🌿", "A joyful heart is a hydrated heart 🍃", "Joy is not a destination — you are living it right now $n ✨")
                 Personality.COACH -> listOf("That's the mindset $n. Positive energy equals better performance 💪", "Happy athlete, strong athlete. Let's use this energy 🏆", "Mood locked in. Now let's hydrate and dominate 💧")
                 Personality.HEARTBREAK_ERA -> listOf("Oh $n 💔 happy looks so good on you. Hold onto this", "Something in me just softened hearing that. Happy $n is everything 🤍", "Carry that happiness with you today $n 🥀 you deserve it so much")
                 Personality.COLD_CEO -> listOf("Positive mental state. Noted. Leverage it — performance tracks with mood. Use today well.", "Happy. Good. Channel it into execution. Days like this are assets.", "Mood: optimal. Now make the most of it.")
@@ -2095,10 +2095,10 @@ class HydraViewModel : ViewModel() {
                 Personality.SLAY_QUEEN -> listOf("Even queens need rest. Take yours $n 💅", "Recharging is part of the glow-up 👑", "Rest now, slay harder later 💫")
                 Personality.SOFT_GIRL -> listOf("You've done so much. Rest now $n 🧸", "Being tired is your body asking for love 🌸", "Close your eyes, drink some water, be gentle with yourself 🫶")
                 Personality.VILLAIN_ERA -> listOf("Tired? Rest now, scheme later 😈", "Even villains sleep. Take your rest $n 🖤", "The most dangerous villain is a well-rested one 💅")
-                Personality.ZEN_MASTER -> listOf("Listen to your body $n. Rest is not defeat — it is wisdom 🍃", "The river rests at night and flows stronger in the morning 🌿", "Exhaustion is the body's truth. Honour it 🧘\u200d♀️")
+                Personality.ZEN_MASTER -> listOf("Listen to your body $n. Rest is not defeat — it is wisdom 🍃", "The river rests at night and flows stronger in the morning 🌿", "Exhaustion is the body's truth. Honor it 🧘\u200d♀️")
                 Personality.COACH -> listOf("Recovery is part of training $n. Rest and rebuild 💪", "Tired body, recovering mind. Take care of it 🏆", "Elite athletes sleep. So should you $n 💧")
                 Personality.HEARTBREAK_ERA -> listOf("Oh $n 💔 tired is so valid. Be so gentle with yourself today", "Tired is your body asking to be held gently 🤍 listen to it", "Rest today $n 🥀 everything else can wait. You matter more")
-                Personality.COLD_CEO -> listOf("Tired. Note it. Rest when you can — recovery is an investment, not a weakness.", "Fatigue affects output. Prioritise sleep tonight. That's the play.", "Tired state noted. Hydrate, rest, perform better tomorrow. That's the protocol.")
+                Personality.COLD_CEO -> listOf("Tired. Note it. Rest when you can — recovery is an investment, not a weakness.", "Fatigue affects output. Prioritize sleep tonight. That's the play.", "Tired state noted. Hydrate, rest, perform better tomorrow. That's the protocol.")
             }.moodRandom()
             "Stressed" -> when (profile.personality) {
                 Personality.BESTIE -> listOf("We'll get through this together $n 💗", "Stress is temporary, you are so strong 💕", "I'm right here okay? Breathe. Drink some water 💧")
@@ -2192,8 +2192,8 @@ class HydraViewModel : ViewModel() {
         fun award(id: String) { if (!earnedTrophyIds.contains(id)) { earnedTrophyIds.add(id); hpGain += TrophyData.trophies.find { it.id == id }?.hpReward ?: 25 } }
         if (todayDrinks.isNotEmpty()) award("first_sip")
         if (waterPercent >= 100f) award("hydrated")
-        if (totalRawWater >= 1000) award("litre")
-        if (totalRawWater >= 2000) award("two_litres")
+        if (totalRawWater >= 1000) award("liter")
+        if (totalRawWater >= 2000) award("two_liters")
         if (todayDrinks.map { it.categoryName }.toSet().size >= 5) award("variety")
         if (totalCalcium >= goals.calciumMg) award("milk_lover")
         if (todayDrinks.any { it.drink.caffeineMg > 0 }) award("first_coffee")
@@ -2381,15 +2381,15 @@ class HydraViewModel : ViewModel() {
         return parts.joinToString("\n")
     }
 
-    data class DrinkColourPortion(val colour: Color, val proportion: Float)
+    data class DrinkColorPortion(val color: Color, val proportion: Float)
 
-    val drinkColourPortions: List<DrinkColourPortion>
+    val drinkColorPortions: List<DrinkColorPortion>
         get() {
             if (todayDrinks.isEmpty()) return emptyList()
             val m = mutableMapOf<Long, Pair<Color, Int>>()
-            todayDrinks.forEach { l -> val c = l.drink.fillColour; val k = c.value.toLong(); val e = m[k]; m[k] = if (e != null) Pair(c, e.second + l.drink.waterMl) else Pair(c, l.drink.waterMl) }
+            todayDrinks.forEach { l -> val c = l.drink.fillColor; val k = c.value.toLong(); val e = m[k]; m[k] = if (e != null) Pair(c, e.second + l.drink.waterMl) else Pair(c, l.drink.waterMl) }
             val t = m.values.sumOf { it.second }.toFloat()
-            return m.values.sortedByDescending { it.second }.map { DrinkColourPortion(it.first, it.second / t) }
+            return m.values.sortedByDescending { it.second }.map { DrinkColorPortion(it.first, it.second / t) }
         }
 
     fun resetAllData(context: Context) {

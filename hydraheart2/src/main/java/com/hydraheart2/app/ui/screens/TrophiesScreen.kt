@@ -90,7 +90,7 @@ private fun trophyCurrentProgress(id: String, vm: HydraViewModel): Int = when (i
     else -> 0
 }
 
-private data class RarityXpEntry(val label: String, val xp: Int, val colour: Color)
+private data class RarityXpEntry(val label: String, val xp: Int, val color: Color)
 
 private val rarityXpEntries = listOf(
     RarityXpEntry("Legendary", 550, Color(0xFFFFD700)),
@@ -178,7 +178,7 @@ fun TrophiesScreen(viewModel: HydraViewModel) {
             }
 
             trophyGroups.forEach { (rarity, trophies) ->
-                val rarityColor = Color(rarity.colour)
+                val rarityColor = Color(rarity.color)
                 item(key = "header_${rarity.name}") {
                     val rarityLabel = stringResource(rarity.labelRes)
                     Text(
@@ -640,7 +640,7 @@ private fun RarityXpRow(entry: RarityXpEntry, theme: HydraTheme) {
                 Modifier
                     .size(7.dp)
                     .clip(CircleShape)
-                    .background(entry.colour.copy(alpha = 0.55f))
+                    .background(entry.color.copy(alpha = 0.55f))
             )
             Spacer(Modifier.width(10.dp))
             Text(entry.label, style = MaterialTheme.typography.bodySmall, color = theme.textSoft, fontWeight = FontWeight.Medium)

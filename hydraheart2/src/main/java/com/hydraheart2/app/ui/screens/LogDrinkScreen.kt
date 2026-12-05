@@ -178,7 +178,7 @@ fun LogDrinkScreen(viewModel: HydraViewModel, onNavigateHome: () -> Unit) {
                                         val isWater = cat.id == "water"
                                         val subtitle = when (cat.id) {
                                             "water" -> "Pure hydration"
-                                            "coffee" -> "Warm and energising"
+                                            "coffee" -> "Warm and energizing"
                                             "juice" -> "Natural vitamins"
                                             "milk" -> "Nourishing calcium"
                                             "energy" -> "A powerful boost"
@@ -196,7 +196,7 @@ fun LogDrinkScreen(viewModel: HydraViewModel, onNavigateHome: () -> Unit) {
                                     }
                                 } else {
                                     category.drinks.forEach { drink ->
-                                        DrinkRow(drink, category.colour, label = null, viewModel = viewModel, theme = theme) { addDrink(drink) }
+                                        DrinkRow(drink, category.color, label = null, viewModel = viewModel, theme = theme) { addDrink(drink) }
                                     }
                                 }
                             }
@@ -209,7 +209,7 @@ fun LogDrinkScreen(viewModel: HydraViewModel, onNavigateHome: () -> Unit) {
 }
 
 @Composable
-private fun DrinkRow(drink: Drink, colour: Color, label: String?, viewModel: HydraViewModel, theme: HydraTheme, onAdd: () -> Unit) {
+private fun DrinkRow(drink: Drink, color: Color, label: String?, viewModel: HydraViewModel, theme: HydraTheme, onAdd: () -> Unit) {
     FrostedGlass(
         modifier = Modifier
             .fillMaxWidth()
@@ -282,7 +282,7 @@ private fun DrinkRow(drink: Drink, colour: Color, label: String?, viewModel: Hyd
                 modifier = Modifier.drawBehind {
                     drawCircle(
                         Brush.radialGradient(
-                            listOf(colour.copy(alpha = 0.15f), Color.Transparent),
+                            listOf(color.copy(alpha = 0.15f), Color.Transparent),
                             radius = size.width * 0.8f
                         )
                     )
@@ -292,8 +292,8 @@ private fun DrinkRow(drink: Drink, colour: Color, label: String?, viewModel: Hyd
                     text = stringResource(R.string.log_drink_add),
                     onClick = onAdd,
                     theme = theme,
-                    // Milk's cream colour is too pale for white text, so very light colours use the theme's accent.
-                    colour = if (colour.luminance() > 0.75f) theme.accent else colour,
+                    // Milk's cream color is too pale for white text, so very light colors use the theme's accent.
+                    color = if (color.luminance() > 0.75f) theme.accent else color,
                     cornerRadius = 14.dp
                 )
             }
@@ -379,7 +379,7 @@ private fun SearchResults(
                 )
                 recent.forEach { drink ->
                     val category = DrinkDatabase.getCategoryForDrink(drink.id)
-                    DrinkRow(drink, category?.colour ?: theme.accent, category?.let { stringResource(it.nameRes) }, viewModel, theme) { onAdd(drink) }
+                    DrinkRow(drink, category?.color ?: theme.accent, category?.let { stringResource(it.nameRes) }, viewModel, theme) { onAdd(drink) }
                 }
             } else {
                 Text(
@@ -409,7 +409,7 @@ private fun SearchResults(
                 }
             } else {
                 results.forEach { (drink, category) ->
-                    DrinkRow(drink, category.colour, stringResource(category.nameRes), viewModel, theme) { onAdd(drink) }
+                    DrinkRow(drink, category.color, stringResource(category.nameRes), viewModel, theme) { onAdd(drink) }
                 }
             }
         }
@@ -471,12 +471,12 @@ private fun CategoryCard(
             Box(
                 modifier = Modifier
                     .size(52.dp)
-                    .background(cat.colour.copy(alpha = 0.22f), RoundedCornerShape(16.dp))
+                    .background(cat.color.copy(alpha = 0.22f), RoundedCornerShape(16.dp))
                     .drawBehind {
                         if (isEmphasized) {
                             drawCircle(
                                 Brush.radialGradient(
-                                    listOf(cat.colour.copy(alpha = 0.3f), Color.Transparent),
+                                    listOf(cat.color.copy(alpha = 0.3f), Color.Transparent),
                                     radius = size.width * 0.9f
                                 )
                             )

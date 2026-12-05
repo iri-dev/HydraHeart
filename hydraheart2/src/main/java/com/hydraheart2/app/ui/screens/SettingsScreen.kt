@@ -449,7 +449,7 @@ private fun ProfileSettingsSection(viewModel: HydraViewModel, theme: HydraTheme)
                             theme = theme,
                             showFace = viewModel.showFace,
                             hydraShape = viewModel.hydraShape,
-                            drinkColours = viewModel.drinkColourPortions,
+                            drinkColors = viewModel.drinkColorPortions,
                             level = viewModel.levelInfo.level,
                             showRainbowShimmer = viewModel.showRainbowShimmer,
                             showButterfly = viewModel.showButterfly,
@@ -529,7 +529,7 @@ private fun ProfileSettingsSection(viewModel: HydraViewModel, theme: HydraTheme)
                 },
                 modifier = Modifier.fillMaxWidth(),
                 theme = theme,
-                colour = theme.accent,
+                color = theme.accent,
                 isPrimary = true
             )
         }
@@ -549,7 +549,7 @@ private fun ProfileSettingsSection(viewModel: HydraViewModel, theme: HydraTheme)
                     modifier = Modifier.padding(bottom = 10.dp)
                 )
                 Text(
-                    "Permanently erase all of Hydra's progress and memories — HP, streaks, history, unlocked personalities, and all customisations. The app will return to a fresh install as if opened for the very first time.",
+                    "Permanently erase all of Hydra's progress and memories — HP, streaks, history, unlocked personalities, and all customizations. The app will return to a fresh install as if opened for the very first time.",
                     style = MaterialTheme.typography.bodySmall,
                     color = theme.textSoft,
                     modifier = Modifier.padding(bottom = 14.dp)
@@ -559,7 +559,7 @@ private fun ProfileSettingsSection(viewModel: HydraViewModel, theme: HydraTheme)
                     onClick = { showResetDialog = true },
                     modifier = Modifier.fillMaxWidth(),
                     theme = theme,
-                    colour = roseRed,
+                    color = roseRed,
                     isPrimary = false
                 )
             }
@@ -653,9 +653,9 @@ private fun GenderPill(text: String, selected: Boolean, theme: HydraTheme, modif
 }
 
 private fun previewLines(p: Personality, name: String): List<String> {
-    val n = name.ifBlank { "lovely" }
+    val n = name.ifBlank { "friend" }
     return when (p) {
-        Personality.BESTIE -> listOf("I am SO here for you, $n! 💕", "You literally make this app worth it 🤍", "We're doing this TOGETHER — it's going to be amazing! ✨", "I believe in you more than you believe in yourself 💕", "Hydration day with you is my absolute favourite 💦")
+        Personality.BESTIE -> listOf("I am SO here for you, $n! 💕", "You literally make this app worth it 🤍", "We're doing this TOGETHER — it's going to be amazing! ✨", "I believe in you more than you believe in yourself 💕", "Hydration day with you is my absolute favorite 💦")
         Personality.SLAY_QUEEN -> listOf("Hydration? We're making it a whole moment, darling. 👑", "You are THAT girl, $n. Act accordingly. 💅", "Being iconic requires being hydrated. Non-negotiable. ✨", "The glow doesn't lie. Drink up. 👑", "Main character energy requires main character hydration. 💅")
         Personality.SOFT_GIRL -> listOf("I'm so happy we get to take care of you together 🌸", "Every sip is an act of love for yourself, $n 🥹", "You deserve to feel your very best, always 🌷", "I'm just really proud of you for being here 🌸", "Taking care of you is the most important thing we do 💕")
         Personality.VILLAIN_ERA -> listOf("Fine. I'll help you hydrate. Don't make it weird. 😈", "You need water. I need you to stop arguing. Deal? 💢", "Helping you is my villain origin story. But here we are. 👀", "I only care about your hydration. Don't read into it. 😤", "Every time you drink I become slightly less chaotic. 😈")
@@ -702,7 +702,7 @@ private fun PersonalitySettingsSection(viewModel: HydraViewModel, theme: HydraTh
                     theme = theme,
                     showFace = viewModel.showFace,
                     hydraShape = viewModel.hydraShape,
-                    drinkColours = viewModel.drinkColourPortions,
+                    drinkColors = viewModel.drinkColorPortions,
                     level = viewModel.levelInfo.level,
                     showRainbowShimmer = viewModel.showRainbowShimmer,
                     showButterfly = viewModel.showButterfly,
@@ -866,7 +866,7 @@ private fun PersonalityCard(personality: Personality, selected: Boolean, theme: 
 }
 
 private enum class AccessoryCategory(val label: String, val icon: String) {
-    JEWELLERY("Jewellery", "💎"),
+    JEWELRY("Jewelry", "💎"),
     HEAD_FACE("Head & Face", "👑"),
     EFFECTS("Visual Effects", "✨"),
     DECORATIVE("Decorative", "🌸")
@@ -876,16 +876,16 @@ private data class AccessoryItem(
     val id: String,
     val name: String,
     val emoji: String,
-    val flavour: String,
+    val flavor: String,
     val category: AccessoryCategory,
     val unlockLevel: Int = 0,
     val unlockTrophy: String? = null
 )
 
 private val ALL_ACCESSORIES = listOf(
-    AccessoryItem("necklace", "Gold Necklace", "💎", "A delicate chain with a golden rose", AccessoryCategory.JEWELLERY, 2),
-    AccessoryItem("bracelet", "Crystal Bracelet", "📿", "Soft beads that catch the light", AccessoryCategory.JEWELLERY, 5),
-    AccessoryItem("pearl_ring", "Pearl Ring", "💍", "Timeless elegance on every sip", AccessoryCategory.JEWELLERY, 8),
+    AccessoryItem("necklace", "Gold Necklace", "💎", "A delicate chain with a golden rose", AccessoryCategory.JEWELRY, 2),
+    AccessoryItem("bracelet", "Crystal Bracelet", "📿", "Soft beads that catch the light", AccessoryCategory.JEWELRY, 5),
+    AccessoryItem("pearl_ring", "Pearl Ring", "💍", "Timeless elegance on every sip", AccessoryCategory.JEWELRY, 8),
     AccessoryItem("crown", "Mini Crown", "👑", "Because you're royalty, obviously", AccessoryCategory.HEAD_FACE, 6),
     AccessoryItem("bow", "Silk Bow", "🎀", "Sweet and perfectly placed", AccessoryCategory.HEAD_FACE, 5),
     AccessoryItem("halo", "Golden Halo", "😇", "Earned through pure devotion", AccessoryCategory.HEAD_FACE, unlockTrophy = "week_streak"),
@@ -937,7 +937,7 @@ private fun HydraLookSettingsSection(viewModel: HydraViewModel, theme: HydraThem
     val ctx = LocalContext.current
     var newSpeechLine by remember { mutableStateOf("") }
 
-    SectionHeader("Hydra's Look", "Personalise your companion", theme)
+    SectionHeader("Hydra's Look", "Personalize your companion", theme)
 
     FrostedGlass(
         theme = theme,
@@ -979,7 +979,7 @@ private fun HydraLookSettingsSection(viewModel: HydraViewModel, theme: HydraThem
                     theme = theme,
                     showFace = viewModel.showFace,
                     hydraShape = viewModel.hydraShape,
-                    drinkColours = viewModel.drinkColourPortions,
+                    drinkColors = viewModel.drinkColorPortions,
                     level = viewModel.levelInfo.level,
                     showRainbowShimmer = viewModel.showRainbowShimmer,
                     showButterfly = viewModel.showButterfly,
@@ -1450,7 +1450,7 @@ private fun CalendarSettingsSection(viewModel: HydraViewModel, theme: HydraTheme
         onConfirm = { viewModel.calDayResetHour = it; showResetPicker = false },
         onDismiss = { showResetPicker = false })
 
-    SectionHeader("Date & Time", "Customise how time appears throughout the app", theme)
+    SectionHeader("Date & Time", "Customize how time appears throughout the app", theme)
     Spacer(Modifier.height(10.dp))
 
     val previewParts = buildList {
@@ -1925,7 +1925,7 @@ private fun UnifiedReminderHero(viewModel: HydraViewModel, theme: HydraTheme, ti
                         theme = theme,
                         showFace = viewModel.showFace,
                         hydraShape = viewModel.hydraShape,
-                        drinkColours = viewModel.drinkColourPortions,
+                        drinkColors = viewModel.drinkColorPortions,
                         level = viewModel.levelInfo.level,
                         showRainbowShimmer = viewModel.showRainbowShimmer,
                         showButterfly = viewModel.showButterfly,
@@ -2724,7 +2724,7 @@ private fun ThemeSettingsSection(viewModel: HydraViewModel, theme: HydraTheme) {
 private fun missionHint(achievement: String?): String = when (achievement) {
     "perfect_day" -> "Complete a perfect hydration day"
     "variety" -> "Log 5 different drink types"
-    "two_litres" -> "Reach your goal 3 days in a row"
+    "two_liters" -> "Reach your goal 3 days in a row"
     "week_streak" -> "Maintain a 7-day hydration streak"
     else -> "Complete a special challenge"
 }
@@ -2950,7 +2950,7 @@ private fun UnitSettingsSection(viewModel: HydraViewModel, theme: HydraTheme) {
                         theme = theme,
                         showFace = viewModel.showFace,
                         hydraShape = viewModel.hydraShape,
-                        drinkColours = viewModel.drinkColourPortions,
+                        drinkColors = viewModel.drinkColorPortions,
                         level = viewModel.levelInfo.level,
                         showRainbowShimmer = viewModel.showRainbowShimmer,
                         showButterfly = viewModel.showButterfly,
@@ -2987,13 +2987,13 @@ private fun UnitSettingsSection(viewModel: HydraViewModel, theme: HydraTheme) {
         horizontalArrangement = Arrangement.spacedBy(10.dp),
         modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Max)
     ) {
-        UnitCard("ml", "Millilitres", "Most common worldwide", viewModel.unitSystem == "ml", theme, Modifier.weight(1f).fillMaxHeight()) {
+        UnitCard("ml", "Milliliters", "Most common worldwide", viewModel.unitSystem == "ml", theme, Modifier.weight(1f).fillMaxHeight()) {
             viewModel.unitSystem = "ml"
         }
         UnitCard("oz", "Fluid Ounces", "US & UK standard", viewModel.unitSystem == "oz", theme, Modifier.weight(1f).fillMaxHeight()) {
             viewModel.unitSystem = "oz"
         }
-        UnitCard("L", "Litres", "Larger volume tracking", viewModel.unitSystem == "L", theme, Modifier.weight(1f).fillMaxHeight()) {
+        UnitCard("L", "Liters", "Larger volume tracking", viewModel.unitSystem == "L", theme, Modifier.weight(1f).fillMaxHeight()) {
             viewModel.unitSystem = "L"
         }
     }
@@ -3469,7 +3469,7 @@ private fun GoalsSettingsSection(viewModel: HydraViewModel, theme: HydraTheme) {
     val balanceItems = listOf(
         BalanceItem("caffeine", "☕", "Caffeine", "${goals.caffeineMg}mg", "Daily caffeine limit based on your age and health profile. Keeping within this range helps protect sleep quality and heart rhythm."),
         BalanceItem("sugar", "🍬", "Sugar", "${goals.sugarG}g", "Recommended daily free-sugar intake aligned with WHO guidelines. This includes sugars added to food and drinks."),
-        BalanceItem("calcium", "🥛", "Calcium", "${goals.calciumMg}mg", "Calcium target adjusted for your age and gender. Essential for bone density, muscle function, and nerve signalling."),
+        BalanceItem("calcium", "🥛", "Calcium", "${goals.calciumMg}mg", "Calcium target adjusted for your age and gender. Essential for bone density, muscle function, and nerve signaling."),
         BalanceItem("alcohol", "🍷", "Alcohol", "${goals.alcoholG}g", "UK Chief Medical Officers' low-risk drinking guideline. Staying within this limit significantly reduces long-term health risks.")
     )
 
@@ -3540,7 +3540,7 @@ private fun whyThisText(vm: HydraViewModel): String {
 
 private fun flowConfirmText(vm: HydraViewModel, goalMl: Int): String {
     val display = vm.convertDisplay(goalMl)
-    val name = vm.profile.name.ifBlank { "lovely" }
+    val name = vm.profile.name.ifBlank { "friend" }
     return when (vm.profile.personality) {
         Personality.BESTIE -> "Okay YES! $display is SO your vibe, $name — let's do this bestie! 💕"
         Personality.SLAY_QUEEN -> "Darling, $display? That's ICONIC. Your hydration era starts NOW. 👑"
@@ -3698,7 +3698,7 @@ private fun WheelPickerSheet(title: String, emoji: String, value: Int, min: Int,
         Spacer(Modifier.height(24.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             OutlinedButton(onClick = onDismiss, modifier = Modifier.weight(1f), shape = RoundedCornerShape(14.dp), border = BorderStroke(1.dp, theme.accent.copy(0.2f))) { Text("Cancel", color = theme.textSoft) }
-            AddictiveButton("Confirm", { onConfirm(selIdx + min) }, modifier = Modifier.weight(2f), theme = theme, colour = theme.accent, isPrimary = true, cornerRadius = 14.dp)
+            AddictiveButton("Confirm", { onConfirm(selIdx + min) }, modifier = Modifier.weight(2f), theme = theme, color = theme.accent, isPrimary = true, cornerRadius = 14.dp)
         }
     }
 }
@@ -3724,7 +3724,7 @@ private fun BirthdayPickerSheet(current: String, theme: HydraTheme, onConfirm: (
         Spacer(Modifier.height(24.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             OutlinedButton(onClick = onDismiss, modifier = Modifier.weight(1f), shape = RoundedCornerShape(14.dp), border = BorderStroke(1.dp, theme.accent.copy(0.2f))) { Text("Cancel", color = theme.textSoft) }
-            AddictiveButton("Set Birthday", { onConfirm("%02d/%02d/%04d".format(d + 1, m + 1, y + 1920)) }, modifier = Modifier.weight(2f), theme = theme, colour = theme.accent, isPrimary = true, cornerRadius = 14.dp)
+            AddictiveButton("Set Birthday", { onConfirm("%02d/%02d/%04d".format(d + 1, m + 1, y + 1920)) }, modifier = Modifier.weight(2f), theme = theme, color = theme.accent, isPrimary = true, cornerRadius = 14.dp)
         }
     }
 }
@@ -3833,7 +3833,7 @@ private fun ResetHydraDialog(theme: HydraTheme, onConfirm: () -> Unit, onDismiss
                     )
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        "This will permanently erase everything — your HP, streaks, hydration history, logged drinks, tracked patterns, unlocked personalities, and all customisations. Hydra will wake up as if it's the very first day.",
+                        "This will permanently erase everything — your HP, streaks, hydration history, logged drinks, tracked patterns, unlocked personalities, and all customizations. Hydra will wake up as if it's the very first day.",
                         style = MaterialTheme.typography.bodySmall,
                         color = theme.textSoft,
                         textAlign = TextAlign.Center
@@ -3844,7 +3844,7 @@ private fun ResetHydraDialog(theme: HydraTheme, onConfirm: () -> Unit, onDismiss
                         onClick = { phase = 1 },
                         modifier = Modifier.fillMaxWidth(),
                         theme = theme,
-                        colour = roseRed,
+                        color = roseRed,
                         isPrimary = false
                     )
                     Spacer(Modifier.height(8.dp))
@@ -3870,7 +3870,7 @@ private fun ResetHydraDialog(theme: HydraTheme, onConfirm: () -> Unit, onDismiss
                         onClick = onConfirm,
                         modifier = Modifier.fillMaxWidth(),
                         theme = theme,
-                        colour = roseRed,
+                        color = roseRed,
                         isPrimary = true
                     )
                     Spacer(Modifier.height(8.dp))
@@ -3915,7 +3915,7 @@ private fun GeneralSettingsSection(viewModel: HydraViewModel, theme: HydraTheme)
         )
 
         Spacer(Modifier.height(36.dp))
-        GeneralDeviceBehaviourSection(viewModel, theme) { triggerReaction() }
+        GeneralDeviceBehaviorSection(viewModel, theme) { triggerReaction() }
 
         Spacer(Modifier.height(36.dp))
         GeneralLanguageSection(viewModel, theme) { showLangSheet = true }
@@ -4037,7 +4037,7 @@ private fun GeneralHeroSection(viewModel: HydraViewModel, theme: HydraTheme, rea
                         theme = theme,
                         showFace = viewModel.showFace,
                         hydraShape = viewModel.hydraShape,
-                        drinkColours = viewModel.drinkColourPortions,
+                        drinkColors = viewModel.drinkColorPortions,
                         level = viewModel.levelInfo.level,
                         showRainbowShimmer = viewModel.showRainbowShimmer,
                         showButterfly = viewModel.showButterfly,
@@ -4201,7 +4201,7 @@ private fun GeneralExperienceSection(viewModel: HydraViewModel, theme: HydraThem
 }
 
 @Composable
-private fun GeneralDeviceBehaviourSection(viewModel: HydraViewModel, theme: HydraTheme, onChanged: () -> Unit) {
+private fun GeneralDeviceBehaviorSection(viewModel: HydraViewModel, theme: HydraTheme, onChanged: () -> Unit) {
     val ctx = LocalContext.current
     LiquidSectionHeader(
         title = stringResource(R.string.general_section_device),

@@ -211,7 +211,7 @@ fun GeneralScreen(onBack: () -> Unit = {}) {
             )
 
             Spacer(modifier = Modifier.height(34.dp))
-            SectionLabel("DEVICE BEHAVIOUR")
+            SectionLabel("DEVICE BEHAVIOR")
             Spacer(modifier = Modifier.height(14.dp))
             DeviceToggleRow(
                 title = "Keep Screen Awake",

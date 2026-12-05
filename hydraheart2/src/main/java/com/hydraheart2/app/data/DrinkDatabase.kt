@@ -37,8 +37,8 @@ object DrinkDatabase {
                 Drink("w500", "Water", 500, 500, 0, 0f, 0, 0f, 0, 0, 0, 0, 0, 0, 0f, WATER_BLUE),
                 Drink("w750", "Water", 750, 750, 0, 0f, 0, 0f, 0, 0, 0, 0, 0, 0, 0f, WATER_BLUE),
                 Drink("w1000", "Water", 1000, 1000, 0, 0f, 0, 0f, 0, 0, 0, 0, 0, 0, 0f, WATER_BLUE),
-                Drink("fw330", "Flavoured Water", 330, 327, 0, 3f, 0, 0f, 12, 5, 0, 0, 0, 0, 0f, WATER_LIGHT),
-                Drink("fw500", "Flavoured Water", 500, 495, 0, 5f, 0, 0f, 18, 8, 0, 0, 0, 0, 0f, WATER_LIGHT),
+                Drink("fw330", "Flavored Water", 330, 327, 0, 3f, 0, 0f, 12, 5, 0, 0, 0, 0, 0f, WATER_LIGHT),
+                Drink("fw500", "Flavored Water", 500, 495, 0, 5f, 0, 0f, 18, 8, 0, 0, 0, 0, 0f, WATER_LIGHT),
                 Drink("spark330", "Sparkling Water", 330, 330, 0, 0f, 5, 0f, 0, 20, 2, 1, 0, 0, 0f, WATER_LIGHT),
                 Drink("spark500", "Sparkling Water", 500, 500, 0, 0f, 8, 0f, 0, 30, 3, 2, 0, 0, 0f, WATER_LIGHT),
                 Drink("coco330", "Coconut Water", 330, 310, 0, 11f, 40, 0f, 46, 105, 600, 25, 0, 20, 0f, WATER_LIGHT)
@@ -119,8 +119,8 @@ object DrinkDatabase {
             "alcohol", "Alcohol", R.string.drink_cat_alcohol, "🍷", Color(0xFFA855F7),
             listOf(
                 Drink("beer330", "Beer (330ml)", 330, 305, 0, 0f, 14, 10.4f, 145, 14, 96, 21, 0, 50, 0.2f, ALCOHOL_GOLD),
-                Drink("beer568", "Beer (Pint)", 568, 525, 0, 0f, 24, 17.9f, 250, 24, 165, 36, 0, 86, 0.2f, ALCOHOL_GOLD),
-                Drink("guinness", "Guinness (Pint)", 568, 530, 0, 10f, 20, 18.6f, 210, 18, 130, 30, 0, 70, 0.18f, ALCOHOL_DARK),
+                Drink("beer473", "Beer (Pint)", 473, 437, 0, 0f, 20, 14.9f, 208, 20, 137, 30, 0, 72, 0.2f, ALCOHOL_GOLD),
+                Drink("guinness", "Guinness (Pint)", 473, 441, 0, 8.3f, 17, 15.5f, 175, 15, 108, 25, 0, 58, 0.18f, ALCOHOL_DARK),
                 Drink("cider330", "Cider (330ml)", 330, 300, 0, 16f, 8, 11.9f, 160, 10, 80, 5, 0, 10, 0.22f, ALCOHOL_GOLD),
                 Drink("redwine", "Red Wine (175ml)", 175, 145, 0, 1f, 12, 18.9f, 133, 6, 187, 18, 0, 34, 0.35f, ALCOHOL_RED),
                 Drink("whitewine", "White Wine (175ml)", 175, 148, 0, 2f, 13, 16.8f, 121, 7, 104, 14, 0, 22, 0.35f, ALCOHOL_WHITE_WINE),

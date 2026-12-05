@@ -232,7 +232,7 @@ object ThemeData {
             Color(0xFFE6672E), Color(0xFFB93B28), Color(0xFFFFF5EF),
             Color(0x14E6672E), Color(0x265A2C1F),
             Color(0xFFFFF5EF), Color(0xFFD1AAA0), Color(0xFFA08070), Color(0xF2120B09), Color(0xFF7D311A), Color(0xFFF2763F),
-            unlockAchievement = "two_litres"
+            unlockAchievement = "two_liters"
         ),
         "mintChoc" to HydraTheme(
             "mintChoc", "Mint Choc", "🍫",
